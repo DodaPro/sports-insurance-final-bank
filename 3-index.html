@@ -1,0 +1,1947 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>بنك أسئلة رياضة وتأمين - الفاينال + الميد ترم - د/ شيماء جمال</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Tajawal", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- MathJax for rendering Mathematical Equations -->
+    <script>
+      MathJax = {
+        tex: {
+          inlineMath: [
+            ["$", "$"],
+            ["\\(", "\\)"],
+          ],
+          displayMath: [
+            ["$$", "$$"],
+            ["\\[", "\\]"],
+          ],
+        },
+        svg: { fontCache: "global" },
+      };
+    </script>
+    <script
+      type="text/javascript"
+      id="MathJax-script"
+      async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"
+    ></script>
+
+    <style>
+      html,
+      body {
+        max-width: 100%;
+        overflow-x: hidden;
+      }
+      body {
+        font-family: "Tajawal", sans-serif;
+        transition:
+          background-color 0.3s,
+          color 0.3s;
+      }
+      .tab-btn.active {
+        border-bottom: 3px solid #3b82f6;
+        color: #3b82f6;
+        font-weight: 800;
+      }
+      .dark .tab-btn.active {
+        border-bottom-color: #60a5fa;
+        color: #60a5fa;
+      }
+      .math-text {
+        direction: ltr !important;
+        display: inline-block;
+        max-width: 100%;
+        vertical-align: middle;
+        font-family: serif;
+        font-size: 1.1em;
+      }
+      .math-text mjx-container {
+        max-width: 100% !important;
+      }
+      .math-text mjx-container[jax="SVG"] > svg {
+        max-width: 100%;
+        height: auto;
+      }
+      #essay-container .math-text {
+        direction: rtl !important;
+        display: block;
+        text-align: right;
+        line-height: 2.1;
+        white-space: normal;
+      }
+      #essay-container .math-text mjx-container {
+        display: inline-block;
+        vertical-align: middle;
+        font-size: 0.92em !important;
+      }
+      #essay-container .math-text mjx-container {
+        max-width: 100% !important;
+        margin: 0 2px;
+      }
+      #essay-container .math-text mjx-container[jax="SVG"] > svg {
+        max-width: 100%;
+        height: auto;
+      }
+      .essay-text {
+        direction: rtl;
+        text-align: right;
+        line-height: 2.1;
+        word-spacing: 0.05em;
+      }
+      .essay-text mjx-container {
+        max-width: 100% !important;
+        margin: 0 2px;
+      }
+      .essay-text mjx-container[jax="SVG"] > svg {
+        max-width: 100%;
+        height: auto;
+      }
+      .answer-box {
+        display: block;
+        padding-bottom: 2px;
+      }
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #cbd5e1;
+        border-radius: 10px;
+      }
+      .dark ::-webkit-scrollbar-thumb {
+        background: #475569;
+      }
+      .question-card {
+        /* animation removed: a paused/throttled animation could leave a card invisible */
+        transition: box-shadow 0.2s ease;
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(5px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+  <body
+    class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-200 antialiased selection:bg-blue-200 dark:selection:bg-blue-900 w-full overflow-x-hidden"
+  >
+    <!-- Header (Compact & Mobile Friendly) -->
+    <header
+      class="bg-white dark:bg-slate-800 shadow-sm sticky top-0 z-50 border-b border-slate-200 dark:border-slate-700 transition-colors"
+    >
+      <div
+        class="max-w-7xl mx-auto px-3 py-2 sm:px-6 lg:px-8 flex justify-between items-center gap-2"
+      >
+        <div class="flex-1 overflow-hidden">
+          <h1
+            class="text-base sm:text-xl md:text-2xl font-extrabold text-blue-800 dark:text-blue-400 truncate"
+          >
+            بنك رياضة وتأمين
+          </h1>
+          <p
+            class="text-[10px] sm:text-xs text-slate-500 dark:text-slate-400 truncate"
+          >
+            الفاينال + الميد ترم · د/ شيماء جمال
+          </p>
+        </div>
+        <div class="flex items-center gap-1 sm:gap-3">
+          <button
+            onclick="toggleDarkMode()"
+            id="theme-toggle"
+            class="p-1.5 sm:p-2 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-600 transition"
+            title="تغيير المظهر"
+          >
+            🌙
+          </button>
+          <div
+            class="bg-blue-50 dark:bg-blue-900/40 text-blue-800 dark:text-blue-300 px-2 sm:px-4 py-1 sm:py-1.5 rounded-lg font-bold text-xs sm:text-sm border border-blue-200 dark:border-blue-800 whitespace-nowrap"
+          >
+            النتيجة:
+            <span
+              id="score-counter"
+              class="text-blue-600 dark:text-blue-400 text-sm sm:text-base"
+              >0</span
+            >
+          </div>
+          <button
+            onclick="resetProgress()"
+            class="p-1.5 sm:p-2 px-2 sm:px-3 rounded-lg bg-red-50 dark:bg-red-900/30 text-red-600 dark:text-red-400 border border-red-200 dark:border-red-800 hover:bg-red-100 dark:hover:bg-red-900/50 transition font-bold text-xs sm:text-sm flex items-center gap-1"
+          >
+            <span>🔄</span> <span class="hidden sm:inline">تصفير</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav
+      class="bg-white/80 dark:bg-slate-800/80 backdrop-blur-md shadow-sm overflow-x-auto sticky top-[52px] sm:top-[60px] z-40 border-b border-slate-200 dark:border-slate-700 transition-colors"
+    >
+      <div class="max-w-7xl mx-auto flex whitespace-nowrap px-1">
+        <button
+          onclick="switchTab('mcq')"
+          id="tab-mcq"
+          class="tab-btn active flex-1 px-4 py-3 text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition font-bold text-sm sm:text-base outline-none border-b-3 border-transparent"
+        >
+          اختياري (161)
+        </button>
+        <button
+          onclick="switchTab('tf')"
+          id="tab-tf"
+          class="tab-btn flex-1 px-4 py-3 text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition font-bold text-sm sm:text-base outline-none border-b-3 border-transparent"
+        >
+          صح وخطأ (94)
+        </button>
+        <button
+          onclick="switchTab('essay')"
+          id="tab-essay"
+          class="tab-btn flex-1 px-4 py-3 text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition font-bold text-sm sm:text-base outline-none border-b-3 border-transparent"
+        >
+          مقالي (19)
+        </button>
+        <button
+          onclick="switchTab('laws')"
+          id="tab-laws"
+          class="tab-btn flex-1 px-4 py-3 text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition font-bold text-sm sm:text-base outline-none border-b-3 border-transparent"
+        >
+          📚 القوانين
+        </button>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-6">
+      <section id="content-mcq" class="tab-content block">
+        <div id="mcq-container" class="space-y-4 sm:space-y-6"></div>
+      </section>
+
+      <section id="content-tf" class="tab-content hidden">
+        <div
+          id="tf-container"
+          class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6"
+        ></div>
+      </section>
+
+      <section id="content-essay" class="tab-content hidden">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-medium">
+            أسئلة المقالي من بنك الأسئلة، والإجابة والشرح تحت كل سؤال في مكانه.
+          </p>
+          <button
+            onclick="revealAllEssays()"
+            id="essay-reveal-all"
+            class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-4 py-2 rounded-xl text-xs sm:text-sm shadow-sm transition"
+          >
+            إظهار كل الإجابات
+          </button>
+        </div>
+        <div id="essay-container" class="space-y-6"></div>
+      </section>
+
+      <section id="content-laws" class="tab-content hidden">
+        <div class="mb-10 text-center animate-fadeIn">
+          <h2
+            class="text-2xl sm:text-3xl font-extrabold text-blue-900 dark:text-blue-300 mb-3"
+          >
+            ملخص القوانين والمفاهيم الرياضية
+          </h2>
+          <p
+            class="text-slate-600 dark:text-slate-400 font-medium text-sm sm:text-base"
+          >
+            مرجع شامل ومنسق لأهم القوانين والقواعد المقررة لتسهيل المراجعة
+          </p>
+          <div
+            class="w-16 h-1.5 bg-blue-500 mx-auto mt-4 rounded-full opacity-80"
+          ></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
+          <!-- 1. المجموعات العددية الأساسية -->
+          <div
+            class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm hover:shadow-md transition-shadow overflow-hidden border border-slate-200 dark:border-slate-700 flex flex-col"
+          >
+            <div
+              class="bg-slate-50 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-700 px-5 py-4"
+            >
+              <h3
+                class="text-lg sm:text-xl font-extrabold text-blue-800 dark:text-blue-400 flex items-center gap-2"
+              >
+                <span>🔢</span> المجموعات العددية الأساسية
+              </h3>
+            </div>
+            <div class="p-5 sm:p-6 space-y-5 flex-1">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div
+                  class="bg-blue-50/50 dark:bg-slate-700/30 p-3.5 rounded-xl border border-blue-100 dark:border-slate-600 hover:border-blue-300 transition-colors"
+                >
+                  <strong
+                    class="text-blue-800 dark:text-blue-300 text-sm block mb-2"
+                    >الأعداد الطبيعية (N)</strong
+                  >
+                  <div
+                    class="math-text text-slate-700 dark:text-slate-300 text-sm bg-white dark:bg-slate-800 px-2 py-1 rounded border border-slate-100 dark:border-slate-700 inline-block mb-2"
+                  >
+                    $N = \{1, 2, 3, ...\}$
+                  </div>
+                  <div
+                    class="mt-1 text-[11px] sm:text-xs bg-white/60 dark:bg-slate-800/60 p-2 rounded-lg border border-slate-200/50 dark:border-slate-600/50 text-slate-600 dark:text-slate-300"
+                  >
+                    <span class="font-bold text-blue-600 dark:text-blue-400"
+                      >مثال:</span
+                    >
+                    الأعداد $3, 17, 86$ (تستخدم للعد).
+                  </div>
+                </div>
+                <div
+                  class="bg-blue-50/50 dark:bg-slate-700/30 p-3.5 rounded-xl border border-blue-100 dark:border-slate-600 hover:border-blue-300 transition-colors"
+                >
+                  <strong
+                    class="text-blue-800 dark:text-blue-300 text-sm block mb-2"
+                    >الأعداد الكلية (W)</strong
+                  >
+                  <div
+                    class="math-text text-slate-700 dark:text-slate-300 text-sm bg-white dark:bg-slate-800 px-2 py-1 rounded border border-slate-100 dark:border-slate-700 inline-block mb-2"
+                  >
+                    $W = \{0, 1, 2, ...\}$
+                  </div>
+                  <div
+                    class="mt-1 text-[11px] sm:text-xs bg-white/60 dark:bg-slate-800/60 p-2 rounded-lg border border-slate-200/50 dark:border-slate-600/50 text-slate-600 dark:text-slate-300"
+                  >
+                    <span class="font-bold text-blue-600 dark:text-blue-400"
+                      >مثال:</span
+                    >
+                    الصفر $0$ والأعداد $2, 96$.
+                  </div>
+                </div>
+                <div
+                  class="bg-blue-50/50 dark:bg-slate-700/30 p-3.5 rounded-xl border border-blue-100 dark:border-slate-600 hover:border-blue-300 transition-colors"
+                >
+                  <strong
+                    class="text-blue-800 dark:text-blue-300 text-sm block mb-2"
+                    >الأعداد الصحيحة (Z)</strong
+                  >
+                  <div
+                    class="math-text text-slate-700 dark:text-slate-300 text-sm bg-white dark:bg-slate-800 px-2 py-1 rounded border border-slate-100 dark:border-slate-700 inline-block mb-2"
+                  >
+                    $Z = \{..., -1, 0, 1, ...\}$
+                  </div>
+                  <div
+                    class="mt-1 text-[11px] sm:text-xs bg-white/60 dark:bg-slate-800/60 p-2 rounded-lg border border-slate-200/50 dark:border-slate-600/50 text-slate-600 dark:text-slate-300"
+                  >
+                    <span class="font-bold text-blue-600 dark:text-blue-400"
+                      >مثال:</span
+                    >
+                    الأعداد $-5, 17, -23$.
+                  </div>
+                </div>
+                <div
+                  class="bg-blue-50/50 dark:bg-slate-700/30 p-3.5 rounded-xl border border-blue-100 dark:border-slate-600 hover:border-blue-300 transition-colors"
+                >
+                  <strong
+                    class="text-blue-800 dark:text-blue-300 text-sm block mb-2"
+                    >الأعداد الحقيقية (R)</strong
+                  >
+                  <p
+                    class="text-slate-600 dark:text-slate-400 text-xs font-medium leading-relaxed mb-2"
+                  >
+                    تشمل جميع الأعداد النسبية وغير النسبية.
+                  </p>
+                  <div
+                    class="mt-1 text-[11px] sm:text-xs bg-white/60 dark:bg-slate-800/60 p-2 rounded-lg border border-slate-200/50 dark:border-slate-600/50 text-slate-600 dark:text-slate-300"
+                  >
+                    <span class="font-bold text-blue-600 dark:text-blue-400"
+                      >مثال:</span
+                    >
+                    $2.5, -4, \sqrt{3}$.
+                  </div>
+                </div>
+              </div>
+
+              <div class="space-y-4 pt-2">
+                <div class="flex items-start gap-3">
+                  <span
+                    class="bg-blue-100 dark:bg-blue-900/50 text-blue-600 dark:text-blue-400 p-1.5 rounded-lg text-xs mt-0.5"
+                    >🔹</span
+                  >
+                  <div class="flex-1">
+                    <strong class="text-slate-800 dark:text-slate-200 text-sm"
+                      >الأعداد النسبية (القياسية) (Q):</strong
+                    >
+                    <p
+                      class="text-slate-500 dark:text-slate-400 text-xs mt-1.5 leading-relaxed mb-1.5"
+                    >
+                      التي يمكن كتابتها على صورة كسر
+                      <span class="math-text">$a/b$</span> حيث
+                      <span class="math-text">$b \neq 0$</span>. وتشمل العشري
+                      المنتهي والدوري.
+                    </p>
+                    <div
+                      class="text-[11px] sm:text-xs bg-slate-50 dark:bg-slate-700/30 p-2 rounded border border-slate-100 dark:border-slate-600 text-slate-600 dark:text-slate-300"
+                    >
+                      <span class="font-bold text-blue-600 dark:text-blue-400"
+                        >مثال:</span
+                      >
+                      المنتهي $\frac{1}{5}=0.2$، والدوري $\frac{2}{3}=0.66...$
+                    </div>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <span
+                    class="bg-blue-100 dark:bg-blue-900/50 text-blue-600 dark:text-blue-400 p-1.5 rounded-lg text-xs mt-0.5"
+                    >🔹</span
+                  >
+                  <div class="flex-1">
+                    <strong class="text-slate-800 dark:text-slate-200 text-sm"
+                      >الأعداد غير النسبية (I):</strong
+                    >
+                    <p
+                      class="text-slate-500 dark:text-slate-400 text-xs mt-1.5 leading-relaxed mb-1.5"
+                    >
+                      العشري غير المنتهي وغير الدوري (الجذور التي ليست مربعات
+                      كاملة).
+                    </p>
+                    <div
+                      class="text-[11px] sm:text-xs bg-slate-50 dark:bg-slate-700/30 p-2 rounded border border-slate-100 dark:border-slate-600 text-slate-600 dark:text-slate-300"
+                    >
+                      <span class="font-bold text-blue-600 dark:text-blue-400"
+                        >مثال:</span
+                      >
+                      $\sqrt{3} \approx 1.73205...$ و $\pi \approx 3.14159...$
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="mt-4 p-4 bg-indigo-50 dark:bg-indigo-900/20 rounded-xl border border-indigo-200 dark:border-indigo-800/60 shadow-sm"
+              >
+                <strong
+                  class="text-indigo-900 dark:text-indigo-300 text-sm flex items-center gap-2 mb-2"
+                >
+                  <span class="text-lg">✨</span> العدد المركب (Complex Number)
+                </strong>
+                <p
+                  class="text-indigo-700 dark:text-indigo-400/80 text-xs leading-relaxed font-medium mb-2"
+                >
+                  عدد مكون من جزئين: أحدهما حقيقي والآخر تخيلي.
+                </p>
+                <div
+                  class="text-[11px] sm:text-xs bg-white/60 dark:bg-indigo-900/40 p-2 rounded border border-indigo-100 dark:border-indigo-800 text-indigo-800 dark:text-indigo-200"
+                >
+                  <span class="font-bold">مثال:</span>
+                  <span class="math-text font-bold">$3 + 5i$</span> (حيث 3
+                  حقيقي، و 5i تخيلي).
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. العمليات على الفئات -->
+          <div
+            class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm hover:shadow-md transition-shadow overflow-hidden border border-slate-200 dark:border-slate-700 flex flex-col"
+          >
+            <div
+              class="bg-slate-50 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-700 px-5 py-4"
+            >
+              <h3
+                class="text-lg sm:text-xl font-extrabold text-blue-800 dark:text-blue-400 flex items-center gap-2"
+              >
+                <span>⭕</span> العمليات على الفئات (المجموعات)
+              </h3>
+            </div>
+            <div class="p-5 sm:p-6 space-y-4 flex-1">
+              <ul class="space-y-4 text-sm">
+                <li
+                  class="p-3 bg-slate-50 dark:bg-slate-700/30 rounded-xl border border-slate-100 dark:border-slate-700"
+                >
+                  <div class="flex items-center gap-3 mb-2">
+                    <div
+                      class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-600 rounded-lg px-3 py-1.5 math-text text-blue-700 dark:text-blue-400 font-bold min-w-[70px] text-center shadow-sm"
+                    >
+                      $A \cup B$
+                    </div>
+                    <div>
+                      <strong
+                        class="text-slate-800 dark:text-slate-200 block mb-0.5"
+                        >الاتحاد</strong
+                      >
+                      <span class="text-slate-500 dark:text-slate-400 text-xs"
+                        >تجميع كافة عناصر المجموعتين دون تكرار.</span
+                      >
+                    </div>
+                  </div>
+                  <div
+                    class="text-[11px] sm:text-xs bg-white dark:bg-slate-800 p-2 rounded border border-slate-100 dark:border-slate-600 text-slate-600 dark:text-slate-300"
+                  >
+                    <span class="font-bold text-blue-600 dark:text-blue-400"
+                      >مثال:</span
+                    >
+                    إذا كان $A=\{1,2\}, B=\{2,3\}$ فإن
+                    <span class="math-text">$A \cup B = \{1,2,3\}$</span>
+                  </div>
+                </li>
+                <li
+                  class="p-3 bg-slate-50 dark:bg-slate-700/30 rounded-xl border border-slate-100 dark:border-slate-700"
+                >
+                  <div class="flex items-center gap-3 mb-2">
+                    <div
+                      class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-600 rounded-lg px-3 py-1.5 math-text text-blue-700 dark:text-blue-400 font-bold min-w-[70px] text-center shadow-sm"
+                    >
+                      $A \cap B$
+                    </div>
+                    <div>
+                      <strong
+                        class="text-slate-800 dark:text-slate-200 block mb-0.5"
+                        >التقاطع</strong
+                      >
+                      <span class="text-slate-500 dark:text-slate-400 text-xs"
+                        >أخذ العناصر المشتركة فقط بين المجموعتين.</span
+                      >
+                    </div>
+                  </div>
+                  <div
+                    class="text-[11px] sm:text-xs bg-white dark:bg-slate-800 p-2 rounded border border-slate-100 dark:border-slate-600 text-slate-600 dark:text-slate-300"
+                  >
+                    <span class="font-bold text-blue-600 dark:text-blue-400"
+                      >مثال:</span
+                    >
+                    إذا كان $A=\{1,2\}, B=\{2,3\}$ فإن
+                    <span class="math-text">$A \cap B = \{2\}$</span>
+                  </div>
+                </li>
+                <li
+                  class="p-3 bg-slate-50 dark:bg-slate-700/30 rounded-xl border border-slate-100 dark:border-slate-700"
+                >
+                  <div class="flex items-center gap-3 mb-2">
+                    <div
+                      class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-600 rounded-lg px-3 py-1.5 math-text text-blue-700 dark:text-blue-400 font-bold min-w-[70px] text-center shadow-sm"
+                    >
+                      $A - B$
+                    </div>
+                    <div>
+                      <strong
+                        class="text-slate-800 dark:text-slate-200 block mb-0.5"
+                        >الفرق</strong
+                      >
+                      <span class="text-slate-500 dark:text-slate-400 text-xs"
+                        >العناصر الموجودة في A وغير الموجودة في B.</span
+                      >
+                    </div>
+                  </div>
+                  <div
+                    class="text-[11px] sm:text-xs bg-white dark:bg-slate-800 p-2 rounded border border-slate-100 dark:border-slate-600 text-slate-600 dark:text-slate-300"
+                  >
+                    <span class="font-bold text-blue-600 dark:text-blue-400"
+                      >مثال:</span
+                    >
+                    إذا كان $A=\{4,7,9\}, B=\{5,9\}$ فإن
+                    <span class="math-text">$A - B = \{4,7\}$</span>
+                  </div>
+                </li>
+                <li
+                  class="p-3 bg-slate-50 dark:bg-slate-700/30 rounded-xl border border-slate-100 dark:border-slate-700"
+                >
+                  <div class="flex items-center gap-3 mb-2">
+                    <div
+                      class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-600 rounded-lg px-3 py-1.5 math-text text-blue-700 dark:text-blue-400 font-bold min-w-[70px] text-center shadow-sm"
+                    >
+                      $\overline{A}$
+                    </div>
+                    <div>
+                      <strong
+                        class="text-slate-800 dark:text-slate-200 block mb-0.5"
+                        >المكملة</strong
+                      >
+                      <span class="text-slate-500 dark:text-slate-400 text-xs"
+                        >العناصر الموجودة في الفئة الشاملة U ولا تنتمي لـ
+                        A.</span
+                      >
+                    </div>
+                  </div>
+                  <div
+                    class="text-[11px] sm:text-xs bg-white dark:bg-slate-800 p-2 rounded border border-slate-100 dark:border-slate-600 text-slate-600 dark:text-slate-300"
+                  >
+                    <span class="font-bold text-blue-600 dark:text-blue-400"
+                      >مثال:</span
+                    >
+                    إذا كان $U=\{1,2,3\}, A=\{1\}$ فإن
+                    <span class="math-text">$\overline{A} = \{2,3\}$</span>
+                  </div>
+                </li>
+                <li
+                  class="p-3 bg-slate-50 dark:bg-slate-700/30 rounded-xl border border-slate-100 dark:border-slate-700"
+                >
+                  <div class="flex items-center gap-3 mb-2">
+                    <div
+                      class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-600 rounded-lg px-3 py-1.5 math-text text-blue-700 dark:text-blue-400 font-bold min-w-[70px] text-center shadow-sm"
+                    >
+                      $A \times B$
+                    </div>
+                    <div>
+                      <strong
+                        class="text-slate-800 dark:text-slate-200 block mb-0.5"
+                        >الضرب الكارتيزي والفئة الجزئية</strong
+                      >
+                      <span class="text-slate-500 dark:text-slate-400 text-xs"
+                        >علاقات وتكوين أزواج مرتبة.</span
+                      >
+                    </div>
+                  </div>
+                  <div
+                    class="text-[11px] sm:text-xs bg-white dark:bg-slate-800 p-2 rounded border border-slate-100 dark:border-slate-600 text-slate-600 dark:text-slate-300 space-y-1"
+                  >
+                    <div>
+                      <span class="font-bold text-blue-600 dark:text-blue-400"
+                        >مثال (جزئية $A \subset B$):</span
+                      >
+                      عناصر A داخل B. $A=\{3,9\} \subset B=\{3,5,9\}$.
+                    </div>
+                    <div>
+                      <span class="font-bold text-blue-600 dark:text-blue-400"
+                        >مثال (ضرب كارتيزي):</span
+                      >
+                      $A=\{1\}, B=\{a,b\} \Rightarrow A \times B = \{(1,a),
+                      (1,b)\}$.
+                    </div>
+                  </div>
+                </li>
+              </ul>
+
+              <div
+                class="mt-5 p-4 sm:p-5 bg-amber-50 dark:bg-amber-900/20 rounded-xl border border-amber-200 dark:border-amber-700/50"
+              >
+                <strong
+                  class="text-amber-900 dark:text-amber-400 text-sm flex items-center gap-2 mb-3 border-b border-amber-200 dark:border-amber-800/50 pb-2"
+                >
+                  <span>📌</span> خصائص هامة (قوانين ديمورغان)
+                </strong>
+                <div
+                  class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm mb-3"
+                >
+                  <div
+                    class="flex items-center gap-2 text-amber-800 dark:text-amber-200/80"
+                  >
+                    <span class="text-amber-500">▪</span>
+                    <span
+                      class="math-text bg-white/60 dark:bg-black/20 px-2 py-0.5 rounded font-medium"
+                      >$\overline{A \cup B} = \overline{A} \cap
+                      \overline{B}$</span
+                    >
+                  </div>
+                  <div
+                    class="flex items-center gap-2 text-amber-800 dark:text-amber-200/80"
+                  >
+                    <span class="text-amber-500">▪</span>
+                    <span
+                      class="math-text bg-white/60 dark:bg-black/20 px-2 py-0.5 rounded font-medium"
+                      >$\overline{A \cap B} = \overline{A} \cup
+                      \overline{B}$</span
+                    >
+                  </div>
+                  <div
+                    class="flex items-center gap-2 text-amber-800 dark:text-amber-200/80"
+                  >
+                    <span class="text-amber-500">▪</span>
+                    <span
+                      class="math-text bg-white/60 dark:bg-black/20 px-2 py-0.5 rounded font-medium"
+                      >$A \cap \overline{A} = \emptyset$</span
+                    >
+                  </div>
+                  <div
+                    class="flex items-center gap-2 text-amber-800 dark:text-amber-200/80"
+                  >
+                    <span class="text-amber-500">▪</span>
+                    <span
+                      class="math-text bg-white/60 dark:bg-black/20 px-2 py-0.5 rounded font-medium"
+                      >$A \cup \overline{A} = \Omega$</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="text-amber-800 dark:text-amber-200/80 text-xs border-t border-amber-200 dark:border-amber-800/50 pt-2"
+                >
+                  <span class="text-amber-500">▪</span>
+                  <span
+                    >المجموعتان المنفصلتان:
+                    <span
+                      class="math-text bg-white/60 dark:bg-black/20 px-2 py-0.5 rounded font-medium"
+                      >$A \cap B = \emptyset$</span
+                    ></span
+                  >
+                  <div
+                    class="mt-1 bg-white/50 dark:bg-black/20 p-1.5 rounded text-[11px]"
+                  >
+                    <span class="font-bold">مثال:</span> $A=\{1\}, B=\{2\}
+                    \Rightarrow$ منفصلتان لعدم وجود تقاطع.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. الدوال والعلاقات -->
+          <div
+            class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm hover:shadow-md transition-shadow overflow-hidden border border-slate-200 dark:border-slate-700 flex flex-col lg:col-span-2"
+          >
+            <div
+              class="bg-slate-50 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-700 px-5 py-4"
+            >
+              <h3
+                class="text-lg sm:text-xl font-extrabold text-blue-800 dark:text-blue-400 flex items-center gap-2"
+              >
+                <span>📈</span> الدوال والعلاقات الرياضية
+              </h3>
+            </div>
+            <div class="p-5 sm:p-6">
+              <div class="flex flex-col sm:flex-row gap-4 mb-6">
+                <div
+                  class="flex-1 bg-teal-50 dark:bg-teal-900/20 p-4 rounded-xl border border-teal-100 dark:border-teal-800/50"
+                >
+                  <strong class="text-teal-800 dark:text-teal-300 block mb-1"
+                    >المتغير التابع ($y$)</strong
+                  >
+                  <p
+                    class="text-teal-700 dark:text-teal-400/80 text-xs leading-relaxed"
+                  >
+                    تتحدد قيمته بناءً على متغيرات أخرى ويعتبر
+                    <b>مخرجات</b> الدالة.
+                  </p>
+                </div>
+                <div
+                  class="flex-1 bg-rose-50 dark:bg-rose-900/20 p-4 rounded-xl border border-rose-100 dark:border-rose-800/50"
+                >
+                  <strong class="text-rose-800 dark:text-rose-300 block mb-1"
+                    >المتغير المستقل ($x$)</strong
+                  >
+                  <p
+                    class="text-rose-700 dark:text-rose-400/80 text-xs leading-relaxed"
+                  >
+                    <b>مدخلات</b> الدالة وتتحدد على أساسها قيم مخرجات الدالة.
+                  </p>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div
+                  class="border border-slate-200 dark:border-slate-700 rounded-xl p-4 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors"
+                >
+                  <div class="flex justify-between items-center mb-2">
+                    <strong class="text-slate-800 dark:text-slate-200 text-sm"
+                      >الدالة الثابتة</strong
+                    >
+                    <span
+                      class="math-text text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/30 px-2 py-0.5 rounded text-sm"
+                      >$f(x) = c$</span
+                    >
+                  </div>
+                  <p class="text-slate-500 dark:text-slate-400 text-xs mb-2">
+                    الدرجة الصفرية. تمثل بيانياً بخط مستقيم يوازي محور السينات
+                    (x).
+                  </p>
+                  <div
+                    class="text-[11px] bg-white dark:bg-slate-900 p-2 rounded border border-slate-100 dark:border-slate-700 text-slate-600 dark:text-slate-300"
+                  >
+                    <span class="font-bold text-blue-600">مثال:</span> $f(x) =
+                    5$ (مداها هو $\{5\}$ دائماً).
+                  </div>
+                </div>
+                <div
+                  class="border border-slate-200 dark:border-slate-700 rounded-xl p-4 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors"
+                >
+                  <div class="flex justify-between items-center mb-2">
+                    <strong class="text-slate-800 dark:text-slate-200 text-sm"
+                      >الدالة المحايدة</strong
+                    >
+                    <span
+                      class="math-text text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/30 px-2 py-0.5 rounded text-sm"
+                      >$f(x) = x$</span
+                    >
+                  </div>
+                  <p class="text-slate-500 dark:text-slate-400 text-xs mb-2">
+                    قيمة المخرجات تساوي المدخلات دائماً.
+                  </p>
+                  <div
+                    class="text-[11px] bg-white dark:bg-slate-900 p-2 rounded border border-slate-100 dark:border-slate-700 text-slate-600 dark:text-slate-300"
+                  >
+                    <span class="font-bold text-blue-600">مثال:</span> إذا كان
+                    $x=3$ فإن $f(3) = 3$.
+                  </div>
+                </div>
+                <div
+                  class="border border-slate-200 dark:border-slate-700 rounded-xl p-4 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors"
+                >
+                  <div class="flex justify-between items-center mb-2">
+                    <strong class="text-slate-800 dark:text-slate-200 text-sm"
+                      >الدالة الخطية</strong
+                    >
+                    <span
+                      class="math-text text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/30 px-2 py-0.5 rounded text-sm"
+                      >$f(x) = ax + b$</span
+                    >
+                  </div>
+                  <p class="text-slate-500 dark:text-slate-400 text-xs mb-2">
+                    الدرجة الأولى. تمثل بخط مستقيم مائل. لحل $f(x)=0$ نساويها
+                    بالصفر.
+                  </p>
+                  <div
+                    class="text-[11px] bg-white dark:bg-slate-900 p-2 rounded border border-slate-100 dark:border-slate-700 text-slate-600 dark:text-slate-300"
+                  >
+                    <span class="font-bold text-blue-600">مثال:</span> $f(x) =
+                    2x - 1$. حل $f(x)=0 \Rightarrow 2x-1=0 \Rightarrow x=0.5$.
+                  </div>
+                </div>
+                <div
+                  class="border border-slate-200 dark:border-slate-700 rounded-xl p-4 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors"
+                >
+                  <div class="flex justify-between items-center mb-2">
+                    <strong class="text-slate-800 dark:text-slate-200 text-sm"
+                      >الدالة التكعيبية</strong
+                    >
+                    <span
+                      class="math-text text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/30 px-2 py-0.5 rounded text-sm"
+                      >$ax^3 + bx^2 + ...$</span
+                    >
+                  </div>
+                  <p class="text-slate-500 dark:text-slate-400 text-xs mb-2">
+                    دالة من الدرجة الثالثة. لها نقطة انقلاب.
+                  </p>
+                  <div
+                    class="text-[11px] bg-white dark:bg-slate-900 p-2 rounded border border-slate-100 dark:border-slate-700 text-slate-600 dark:text-slate-300"
+                  >
+                    <span class="font-bold text-blue-600">مثال:</span> $f(x) =
+                    x^3$ (نقطة الانقلاب عند $(0,0)$).
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="mt-4 border border-slate-200 dark:border-slate-700 rounded-xl p-4 bg-slate-50/50 dark:bg-slate-800/30"
+              >
+                <div
+                  class="flex justify-between items-start sm:items-center flex-col sm:flex-row mb-2 gap-2"
+                >
+                  <strong class="text-slate-800 dark:text-slate-200 text-sm"
+                    >الدالة التربيعية (الدرجة الثانية)</strong
+                  >
+                  <span
+                    class="math-text text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/30 px-2 py-0.5 rounded text-sm"
+                    >$f(x) = ax^2 + bx + c$</span
+                  >
+                </div>
+                <p
+                  class="text-slate-600 dark:text-slate-400 text-xs leading-relaxed mb-3"
+                >
+                  رأس المنحنى عند
+                  <span
+                    class="math-text inline-block bg-white dark:bg-slate-700 px-1 rounded border border-slate-200 dark:border-slate-600"
+                    >$( \frac{-b}{2a} , f(\frac{-b}{2a}) )$</span
+                  >. <br />تكون نهاية
+                  <span class="text-red-500 font-bold">صغرى</span> إذا كان $a$
+                  موجب (منحنى لأعلى)، ونهاية
+                  <span class="text-green-500 font-bold">عظمى</span> إذا كان $a$
+                  سالب (منحنى لأسفل).
+                </p>
+                <div
+                  class="text-[11px] sm:text-xs bg-white dark:bg-slate-900 p-2.5 rounded-lg border border-slate-200 dark:border-slate-600 text-slate-600 dark:text-slate-300"
+                >
+                  <span class="font-bold text-blue-600">مثال:</span> $f(x) = x^2
+                  - 4$. بما أن معامل $x^2$ موجب ($a=1$)، فرأس المنحنى هو نهاية
+                  صغرى عند $(0, -4)$. وجذور المعادلة $f(x)=0$ هي $x=2, x=-2$.
+                </div>
+              </div>
+
+              <div
+                class="mt-5 p-4 bg-emerald-50 dark:bg-emerald-900/20 rounded-xl border border-emerald-200 dark:border-emerald-800/50 flex items-start gap-3"
+              >
+                <span class="text-xl mt-0.5">💼</span>
+                <div class="w-full">
+                  <strong
+                    class="text-emerald-900 dark:text-emerald-300 text-sm block mb-1"
+                    >التطبيق التجاري (دالة التكلفة)</strong
+                  >
+                  <div
+                    class="math-text text-emerald-800 dark:text-emerald-200/90 text-sm font-bold bg-white/60 dark:bg-black/20 px-3 py-2 rounded-lg inline-block border border-emerald-100 dark:border-emerald-800 mb-2"
+                  >
+                    $y = \text{التكلفة الثابتة} + (\text{التكلفة المتغيرة
+                    للوحدة} \times x)$
+                  </div>
+                  <div
+                    class="text-[11px] sm:text-xs bg-white/60 dark:bg-emerald-900/40 p-2 rounded-lg border border-emerald-100 dark:border-emerald-800/50 text-emerald-800 dark:text-emerald-200"
+                  >
+                    <span class="font-bold">مثال:</span> تكلفة ثابتة 2000
+                    ومتغيرة 25. الدالة $y = 2000 + 25x$. لإنتاج 10 وحدات
+                    $\Rightarrow y = 2000 + 25(10) = 2250$.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. المصفوفات -->
+          <div
+            class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm hover:shadow-md transition-shadow overflow-hidden border border-slate-200 dark:border-slate-700 flex flex-col"
+          >
+            <div
+              class="bg-slate-50 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-700 px-5 py-4"
+            >
+              <h3
+                class="text-lg sm:text-xl font-extrabold text-blue-800 dark:text-blue-400 flex items-center gap-2"
+              >
+                <span>🧮</span> المصفوفات والمحددات
+              </h3>
+            </div>
+            <div
+              class="p-5 sm:p-6 flex-1 text-sm text-slate-700 dark:text-slate-300"
+            >
+              <div class="space-y-3">
+                <h4
+                  class="font-bold text-blue-800 dark:text-blue-300 mb-2 border-b border-slate-200 dark:border-slate-700 pb-1"
+                >
+                  أنواع وخصائص المصفوفات:
+                </h4>
+
+                <div
+                  class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded border border-slate-100 dark:border-slate-700"
+                >
+                  <div class="flex justify-between items-center mb-1">
+                    <span class="font-bold">درجة (رتبة) المصفوفة</span>
+                    <span
+                      class="math-text bg-slate-200 dark:bg-slate-600 px-2 py-0.5 rounded text-xs"
+                      >صفوف $\times$ أعمدة ($m \times n$)</span
+                    >
+                  </div>
+                  <div class="text-[11px] text-slate-500 dark:text-slate-400">
+                    <span class="font-bold text-blue-600">مثال:</span> مصفوفة
+                    بها 3 صفوف وعمودين رتبتها $3 \times 2$.
+                  </div>
+                </div>
+
+                <div
+                  class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded border border-slate-100 dark:border-slate-700"
+                >
+                  <div class="flex justify-between items-center mb-1">
+                    <span class="font-bold"
+                      >المصفوفة المربعة / الصف / العمود</span
+                    >
+                  </div>
+                  <div
+                    class="text-[11px] text-slate-500 dark:text-slate-400 space-y-1"
+                  >
+                    <div>
+                      <span class="font-bold text-blue-600">المربعة:</span>
+                      صفوفها = أعمدتها. (مثال: $2 \times 2$)
+                    </div>
+                    <div>
+                      <span class="font-bold text-blue-600">مصفوفة الصف:</span>
+                      صف واحد $1 \times n$. (مثال: $D=[4~2~-8]$)
+                    </div>
+                    <div>
+                      <span class="font-bold text-blue-600"
+                        >مصفوفة العمود:</span
+                      >
+                      عمود واحد $m \times 1$. (مثال: $K=[-4; 3]$)
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded border border-slate-100 dark:border-slate-700"
+                >
+                  <div class="flex justify-between items-center mb-1">
+                    <span class="font-bold"
+                      >الوحدة (I) / الصفرية (O) / القياسية / القطرية</span
+                    >
+                  </div>
+                  <div
+                    class="text-[11px] text-slate-500 dark:text-slate-400 space-y-1"
+                  >
+                    <div>
+                      <span class="font-bold text-blue-600">الوحدة:</span> قطرها
+                      الرئيسي 1 والباقي صفر. (مثال: $I=[1~0; 0~1]$)
+                    </div>
+                    <div>
+                      <span class="font-bold text-blue-600">القياسية:</span>
+                      عناصر القطر الرئيسي متساوية. (مثال: $[5~0; 0~5]$)
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded border border-slate-100 dark:border-slate-700"
+                >
+                  <div class="flex justify-between items-center mb-1">
+                    <span class="font-bold text-red-600 dark:text-red-400"
+                      >المصفوفة المفردة</span
+                    >
+                    <span
+                      class="math-text font-bold text-xs bg-red-50 dark:bg-red-900/30 text-red-700 dark:text-red-300 px-2 rounded"
+                      >$|A| = 0$</span
+                    >
+                  </div>
+                  <div class="text-[11px] text-slate-500 dark:text-slate-400">
+                    <span class="font-bold text-blue-600">مثال:</span> $A=[2~3;
+                    4~6] \Rightarrow (2\times6) - (3\times4) = 0$.
+                  </div>
+                </div>
+
+                <div
+                  class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded border border-slate-100 dark:border-slate-700"
+                >
+                  <div class="flex justify-between items-center mb-1">
+                    <span class="font-bold"
+                      >مبدول المصفوفة ($A^T$) والمتماثلة</span
+                    >
+                    <span
+                      class="math-text font-bold text-xs bg-slate-200 dark:bg-slate-600 px-2 rounded"
+                      >$A = A^T$</span
+                    >
+                  </div>
+                  <div
+                    class="text-[11px] text-slate-500 dark:text-slate-400 space-y-1"
+                  >
+                    <div>
+                      <span class="font-bold text-blue-600">المبدول:</span>
+                      تبديل الصفوف بالأعمدة. (مثال: $[1~2]^T = [1; 2]$)
+                    </div>
+                    <div>
+                      <span class="font-bold text-blue-600">المتماثلة:</span>
+                      تتساوى مع مبدولها.
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded border border-slate-100 dark:border-slate-700"
+                >
+                  <div class="flex justify-between items-center mb-1">
+                    <span class="font-bold text-blue-600 dark:text-blue-400"
+                      >أثر المصفوفة (Trace)</span
+                    >
+                  </div>
+                  <div class="text-[11px] text-slate-500 dark:text-slate-400">
+                    ناتج جمع عناصر القطر الرئيسي.
+                    <span class="font-bold text-blue-600">مثال:</span> $A=[2~0;
+                    0~5] \Rightarrow tr(A) = 2+5=7$.
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="mt-4 p-3 bg-blue-50 dark:bg-blue-900/20 rounded-xl border border-blue-100 dark:border-blue-800/50"
+              >
+                <strong
+                  class="text-blue-800 dark:text-blue-300 block mb-1 text-xs sm:text-sm"
+                  >📌 شرط ضرب المصفوفات:</strong
+                >
+                <p
+                  class="text-slate-600 dark:text-slate-400 text-xs font-medium mb-1"
+                >
+                  عدد
+                  <span class="text-blue-600 dark:text-blue-400 font-bold"
+                    >أعمدة</span
+                  >
+                  المصفوفة الأولى = عدد
+                  <span class="text-blue-600 dark:text-blue-400 font-bold"
+                    >صفوف</span
+                  >
+                  المصفوفة الثانية.
+                </p>
+                <div
+                  class="text-[11px] bg-white/60 dark:bg-slate-800/60 p-1.5 rounded text-slate-500 dark:text-slate-400"
+                >
+                  <span class="font-bold">مثال:</span> ضرب مصفوفة ($2 \times 3$)
+                  في مصفوفة ($3 \times 4$) يُنتج مصفوفة ($2 \times 4$).
+                </div>
+              </div>
+
+              <div
+                class="mt-3 p-3 bg-slate-50 dark:bg-slate-700/30 rounded-xl border border-slate-200 dark:border-slate-600"
+              >
+                <strong
+                  class="text-slate-800 dark:text-slate-200 block mb-1 text-xs sm:text-sm"
+                  >📐 حل المعادلات (قاعدة كرامر) ومحدد الثنائية:</strong
+                >
+                <p class="text-slate-500 dark:text-slate-400 text-xs mb-2">
+                  المحدد الثنائي = (القطر الرئيسي)
+                  <strong class="text-red-500 mx-1">-</strong> (القطر الآخر).
+                </p>
+                <div
+                  class="text-[11px] bg-white dark:bg-slate-800 p-2 rounded border border-slate-100 dark:border-slate-600 text-slate-600 dark:text-slate-300 space-y-1"
+                >
+                  <div>
+                    <span class="font-bold text-blue-600">قاعدة كرامر:</span> $x
+                    = \frac{\Delta_x}{\Delta}$ ، $y = \frac{\Delta_y}{\Delta}$
+                  </div>
+                  <div>
+                    <span class="font-bold text-blue-600">مثال:</span> إذا كانت
+                    $\Delta = -2$ و $\Delta_x = -2$ فإن $x = \frac{-2}{-2} = 1$.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. المتتابعات (Spans 2 columns on large screens) -->
+          <div
+            class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm hover:shadow-md transition-shadow overflow-hidden border border-slate-200 dark:border-slate-700 flex flex-col lg:col-span-2"
+          >
+            <div
+              class="bg-slate-50 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-700 px-5 py-4"
+            >
+              <h3
+                class="text-lg sm:text-xl font-extrabold text-blue-800 dark:text-blue-400 flex items-center gap-2"
+              >
+                <span>♾️</span> المتتابعات والمتسلسلات
+              </h3>
+            </div>
+            <div class="p-5 sm:p-8">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- الحسابية -->
+                <div
+                  class="bg-blue-50/60 dark:bg-slate-900/40 p-5 sm:p-6 rounded-2xl border border-blue-100 dark:border-blue-900/50 shadow-sm relative overflow-hidden"
+                >
+                  <div
+                    class="absolute top-0 right-0 w-2 h-full bg-blue-500 rounded-r-2xl"
+                  ></div>
+                  <h4
+                    class="text-lg font-extrabold text-blue-800 dark:text-blue-300 mb-4 flex items-center gap-2"
+                  >
+                    <span
+                      class="bg-blue-200 dark:bg-blue-800 p-1.5 rounded-lg text-sm"
+                      >➕</span
+                    >
+                    المتتابعة الحسابية
+                  </h4>
+                  <ul
+                    class="space-y-4 text-sm text-slate-700 dark:text-slate-300"
+                  >
+                    <li>
+                      <span
+                        class="block text-slate-500 dark:text-slate-400 text-xs mb-1"
+                        >الأساس (الفرق الثابت):</span
+                      >
+                      <div
+                        class="math-text bg-white dark:bg-slate-800 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 font-bold mb-1"
+                      >
+                        $d = a_{n+1} - a_n$
+                      </div>
+                      <div
+                        class="text-[11px] bg-white/60 dark:bg-slate-800/60 p-1.5 rounded text-slate-500"
+                      >
+                        <span class="font-bold text-blue-600">مثال:</span>
+                        المتتابعة $2, 5, 8... \Rightarrow d=3$
+                      </div>
+                    </li>
+                    <li>
+                      <span
+                        class="block text-slate-500 dark:text-slate-400 text-xs mb-1"
+                        >الحد النوني:</span
+                      >
+                      <div
+                        class="math-text bg-white dark:bg-slate-800 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 font-bold mb-1"
+                      >
+                        $a_n = a_1 + (n-1)d$
+                      </div>
+                      <div
+                        class="text-[11px] bg-white/60 dark:bg-slate-800/60 p-1.5 rounded text-slate-500"
+                      >
+                        <span class="font-bold text-blue-600">مثال:</span> الحد
+                        الثالث $a_3 = 2 + (3-1)3 = 8$
+                      </div>
+                    </li>
+                    <li>
+                      <span
+                        class="block text-slate-500 dark:text-slate-400 text-xs mb-1"
+                        >مجموع $n$ من الحدود:</span
+                      >
+                      <div
+                        class="math-text bg-white dark:bg-slate-800 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 font-bold text-center block w-full mb-2"
+                      >
+                        $S_n = \frac{n}{2}[2a_1 + (n-1)d]$
+                      </div>
+                      <div
+                        class="text-center text-xs text-slate-500 dark:text-slate-400 mb-2"
+                      >
+                        أو (بمعلومية الحد الأخير)
+                      </div>
+                      <div
+                        class="math-text bg-white dark:bg-slate-800 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 font-bold text-center block w-full mb-1"
+                      >
+                        $S_n = \frac{n}{2}[a_1 + a_n]$
+                      </div>
+                      <div
+                        class="text-[11px] bg-white/60 dark:bg-slate-800/60 p-1.5 rounded text-slate-500"
+                      >
+                        <span class="font-bold text-blue-600">مثال:</span> مجموع
+                        أول 3 حدود $S_3 = \frac{3}{2}(2+8) = 15$
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+
+                <!-- الهندسية -->
+                <div
+                  class="bg-purple-50/60 dark:bg-slate-900/40 p-5 sm:p-6 rounded-2xl border border-purple-100 dark:border-purple-900/50 shadow-sm relative overflow-hidden"
+                >
+                  <div
+                    class="absolute top-0 right-0 w-2 h-full bg-purple-500 rounded-r-2xl"
+                  ></div>
+                  <h4
+                    class="text-lg font-extrabold text-purple-800 dark:text-purple-300 mb-4 flex items-center gap-2"
+                  >
+                    <span
+                      class="bg-purple-200 dark:bg-purple-800 p-1.5 rounded-lg text-sm"
+                      >✖️</span
+                    >
+                    المتتابعة الهندسية
+                  </h4>
+                  <ul
+                    class="space-y-4 text-sm text-slate-700 dark:text-slate-300"
+                  >
+                    <li>
+                      <span
+                        class="block text-slate-500 dark:text-slate-400 text-xs mb-1"
+                        >الأساس (خارج القسمة الثابت):</span
+                      >
+                      <div
+                        class="math-text bg-white dark:bg-slate-800 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 font-bold mb-1"
+                      >
+                        $r = \frac{a_{n+1}}{a_n}$
+                      </div>
+                      <div
+                        class="text-[11px] bg-white/60 dark:bg-slate-800/60 p-1.5 rounded text-slate-500"
+                      >
+                        <span class="font-bold text-purple-600">مثال:</span>
+                        المتتابعة $3, 6, 12... \Rightarrow r=2$
+                      </div>
+                    </li>
+                    <li>
+                      <span
+                        class="block text-slate-500 dark:text-slate-400 text-xs mb-1"
+                        >الحد النوني:</span
+                      >
+                      <div
+                        class="math-text bg-white dark:bg-slate-800 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 font-bold mb-1"
+                      >
+                        $a_n = a_1 \times r^{n-1}$
+                      </div>
+                      <div
+                        class="text-[11px] bg-white/60 dark:bg-slate-800/60 p-1.5 rounded text-slate-500"
+                      >
+                        <span class="font-bold text-purple-600">مثال:</span>
+                        الحد الثالث $a_3 = 3(2^2) = 12$
+                      </div>
+                    </li>
+                    <li>
+                      <span
+                        class="block text-slate-500 dark:text-slate-400 text-xs mb-1"
+                        >المجموع لعدد $n$:</span
+                      >
+                      <div
+                        class="math-text bg-white dark:bg-slate-800 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 font-bold text-center block w-full mb-1"
+                      >
+                        $S_n = a_1(\frac{r^n - 1}{r - 1})$
+                      </div>
+                      <div
+                        class="text-[11px] bg-white/60 dark:bg-slate-800/60 p-1.5 rounded text-slate-500"
+                      >
+                        <span class="font-bold text-purple-600">مثال:</span>
+                        $S_3 = 3(\frac{2^3-1}{2-1}) = 21$
+                      </div>
+                    </li>
+                    <li>
+                      <span
+                        class="block text-slate-500 dark:text-slate-400 text-xs mb-1"
+                        >المجموع اللانهائي
+                        <span class="text-rose-500 font-bold ml-1"
+                          >(بشرط $|r| < 1$)</span
+                        >:</span
+                      >
+                      <div
+                        class="math-text bg-white dark:bg-slate-800 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 font-bold text-center block w-full text-rose-700 dark:text-rose-400 border-rose-200 dark:border-rose-900/50 mb-1"
+                      >
+                        $S_\infty = \frac{a_1}{1 - r}$
+                      </div>
+                      <div
+                        class="text-[11px] bg-white/60 dark:bg-slate-800/60 p-1.5 rounded text-slate-500"
+                      >
+                        <span class="font-bold text-purple-600">مثال:</span>
+                        $r=0.5, a_1=20 \Rightarrow S_\infty = \frac{20}{0.5} =
+                        40$
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+
+                <!-- مجاميع خاصة -->
+                <div
+                  class="md:col-span-2 bg-slate-50 dark:bg-slate-900/50 p-5 rounded-2xl border border-slate-200 dark:border-slate-700"
+                >
+                  <h4
+                    class="text-base font-extrabold text-slate-800 dark:text-slate-200 mb-4 border-b border-slate-200 dark:border-slate-600 pb-2"
+                  >
+                    مجموع المتسلسلات الخاصة (للأعداد الطبيعية)
+                  </h4>
+                  <div
+                    class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center"
+                  >
+                    <div
+                      class="bg-white dark:bg-slate-800 p-3 rounded-xl border border-slate-100 dark:border-slate-700 shadow-sm"
+                    >
+                      <span
+                        class="block text-slate-500 dark:text-slate-400 text-xs mb-2"
+                        >الأعداد الطبيعية</span
+                      >
+                      <span
+                        class="math-text font-bold text-blue-700 dark:text-blue-400 block mb-2"
+                        >$\sum n = \frac{n(n+1)}{2}$</span
+                      >
+                      <div
+                        class="text-[10px] sm:text-[11px] bg-slate-50 dark:bg-slate-700 p-1.5 rounded text-slate-500"
+                      >
+                        <span class="font-bold text-blue-600"
+                          >مثال للعدد 3:</span
+                        >
+                        $3(4)/2 = 6$
+                      </div>
+                    </div>
+                    <div
+                      class="bg-white dark:bg-slate-800 p-3 rounded-xl border border-slate-100 dark:border-slate-700 shadow-sm"
+                    >
+                      <span
+                        class="block text-slate-500 dark:text-slate-400 text-xs mb-2"
+                        >مربعات الأعداد</span
+                      >
+                      <span
+                        class="math-text font-bold text-blue-700 dark:text-blue-400 block mb-2"
+                        >$\sum n^2 = \frac{n(n+1)(2n+1)}{6}$</span
+                      >
+                      <div
+                        class="text-[10px] sm:text-[11px] bg-slate-50 dark:bg-slate-700 p-1.5 rounded text-slate-500"
+                      >
+                        <span class="font-bold text-blue-600"
+                          >مثال للعدد 3:</span
+                        >
+                        $3(4)(7)/6 = 14$
+                      </div>
+                    </div>
+                    <div
+                      class="bg-white dark:bg-slate-800 p-3 rounded-xl border border-slate-100 dark:border-slate-700 shadow-sm"
+                    >
+                      <span
+                        class="block text-slate-500 dark:text-slate-400 text-xs mb-2"
+                        >مكعبات الأعداد</span
+                      >
+                      <span
+                        class="math-text font-bold text-blue-700 dark:text-blue-400 block mb-2"
+                        >$\sum n^3 = \frac{n^2(n+1)^2}{4}$</span
+                      >
+                      <div
+                        class="text-[10px] sm:text-[11px] bg-slate-50 dark:bg-slate-700 p-1.5 rounded text-slate-500"
+                      >
+                        <span class="font-bold text-blue-600"
+                          >مثال للعدد 3:</span
+                        >
+                        $9(16)/4 = 36$
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Scripts & Data -->
+    <script>
+      // Dark Mode Logic
+      const htmlEl = document.documentElement;
+      const toggleBtn = document.getElementById("theme-toggle");
+
+      function initTheme() {
+        const stored = localStorage.getItem("theme");
+        if (
+          stored === "dark" ||
+          (!stored && window.matchMedia("(prefers-color-scheme: dark)").matches)
+        ) {
+          htmlEl.classList.add("dark");
+          toggleBtn.innerText = "☀️";
+        } else {
+          htmlEl.classList.remove("dark");
+          toggleBtn.innerText = "🌙";
+        }
+      }
+      initTheme();
+
+      function toggleDarkMode() {
+        if (htmlEl.classList.contains("dark")) {
+          htmlEl.classList.remove("dark");
+          localStorage.setItem("theme", "light");
+          toggleBtn.innerText = "🌙";
+        } else {
+          htmlEl.classList.add("dark");
+          localStorage.setItem("theme", "dark");
+          toggleBtn.innerText = "☀️";
+        }
+      }
+
+      // Data
+      const mcqData = [{"q": "اذا كان $A=\\{a,b\\}, B=\\{b,c,d\\}$ فان $A\\cup B$ يساوي", "o": ["{a, b, c, d}", "{b, c, d}", "{d}", "{b}"], "a": 0, "hint": "فاكر ∪؟ ده الاتحاد: كل عناصر المجموعتين مع بعض، والعنصر المتكرر يتحسب مرة واحدة.", "h": "الاتحاد يجمع كل العناصر بدون تكرار.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة، ومتممة الاتحاد = تقاطع المتممتين (دي مورجان)."}, {"q": "المتغير .... هو المتغير الذي تتحدد قيمته بناءا على متغيرات اخري ويعتبر هو مخرجات الدالة", "o": ["المتغير المستقل", "المتغير الوهمي", "المتغير التابع", "المتغير الوسيط"], "a": 2, "hint": "السؤال بيقول «مخرجات الدالة» — فكر في المتغير اللي بيتحسب بعد ما تحط قيمة التاني.", "h": "التابع يتأثر ويعد مخرجات.", "lec": "من محاضرة الدوال: المتغير المستقل هو المدخلات، والتابع هو المخرجات، ودرجة الدالة بتتحدد بأعلى أس في المتغير."}, {"q": "المتغير .... هو مدخلات الدالة وتتحدد على أساسها قيم مخرجات الدالة", "o": ["المتغير التابع", "المتغير المستقل", "المتغير الوهمي", "المتغير الوسيط"], "a": 1, "hint": "«مدخلات الدالة» هي اللي انت بتحطها بنفسك قبل أي حساب.", "h": "المستقل هو المدخل الذي نتحكم به.", "lec": "من محاضرة الدوال: المتغير المستقل هو المدخلات، والتابع هو المخرجات، ودرجة الدالة بتتحدد بأعلى أس في المتغير."}, {"q": ".... هي دالة من الدرجة الصفرية", "o": ["الدالة التربيعية", "الدالة الخطية", "الدالة الثابتة", "الدالة التكعيبة"], "a": 2, "hint": "درجة صفر يعني مفيش x خالص في الدالة — إيه الشكل اللي بيفضل ثابت مهما اتغير x؟", "h": "الثابتة لا تحتوي على المتغير المستقل.", "lec": "من محاضرة الدوال: المتغير المستقل هو المدخلات، والتابع هو المخرجات، ودرجة الدالة بتتحدد بأعلى أس في المتغير."}, {"q": "المطلوب إيجاد $B - A$ إذا كان $A=\\{4,7,9,11\\}, B=\\{5,2,9,10,11\\}$", "o": ["{9,11}", "{5,2,10}", "{5,2,10,11}", "{2,4,5,7,9,10,11}"], "a": 1, "hint": "B − A معناها: ابدأ بـ B وشيل منها أي عنصر موجود في A. متلخبطش مع A − B.", "h": "العناصر الموجودة في B وليست في A.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة، والفرق A−B = عناصر A اللي مش في B."}, {"q": "المطلوب إيجاد $A - B$ إذا كان $A=\\{4,7,9,11\\}, B=\\{5,2,9,10,11\\}$", "o": ["{9,11}", "{5,2,10}", "{4,7}", "{2,4,5,7,9,10,11}"], "a": 2, "hint": "A − B معناها: عناصر A بس، بعد شيل اللي موجود في B.", "h": "العناصر الموجودة في A وليست في B.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة، والفرق A−B = عناصر A اللي مش في B."}, {"q": "يساوي (مكمل A) $\\overline{A}$ اذا كان $\\Omega=\\{a,b,c,d,e,f\\}, A=\\{a,b,f\\}$", "o": ["{c, d, e}", "{a, d}", "{a, b, f}", "{e, f}"], "a": 0, "hint": "المتممة على Ω: خد كل عناصر Ω اللي مش في A.", "h": "العناصر في الشاملة وليست في A.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة، والفرق A−B = عناصر A اللي مش في B."}, {"q": "المطلوب إيجاد $A\\cap B$ إذا كان $A=\\{4,7,9,11\\}, B=\\{5,2,9,10,11\\}$", "o": ["{9,11}", "{5,2,10,11}", "{5,2,10}", "{2,4,5,7,9,10,11}"], "a": 0, "hint": "∩ = العناصر المشتركة بس. اللي مش موجود في الاتنين مايتحسبش.", "h": "التقاطع يعني العناصر المشتركة.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة، ومتممة الاتحاد = تقاطع المتممتين (دي مورجان)."}, {"q": "المتغير التابع هو المتغير الذي تتحدد قيمته بناءا على متغيرات اخري ويعتبر", "o": ["مخرجات الدالة", "مدخلات الدالة", "أ وب معا", "غير ذلك"], "a": 0, "hint": "«مخرجات الدالة» هي النتيجة اللي بتطلع من الدالة — اسمها المتغير التابع.", "h": "التابع دائماً هو المخرجات.", "lec": "من محاضرة الدوال: المتغير المستقل هو المدخلات، والتابع هو المخرجات، ودرجة الدالة بتتحدد بأعلى أس في المتغير."}, {"q": "يقصد بعملية .... أخذ العناصر المشتركة بين مجموعتين أو أكثر", "o": ["الاتحاد", "التقاطع", "الفرق", "غير ذلك"], "a": 1, "hint": "«العناصر المشتركة» = ∩. الاتحاد بيجمع كل حاجة.", "h": "التقاطع يختص بالمشترك فقط.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة."}, {"q": "إذا كانت التكلفة الثابتة 7000 جنيه والتكلفة المتغيرة 27 جنيه للوحدة. عبر عن دالة التكلفة كدالة خطية", "o": ["$y=7000$", "$y=7000+27x$", "$y=7000+27$", "$y=27x$"], "a": 1, "hint": "دالة التكلفة: الثابت لوحده + (المتغير × عدد الوحدات). خلي بالك مين الثابت ومين المتغير في الأرقام.", "h": "دالة التكلفة = الثابتة + (المتغيرة * س).", "lec": "من محاضرة الدوال: المتغير المستقل هو المدخلات، والتابع هو المخرجات، ودرجة الدالة بتتحدد بأعلى أس في المتغير."}, {"q": ".... هي دالة من الدرجة الثالثة", "o": ["الدالة الخطية", "الدالة التكعيبة", "الدالة التربيعية", "الدالة الثابتة"], "a": 1, "hint": "الدرجة = أعلى أس. «ثالثة» يعني x³.", "h": "الدرجة الثالثة تعني تكعيبية.", "lec": "من محاضرة الدوال: المتغير المستقل هو المدخلات، والتابع هو المخرجات، ودرجة الدالة بتتحدد بأعلى أس في المتغير."}, {"q": "يعتبر العدد 0.12542835141 عددا", "o": ["نسبي", "طبيعي", "غير نسبي", "كلي"], "a": 2, "hint": "بص على الأرقام بعد العلامة العشرية: لو مفيش نمط بيتكرر يبقى العدد مش نسبي.", "h": "عشري غير منتهي وغير دوري.", "lec": "من محاضرة الأعداد: العدد النسبي هو اللي ينفع يتحول لكسر عشري منتهٍ أو دوري، وغير النسبي زي الجذور وπ."}, {"q": "يعتبر العدد 0.725725725725 عددا", "o": ["نسبي", "طبيعي", "غير نسبي", "كلي"], "a": 0, "hint": "شوف الجزء العشري: فيه تكرار؟ لو آه، ينفع تكتبه ككسر.", "h": "لأنه عشري دوري متكرر.", "lec": "من محاضرة الأعداد: العدد النسبي هو اللي ينفع يتحول لكسر عشري منتهٍ أو دوري، وغير النسبي زي الجذور وπ."}, {"q": "يعتبر العدد 27 عددا", "o": ["نسبي", "طبيعي", "غير نسبي", "كلي"], "a": 1, "hint": "27 من غير كسر ولا علامة — أي نوع أعداد ده؟", "h": "عدد صحيح موجب يستخدم للعد.", "lec": "من محاضرة الأعداد: العدد النسبي هو اللي ينفع يتحول لكسر عشري منتهٍ أو دوري، وغير النسبي زي الجذور وπ."}, {"q": "يعتبر العدد 9 عددا", "o": ["صحيح", "طبيعي", "غير نسبي", "كلي"], "a": 1, "hint": "9 = 3×3، عدد صحيح موجب من غير كسر.", "h": "عدد طبيعي.", "lec": "من محاضرة الأعداد: العدد النسبي هو اللي ينفع يتحول لكسر عشري منتهٍ أو دوري، وغير النسبي زي الجذور وπ."}, {"q": ".... هي الدالة التي يكون فيها قيمة (X) مساوية لقيمة f(x) دائما", "o": ["الدالة التربيعية", "الدالة المحايدة", "الدالة الثابتة", "الدالة التكعيبة"], "a": 1, "hint": "f(x) = x: أي قيمة تدخلها تطلع زي ما هي.", "h": "المحايدة تعيد نفس القيمة المدخلة.", "lec": "من محاضرة الدوال: المتغير المستقل هو المدخلات، والتابع هو المخرجات، ودرجة الدالة بتتحدد بأعلى أس في المتغير."}, {"q": "إذا كانت التكلفة الثابتة 2000 والمتغيرة 25. عبر عن دالة التكلفة كدالة خطية", "o": ["$y=2000$", "$y=2000+25x$", "$y=2000+25$", "$y=25x$"], "a": 1, "hint": "نفس فكرة دالة التكلفة بس الأرقام اتغيرت — متخلطش بين 2000 و25.", "h": "صيغة التكلفة الكلية.", "lec": "من محاضرة الدوال: المتغير المستقل هو المدخلات، والتابع هو المخرجات، ودرجة الدالة بتتحدد بأعلى أس في المتغير."}, {"q": "اوجد المدي إذا كان $y=5$", "o": ["]5,\\infty[", "]-8,8[", "{5}", "[5,\\infty["], "a": 2, "hint": "y = 5 ثابتة. المدى هو كل القيم اللي y بتاخدها.", "h": "دالة ثابتة فمدى خروجها هو 5 دائماً.", "lec": "من محاضرة الدوال: الدالة الثابتة y = قيمة ثابتة ومداها هذه القيمة نفسها، ودخل المندوب بالعمولة بيبدأ من الحد اللي العمولة بتتحقق عنده."}, {"q": ".... ترسم بخط افقي موازي محور السينات", "o": ["الدالة التربيعية", "الدالة الخطية", "الدالة الثابتة", "الدالة التكعيبة"], "a": 2, "hint": "دالة ثابتة معناها y مش بتتغير مهما اتغيرت x — شكلها إيه على الرسم؟", "h": "قيمة الدالة الثابتة لا تتغير.", "lec": "من محاضرة الدوال: الدالة الثابتة y = قيمة ثابتة ومداها هذه القيمة نفسها، ودخل المندوب بالعمولة بيبدأ من الحد اللي العمولة بتتحقق عنده."}, {"q": " مندوب مبيعات مرتبه الأساسي 500 جنيه بالشهر ويتقاضى عمولة 8% من قيمة المبيعات التي تزيد عن 6000 جنيه. عبر عن دخله الشهري كدالة في جملة المبيعات بالشهر:", "o": ["$y=500$", "$y=500+0.08x$", "$y=6000$", "$y=500+6000$"], "a": 1, "hint": "العمولة على اللي يزيد عن 6000 بس، مش على كل المبيعات.", "h": "الأساس 500 + نسبة 0.08 مضروبة في المتغير.", "lec": "من محاضرة الدوال: المتغير المستقل هو المدخلات، والتابع هو المخرجات، ودرجة الدالة بتتحدد بأعلى أس في المتغير."}, {"q": "حدد مجال هذه الدالة", "o": ["[500,\\infty[", "]-8,8[", "[0,\\infty[", "[6000,\\infty["], "a": 3, "hint": "المجال بيبدأ من الحد اللي عنده العمولة بتبدأ.", "h": "العمولة تطبق لما بعد الـ 6000.", "lec": "من محاضرة الدوال: المتغير المستقل هو المدخلات، والتابع هو المخرجات، ودرجة الدالة بتتحدد بأعلى أس في المتغير."}, {"q": "احسب دخله الإجمالي اذا حقق مبيعات قيمتها 5000", "o": ["500", "5000", "900", "5500"], "a": 0, "hint": "مبيعات 5000 أقل من 6000 — يبقى العمولة بتتحسب ولا لأ؟", "h": "لم يصل لحد العمولة (6000) فيأخذ الأساسي فقط.", "lec": "من محاضرة الدوال: الدالة الثابتة y = قيمة ثابتة ومداها هذه القيمة نفسها، ودخل المندوب بالعمولة بيبدأ من الحد اللي العمولة بتتحقق عنده."}, {"q": "احسب دخله الإجمالي اذا حقق مبيعات قيمتها 8000", "o": ["500", "8500", "900", "1140"], "a": 3, "hint": "8000 عدّت 6000 بـ2000 بس — العمولة على الزيادة.", "h": "بالتعويض: $y = 500 + 0.08(8000) = 1140$ بناء على حل البنك.", "lec": "من محاضرة الدوال: الدالة الثابتة y = قيمة ثابتة ومداها هذه القيمة نفسها، ودخل المندوب بالعمولة بيبدأ من الحد اللي العمولة بتتحقق عنده."}, {"q": "المطلوب إيجاد $B - A$ إذا كان $A=\\{4,7,9,11\\}, B=\\{5,2,9,10,11\\}$", "o": ["{9,11}", "{5,2,10,11}", "{5,2,10}", "{2,4,5,7,9,10,11}"], "a": 2, "hint": "B − A: ابدأ بـ B وشيل اللي في A.", "h": "هذا السؤال مكرر بالبنك.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة، والفرق A−B = عناصر A اللي مش في B."}, {"q": "يساوي (مكمل A) $\\overline{A}$ اذا كان $\\Omega=\\{a,b,c,d,e,f\\}, A=\\{a,b,f\\}$", "o": ["{c, d, e}", "{a, b, f}", "{c, d, f, e}", "{e, f}"], "a": 0, "hint": "المتممة: اللي ناقص من Ω.", "h": "العناصر في الشاملة وليست في A.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة، والفرق A−B = عناصر A اللي مش في B."}, {"q": "المطلوب إيجاد $A\\cap B$ إذا كان $A=\\{4\\}, B=\\{1,2,4\\}$", "o": ["{1,2,3,4,6}", "{1,2,3,5}", "{5}", "{4}"], "a": 3, "hint": "∩ = المشترك بس، والمجموعتين صغيرين — قارن عنصر عنصر.", "h": "العنصر المشترك هو 4.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة، ومتممة الاتحاد = تقاطع المتممتين (دي مورجان)."}, {"q": "فيكون A و B مجموعتان منفصلتان اذا كان $B=\\{0,2,9,10,11\\}$ و A:", "o": ["{4,7,11}", "{4,9,11}", "{4,7,9,11}", "{4,7,8,12}"], "a": 3, "hint": "مجموعتان منفصلتان = مفيش عنصر مشترك. شوف أي مجموعة مفيهاش أي رقم من B.", "h": "المجموعة الخالية من التقاطع مع B هي {4,7,8,12}.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة."}, {"q": "اوجد $A\\cap B$ إذا كان $U=\\{1,2,3,4,5,6\\}, A=\\{5,6\\}, B=\\{1,2,5\\}$", "o": ["{1,2,3,4,6}", "{5}", "{1,2,5,6}", "{3,4}"], "a": 1, "hint": "∩ = المشترك. A فيه 5 و6، وB فيه 1 و2 و5.", "h": "الرقم 5 فقط هو المشترك.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة، ومتممة الاتحاد = تقاطع المتممتين (دي مورجان)."}, {"q": "اوجد $A\\cup B$ لنفس المجموعات السابقة", "o": ["{1,2,3,4,6}", "{5}", "{1,2,5,6}", "{3,4}"], "a": 2, "hint": "∪ = كل العناصر بدون تكرار.", "h": "دمج كل عناصر A و B بدون تكرار.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة."}, {"q": "اوجد $\\overline{A}$ مكمل (A) لنفس المجموعات", "o": ["{1,2,3,4,6}", "{1,2,5,6}", "{5}", "{1,2,3,4}"], "a": 3, "hint": "متممة A = عناصر U اللي مش في A.", "h": "العناصر في الشاملة وليست في A.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة."}, {"q": "اوجد $A\\cup B$ مكمل", "o": ["{1,2,3,4,6}", "{1,2,5,6}", "{5}", "{3,4}"], "a": 3, "hint": "متممة الاتحاد = عناصر U اللي مش في A ولا B.", "h": "الاتحاد هو {1,2,5,6} ومكملته هي {3,4}.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة، ومتممة الاتحاد = تقاطع المتممتين (دي مورجان)."}, {"q": "اوجد $B - A$ لنفس المجموعات", "o": ["{1,2,3,4,6}", "{1,2,5,6}", "{1,2}", "{6}"], "a": 2, "hint": "B − A = عناصر B اللي مش في A.", "h": "في B وليس في A.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة."}, {"q": "اوجد $A\\cap B$ مكمل", "o": ["{1,2,3,4,6}", "{1,2,5,6}", "{5}", "{3,4}"], "a": 0, "hint": "متممة التقاطع = كل حاجة ما عدا المشترك.", "h": "التقاطع هو {5} ومكملته هي {1,2,3,4,6}.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة، ومتممة الاتحاد = تقاطع المتممتين (دي مورجان)."}, {"q": "اوجد $\\overline{B}$ مكمل (B) لنفس المجموعات", "o": ["{1,2,3,4,6}", "{1,2,5,6}", "{5}", "{3,4,6}"], "a": 3, "hint": "متممة B = عناصر U اللي مش في B.", "h": "العناصر في الشاملة وليست في B.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة."}, {"q": "اوجد $A\\cup B$ مكمل (مكرر بالبنك)", "o": ["{1,2,3,4,6}", "{1,2,5,6}", "{5}", "{3,4}"], "a": 3, "hint": "نفس السؤال اللي فوق — متممة الاتحاد.", "h": "الاتحاد هو {1,2,5,6} ومكملته هي {3,4}.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة، ومتممة الاتحاد = تقاطع المتممتين (دي مورجان)."}, {"q": "اوجد $A - B$ لنفس المجموعات", "o": ["{1,2,3,4,6}", "{1,2}", "{1,2,5,6}", "{6}"], "a": 3, "hint": "A − B = عناصر A اللي مش في B.", "h": "في A وليس في B.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة."}, {"q": "إذا كان $A=\\begin{bmatrix}0&2&6\\\\\\\\2&5&-4\\\\\\\\0&0&-1\\end{bmatrix}$ ما هي رتبة المصفوفة A", "o": ["(3X2)", "(1X3)", "(3X1)", "(3X3)"], "a": 3, "hint": "الرتبة = (عدد الصفوف × عدد الأعمدة). عدّهم مش أكتر.", "h": "رتبة المصفوفة تقاس بـ (صفوف × أعمدة).", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "إذا كان $B=\\begin{bmatrix}4&2\\\\\\\\6&9\\\\\\\\-1&4\\end{bmatrix}$ ما هي رتبة المصفوفة B", "o": ["(3X2)", "(1X3)", "(2X2)", "(3X3)"], "a": 0, "hint": "عدّ الصفوف الأول، بعدين الأعمدة.", "h": "3 صفوف وعمودان.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "إذا كان $D=\\begin{bmatrix}4&2&-8\\end{bmatrix}$ ما هي رتبة المصفوفة D", "o": ["(1X3)", "(2X3)", "(3X1)", "(3X3)"], "a": 0, "hint": "صف واحد بس — الرتبة (1 × عدد الأعمدة).", "h": "صف واحد و 3 أعمدة.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "إذا كان $E=\\begin{bmatrix}4&3\\\\\\\\1&-2\\end{bmatrix}$ ما هي رتبة المصفوفة E", "o": ["(3X2)", "(1X3)", "(2X2)", "(3X3)"], "a": 2, "hint": "مصفوفة 2×2 — الرتبة صفوف × أعمدة.", "h": "مصفوفة مربعة 2×2.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "إذا كان $A=\\begin{bmatrix}0&2&6\\\\\\\\2&5&-4\\\\\\\\0&0&-1\\end{bmatrix}$ ما هي قيمة العنصر $a_{23}$", "o": ["2", "-4", "6", "0"], "a": 1, "hint": "a₂₃ = الصف التاني، العمود التالت. متقراهاش بالعكس.", "h": "الصف الثاني، العمود الثالث.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "إذا كان $A=\\begin{bmatrix}0&2&6\\\\\\\\2&5&-4\\\\\\\\0&0&-1\\end{bmatrix}$ ما هي قيمة العنصر $a_{12}$", "o": ["2", "-4", "6", "0"], "a": 0, "hint": "a₁₂ = الصف الأول، العمود التاني.", "h": "الصف الأول، العمود الثاني.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "إذا كان $B=\\begin{bmatrix}4&2\\\\\\\\6&9\\\\\\\\-1&4\\end{bmatrix}$ ما هي قيمة العنصر $b_{21}$", "o": ["2", "4", "6", "0"], "a": 2, "hint": "b₂₁ = الصف التاني، العمود الأول.", "h": "الصف الثاني، العمود الأول.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "إذا كان $B=\\begin{bmatrix}4&2\\\\\\\\6&9\\\\\\\\-1&4\\end{bmatrix}$ ما هي قيمة العنصر $b_{32}$", "o": ["2", "-4", "4", "0"], "a": 2, "hint": "b₃₂ = الصف التالت، العمود التاني.", "h": "الصف الثالث، العمود الثاني.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "إذا كان $D=\\begin{bmatrix}4&2&-8\\end{bmatrix}$ ما هي قيمة العنصر $d_{13}$", "o": ["2", "-4", "4", "-8"], "a": 3, "hint": "d₁₃ = الصف الأول (صف واحد بس)، العمود التالت.", "h": "الصف الأول، العمود الثالث.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "إذا كان $B=\\begin{bmatrix}4&2\\\\\\\\6&9\\\\\\\\-1&4\\end{bmatrix}$ و $C=\\begin{bmatrix}2X+2&2\\\\\\\\6&y-3\\\\\\\\Z&4\\end{bmatrix}$ وكانت المصفوفة $B=C$ اوجد قيمة X", "o": ["6", "-1", "12", "1"], "a": 3, "hint": "تساوي المصفوفتين = كل عنصر يساوي نظيره. طابق b₁₁ مع c₁₁.", "h": "بمساواة العناصر المتناظرة 4 = 2x+2 إذن 2x=2 إذن x=1.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "إذا كان $B=\\begin{bmatrix}4&2\\\\\\\\6&9\\\\\\\\-1&4\\end{bmatrix}$ و $C=\\begin{bmatrix}2X+2&2\\\\\\\\6&y-3\\\\\\\\Z&4\\end{bmatrix}$ وكانت المصفوفة $B=C$ اوجد قيمة y", "o": ["6", "-1", "12", "1"], "a": 2, "hint": "طابق العنصر اللي فيه y مع نظيره في B وحل المعادلة.", "h": "9 = y-3 ومنها y=12.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "إذا كان $B=\\begin{bmatrix}4&2\\\\\\\\6&9\\\\\\\\-1&4\\end{bmatrix}$ و $C=\\begin{bmatrix}2X+2&2\\\\\\\\6&y-3\\\\\\\\Z&4\\end{bmatrix}$ وكانت المصفوفة $B=C$ اوجد قيمة Z", "o": ["6", "-1", "12", "1"], "a": 1, "hint": "z بيقابل عنصر في B — ساويه بيه.", "h": "مباشرة من مساواة العناصر.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "اوجد أثر المصفوفة $A=\\begin{bmatrix}0&2&6\\\\\\\\2&5&-4\\\\\\\\0&0&-1\\end{bmatrix}$", "o": ["-20", "4", "-5", "-4"], "a": 1, "hint": "الأثر = مجموع عناصر القطر الرئيسي (a₁₁ + a₂₂ + a₃₃).", "h": "مجموع القطر الرئيسي: 0 + 5 + (-1) = 4.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "اوجد قيمة المحدد للمصفوفة $F=\\begin{bmatrix}-8&1\\\\\\\\0&3\\end{bmatrix}$", "o": ["24", "12", "-24", "5"], "a": 2, "hint": "محدد 2×2 = (a×d) − (b×c). خد بالك من الإشارات.", "h": "حاصل ضرب القطر الرئيسي - الفرعي: (-8*3) - (1*0) = -24.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "اوجد قيمة المحدد للمصفوفة $E=\\begin{bmatrix}4&3\\\\\\\\1&-2\\end{bmatrix}$", "o": ["-11", "-1", "-5", "4"], "a": 0, "hint": "نفس القانون: (4×−2) − (3×1).", "h": "(4*-2) - (3*1) = -8 - 3 = -11.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "إذا كان $E=\\begin{bmatrix}4&3\\\\\\\\1&-2\\end{bmatrix}$ اوجد المصفوفة 2E", "o": ["$\\begin{bmatrix}8&6\\\\\\\\2&-4\\end{bmatrix}$", "$\\begin{bmatrix}4&3\\\\\\\\1&-2\\end{bmatrix}$", "$\\begin{bmatrix}12&2\\\\\\\\1&-5\\end{bmatrix}$", "غير ذلك"], "a": 0, "hint": "الضرب في عدد ثابت = اضرب كل عنصر.", "h": "ضرب كل عنصر في 2.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "إذا كان $E=\\begin{bmatrix}4&3\\\\\\\\1&-2\\end{bmatrix}$ و $F=\\begin{bmatrix}-8&1\\\\\\\\0&3\\end{bmatrix}$ اوجد E + F", "o": ["$\\begin{bmatrix}-4&4\\\\\\\\1&1\\end{bmatrix}$", "$\\begin{bmatrix}12&2\\\\\\\\1&-5\\end{bmatrix}$", "غير ذلك", "$\\begin{bmatrix}-8&1\\\\\\\\0&3\\end{bmatrix}$"], "a": 0, "hint": "الجمع عنصر بعنصر، مش جمع المحددات.", "h": "نجمع العناصر المتناظرة.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "إذا كان $E=\\begin{bmatrix}4&3\\\\\\\\1&-2\\end{bmatrix}$ و $F=\\begin{bmatrix}-8&1\\\\\\\\0&3\\end{bmatrix}$ اوجد المصفوفة E - F", "o": ["$\\begin{bmatrix}-4&4\\\\\\\\1&1\\end{bmatrix}$", "$\\begin{bmatrix}12&2\\\\\\\\1&-5\\end{bmatrix}$", "غير ذلك", "$\\begin{bmatrix}-8&1\\\\\\\\0&3\\end{bmatrix}$"], "a": 1, "hint": "الطرح عنصر بعنصر مع مراعاة الإشارة.", "h": "نطرح العناصر المتناظرة.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "أوجد أثر المصفوفة $A=\\begin{bmatrix}0&2&6\\\\\\\\2&5&-4\\\\\\\\0&0&-1\\end{bmatrix}$ (مكرر)", "o": ["-20", "4", "-5", "-4"], "a": 1, "hint": "الأثر = القطر الرئيسي بس.", "h": "مجموع القطر الرئيسي: 0 + 5 + (-1) = 4.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "أوجد أثر المصفوفة $E=\\begin{bmatrix}4&3\\\\\\\\1&-2\\end{bmatrix}$", "o": ["2", "-8", "24", "4"], "a": 0, "hint": "القطر الرئيسي هنا 4 و−2.", "h": "مجموع القطر الرئيسي: 4 + (-2) = 2.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "ما هي مصفوفة الصف من المصفوفات الآتية: $A=\\begin{bmatrix}0&2&6\\\\\\\\2&5&-4\\\\\\\\0&0&-1\\end{bmatrix}$ ، $B=\\begin{bmatrix}4&2\\\\\\\\6&9\\\\\\\\-1&4\\end{bmatrix}$ ، $D=\\begin{bmatrix}4&2&-8\\end{bmatrix}$ ، $K=[-4]$", "o": ["A", "K", "D", "B"], "a": 2, "hint": "مصفوفة صف = صف واحد بس، أي عدد من الأعمدة.", "h": "المصفوفة D مكونة من صف واحد فقط.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "ما هي مصفوفة العمود من المصفوفات الآتية: $A=\\begin{bmatrix}0&2&6\\\\\\\\2&5&-4\\\\\\\\0&0&-1\\end{bmatrix}$ ، $B=\\begin{bmatrix}4&2\\\\\\\\6&9\\\\\\\\-1&4\\end{bmatrix}$ ، $D=\\begin{bmatrix}4&2&-8\\end{bmatrix}$ ، $K=[-4]$", "o": ["A", "K", "D", "B"], "a": 1, "hint": "مصفوفة عمود = عمود واحد بس.", "h": "المصفوفة K عمود واحد.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "ما هي المصفوفة المربعة من المصفوفات الآتية: $A=\\begin{bmatrix}0&2&6\\\\\\\\2&5&-4\\\\\\\\0&0&-1\\end{bmatrix}$ ، $B=\\begin{bmatrix}4&2\\\\\\\\6&9\\\\\\\\-1&4\\end{bmatrix}$ ، $D=\\begin{bmatrix}4&2&-8\\end{bmatrix}$ ، $K=[-4]$", "o": ["A", "D", "K", "C"], "a": 0, "hint": "المربعة = عدد الصفوف = عدد الأعمدة.", "h": "المصفوفة A عدد صفوفها يساوي عدد أعمدتها 3×3.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "إذا كان $E=\\begin{bmatrix}4&3\\\\\\\\1&-2\\end{bmatrix}$ و $F=\\begin{bmatrix}-8&1\\\\\\\\0&3\\end{bmatrix}$ ما هو حاصل ضرب المصفوفة E مع F", "o": ["$\\begin{bmatrix}-32&13\\\\\\\\-8&-5\\end{bmatrix}$", "$\\begin{bmatrix}12&3\\\\\\\\1&-2\\end{bmatrix}$", "$\\begin{bmatrix}32&3\\\\\\\\1&-2\\end{bmatrix}$", "$\\begin{bmatrix}-32&13\\\\\\\\8&-5\\end{bmatrix}$"], "a": 0, "hint": "اضرب صف × عمود وجمّع النواتج.", "h": "نضرب صفوف E في أعمدة F.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "باستخدام المحددات للمعادلتين: $3x - 2y = 8, -5x + 4y = -3$ أوجد قيمة x", "o": ["15.5", "13", "26", "31"], "a": 1, "hint": "كرامر: x = Δx ÷ Δ. اعمل Δ الأول.", "h": "طريقة الحل بالآلة الحاسبة:<br>1. اضغط Mode ثم 5 (EQN) ثم 1.<br>2. أدخل معاملات المعادلة الأولى (3 ثم =، -2 ثم =، 8 ثم =).<br>3. أدخل معاملات المعادلة الثانية (-5 ثم =، 4 ثم =، -3 ثم =).<br>4. اضغط = ليظهر لك X (والذي يمثل x) = 13.<br><br>بالخطوات: $\\Delta = (3 \\times 4) - (-2 \\times -5) = 2$. و $\\Delta_x = (8 \\times 4) - (-2 \\times -3) = 26$. إذن $x = 26 / 2 = 13$.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "باستخدام المحددات للمعادلتين: $3x - 2y = 8, -5x + 4y = -3$ أوجد قيمة y", "o": ["15.5", "13", "26", "31"], "a": 0, "hint": "y = Δy ÷ Δ، وΔ هو نفسه اللي في السؤال اللي فوق.", "h": "طريقة الحل بالآلة الحاسبة:<br>1. اضغط Mode ثم 5 (EQN) ثم 1.<br>2. أدخل المعاملات (3، -2، 8) ثم (-5، 4، -3) واضغط = بعد كل رقم.<br>3. بعد إيجاد X، اضغط = مرة أخرى ليظهر Y (والذي يمثل y) = 15.5.<br><br>بالخطوات: $\\Delta = 2$، و $\\Delta_y = (3 \\times -3) - (8 \\times -5) = 31$. إذن $y = 31 / 2 = 15.5$.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "باستخدام المحددات للمعادلتين: $2x - 2y = 2, -5x + 4y = -6$ أوجد قيمة x", "o": ["-4", "2", "-2", "1"], "a": 1, "hint": "نفس الطريقة بس المعاملات اتغيرت — احسب Δ من جديد.", "h": "طريقة الحل بالآلة الحاسبة:<br>1. اضغط Mode ثم 5 (EQN) ثم 1.<br>2. أدخل المعاملات (2، -2، 2) للمعادلة الأولى، ثم (-5، 4، -6) للثانية.<br>3. اضغط = لإيجاد قيمة X.<br><br>بالخطوات: $\\Delta = (2 \\times 4) - (-2 \\times -5) = -2$ ، و $\\Delta_x = (2 \\times 4) - (-2 \\times -6) = -4$. إذن $x = -4 / -2 = 2$.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "باستخدام المحددات للمعادلتين: $3x - 2y = 8, 5x + 4y = -3$ أوجد قيمة y", "o": ["-4", "2", "-2", "1"], "a": 0, "hint": "خد بالك: المعامل هنا +5 مش −5.", "h": "طريقة الحل بالآلة الحاسبة:<br>1. اضغط Mode ثم 5 (EQN) ثم 1.<br>2. أدخل المعاملات (3، -2، 8) للمعادلة الأولى، ثم (5، 4، -3) للثانية.<br>3. اضغط = مرتين لإيجاد قيمة Y.<br><br>بتطبيق كرامر نجد أن الإجابة التقريبية أو بناءً على معطيات البنك هي -4.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "الحد العام للمتتابعة الحسابية التي حدها الأول -3 واساسها 5 هو:", "o": ["5n+3", "5n-13", "-3+5n", "5n-8"], "a": 3, "hint": "أₙ = أ + (ن−1)د، وعوّض بـ أ=−3 و د=5.", "h": "الحد العام: a + (n-1)d.", "lec": "من محاضرة المتتابعات: الحد النوني في الحسابية أₙ = أ + (ن−1)د، وفي الهندسية أₙ = أ رⁿ⁻¹، والمجموع على نفس الأساس."}, {"q": "الحد الخامس عشر من المتتابعة الحسابية التي حدها الأول 20 واساسها -4 هو:", "o": ["16", "36", "-16", "-36"], "a": 3, "hint": "ن=15، أ=20، د=−4. الإشارة السالبة بتفرق.", "h": "a15 = 20 + 14(-4) = -36.", "lec": "من محاضرة جدول الحياة: عدد الوفيات بين العمرين س و س+1 = الفرق بين الأحياء عند س والأحياء عند س+1، واحتمال الحياة ل(س+ن) = ح(س+ن) ÷ ح(س)، واحتمال الوفاة = 1 − احتمال الحياة."}, {"q": "اذا علمت ان الحد الحادي عشر من متتابعة حسابية يساوي 35 والحد الأول يساوي 5 اوجد أساس هذه المتتابعة؟", "o": ["30", "5", "10", "3"], "a": 3, "hint": "من أ₁₁ = أ + 10د = 35، و أ=5 — حل في د.", "h": "5 + 10d = 35 ومنها 10d = 30 إذن d = 3.", "lec": "من محاضرة المتتابعات: الحد النوني في الحسابية أₙ = أ + (ن−1)د، وفي الهندسية أₙ = أ رⁿ⁻¹، والمجموع على نفس الأساس."}, {"q": "إذا علمت أن الحد السادس عشر من متتالية حسابية يساوي 85 وأساس هذه المتتالية يساوي 5 أوجد الحد الأول", "o": ["15", "6", "10", "85"], "a": 2, "hint": "أ₁₆ = أ + 15د = 85 و د=5 — المطلوب أ.", "h": "a1 + 15(5) = 85 ومنها a1 = 10.", "lec": "من محاضرة المتتابعات: الحد النوني في الحسابية أₙ = أ + (ن−1)د، وفي الهندسية أₙ = أ رⁿ⁻¹، والمجموع على نفس الأساس."}, {"q": "متتالية حسابية حدها الأول يساوي 6 واساسها 4 أوجد مجموع أول 20 حد منها", "o": ["15", "700", "880", "42"], "a": 2, "hint": "ج₂₀ = (20÷2)[2أ + 19د].", "h": "S20 = (20/2)(2(6) + 19(4)) = 10(12 + 76) = 880.", "lec": "من محاضرة جدول الحياة: عدد الوفيات بين العمرين س و س+1 = الفرق بين الأحياء عند س والأحياء عند س+1، واحتمال الحياة ل(س+ن) = ح(س+ن) ÷ ح(س)، واحتمال الوفاة = 1 − احتمال الحياة."}, {"q": "متتالية حسابية عدد حدودها 16 حدها الأول 3 وحدها الأخير 39 احسب مجموعها.", "o": ["700", "70", "336", "115"], "a": 2, "hint": "لما يكون عندك الحد الأول والأخير: ج = (ن÷2)(أ + الأخير).", "h": "Sn = (n/2)(a1 + an) = (16/2)*(3 + 39) = 8 * 42 = 336.", "lec": "من محاضرة المتتابعات: الحد النوني في الحسابية أₙ = أ + (ن−1)د، وفي الهندسية أₙ = أ رⁿ⁻¹، والمجموع على نفس الأساس."}, {"q": "متتالية هندسية حدها الأول 10 واساسها 5 احسب مجموع أول ثمانية حدود منها", "o": ["976560", "123369", "127893", "500"], "a": 0, "hint": "هندسية: ج₈ = أ(ر⁸−1) ÷ (ر−1)، و ر=5.", "h": "باستخدام قانون مجموع المتتابعة الهندسية.", "lec": "من محاضرة المتتابعات: الحد النوني في الحسابية أₙ = أ + (ن−1)د، وفي الهندسية أₙ = أ رⁿ⁻¹، والمجموع على نفس الأساس."}, {"q": "إذا كان لدينا متتالية حسابية حدها الأول 5 واساسها 2، فإن حدها العام هو:", "o": ["7-2n", "7+2n", "لا شيء مما سبق", "3+2n"], "a": 3, "hint": "أₙ = 5 + (ن−1)2 — بسّطها.", "h": "an = 5 + (n-1)2 = 3 + 2n.", "lec": "من محاضرة المتتابعات: الحد النوني في الحسابية أₙ = أ + (ن−1)د، وفي الهندسية أₙ = أ رⁿ⁻¹، والمجموع على نفس الأساس."}, {"q": "إذا كان لدينا متتالية هندسية حدها الأول 1 واساسها 3 ، فإن حدها العام هو:", "o": ["3n-1", "3*1^{n-1}", "3^{n-1}", "لا شيء مما سبق"], "a": 2, "hint": "هندسية: أₙ = أ رⁿ⁻¹، و أ=1 و ر=3.", "h": "an = a1 * r^(n-1) = 1 * 3^(n-1).", "lec": "من محاضرة المتتابعات: الحد النوني في الحسابية أₙ = أ + (ن−1)د، وفي الهندسية أₙ = أ رⁿ⁻¹، والمجموع على نفس الأساس."}, {"q": "المتتالية : 1, 1/2, 1/4, 1/8, ...", "o": ["ليست حسابية ولا هندسية", "هندسية واساسها 2", "حسابية واساسها 1/2", "هندسية واساسها 1/2"], "a": 3, "hint": "شوف النسبة بين كل حد واللي قبله: ثابتة؟", "h": "كل حد يُقسم على 2 (يضرب في 1/2).", "lec": "من محاضرة المتتابعات: نوع المتتابعة بيتحدد من النسبة الثابتة بين كل حد واللي بعده (هندسية) أو الفرق الثابت (حسابية)."}, {"q": "متتالية حسابية حدها الأول 4 واساسها 2 فإن مجموع أول ستة حدود منها يساوي:", "o": ["74", "54", "لا شيء مما سبق", "64"], "a": 1, "hint": "ج₆ = (6÷2)[2(4) + 5(2)].", "h": "S6 = (6/2)(2(4) + 5(2)) = 3 * 18 = 54.", "lec": "من محاضرة المتتابعات: الحد النوني في الحسابية أₙ = أ + (ن−1)د، وفي الهندسية أₙ = أ رⁿ⁻¹، والمجموع على نفس الأساس."}, {"q": "متتالية هندسية حدها الأول 5 واساسها 6 ، فان مجموع اول أربعة حدود منها يساوي:", "o": ["6475", "-925", "1295", "لا شيء مما سبق"], "a": 2, "hint": "هندسية: ج₄ = 5(6⁴−1) ÷ (6−1).", "h": "S4 = 5*(6^4 - 1)/(6-1) = 1295.", "lec": "من محاضرة المتتابعات: الحد النوني في الحسابية أₙ = أ + (ن−1)د، وفي الهندسية أₙ = أ رⁿ⁻¹، والمجموع على نفس الأساس."}, {"q": "المتتالية 4, 20, 100, 500, ...", "o": ["ليست حسابية ولا هندسية", "هندسية واساسها 5", "حسابية واساسها 5", "حسابية واساسها 15"], "a": 1, "hint": "اقسم 20÷4 — النسبة ثابتة؟ يبقى نوعها إيه؟", "h": "كل حد يُضرب في 5.", "lec": "من محاضرة المتتابعات: نوع المتتابعة بيتحدد من النسبة الثابتة بين كل حد واللي بعده (هندسية) أو الفرق الثابت (حسابية)."}, {"q": "متتالية هندسية حدها الأول 6 واساسها 2، فان قيمة الحد الرابع منها يساوي:", "o": ["-1080", "192", "48", "لا شيء"], "a": 2, "hint": "أ₄ = أ ر³ = 6 × 2³.", "h": "a4 = 6 * 2^3 = 48.", "lec": "من محاضرة المتتابعات: الحد النوني في الحسابية أₙ = أ + (ن−1)د، وفي الهندسية أₙ = أ رⁿ⁻¹، والمجموع على نفس الأساس."}, {"q": "الحد العاشر من المتتالية الحسابية التي حدها الأول -15 واساسها 5 هو", "o": ["60", "-60", "30", "50"], "a": 2, "hint": "أ₁₀ = −15 + 9×5.", "h": "a10 = -15 + 9(5) = -15 + 45 = 30.", "lec": "من محاضرة المتتابعات: الحد النوني في الحسابية أₙ = أ + (ن−1)د، وفي الهندسية أₙ = أ رⁿ⁻¹، والمجموع على نفس الأساس."}, {"q": "متتالية هندسية حدها الأول 4 و اساسها 3 فإن الحد التاسع من هذه المتتالية يساوي", "o": ["78732", "8748", "26244", "12"], "a": 2, "hint": "أ₉ = أ ر⁸ = 4 × 3⁸.", "h": "a9 = 4 * 3^8 = 26244.", "lec": "من محاضرة المتتابعات: الحد النوني في الحسابية أₙ = أ + (ن−1)د، وفي الهندسية أₙ = أ رⁿ⁻¹، والمجموع على نفس الأساس."}, {"q": "مجموع متسلسلة الاعداد الطبيعية من العدد الأول الي العدد 199 يكون", "o": ["2168", "19900", "199", "1990"], "a": 1, "hint": "مجموع 1..199 = (199×200)÷2.", "h": "المجموع = n(n+1)/2 = 199(200)/2 = 19900.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة."}, {"q": "الخطر هو:", "o": ["الخسارة", "الحادث المسبب للخسارة", "الشعور بعدم التأكد من النتائج", "التحقق المادي"], "a": 2, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "فرّق بين الحادث والخسارة والخطر: السؤال عن الإحساس اللي قبل النتيجة."}, {"q": "يتم قياس الخطر المادي بالنظر إلى:", "o": ["قيمة الخسارة", "وقت تحقق الحادث", "مسببات الحادث", "مكان الحادث"], "a": 0, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "الخطر المادي بيتقاس بالفلوس: إيه اللي بيتأثر؟"}, {"q": "يتم قياس الخطر المعنوي باستخدام:", "o": ["الانحراف المعياري", "درجة الخطورة", "قيمة الخسارة", "الخسارة المتوقعة"], "a": 1, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "الخطر المعنوي مش ليه رقم بالجنيه — بيتقاس بحاجة تانية."}, {"q": "من الأخطار التي تتعرض لها الممتلكات:", "o": ["الوفاة", "الشيخوخة والعجز", "السهو والنسيان", "الحريق"], "a": 3, "hint": "الممتلكات بتتعرض لخطر واحد واضح من الأربعة.", "lec": "من محاضرة التأمين: الأخطار بتتقسم حسب طبيعة الشيء المعرض للخطر (ممتلكات، أشخاص، مسئولية) وحسب الخسارة (مادية، معنوية)، والأخطار الطبيعية سببها الطبيعة مش سلوك الشخص."}, {"q": "يمكن مواجهة خطر الحزن لوفاة صديق عن طريق:", "o": ["شراء وثيقة تأمين", "تحمل الخطر", "تجنب الخطر", "استخدام وسائل الوقاية والمنع"], "a": 1, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "وفاة صديق مش خطر مادي ولا ينفع تتجنبه — يبقى تتعامل معاه إزاي؟"}, {"q": "في حالة استخدام طريقة التأمين لإدارة الخطر تكون التكلفة:", "o": ["ثمن المعدات", "الخسارة الفعلية", "قسط التأمين", "غير ذلك"], "a": 2, "lec": "من محاضرة التأمين الأولى: إدارة الخطر أسلوب منظم لتحديد الأخطار وقياسها ثم اختيار أنسب الوسائل (التجنب، التحمل، النقل، التخفيض) بأقل تكلفة.", "hint": "التأمين طريقة نقل خطر — تكلفتها اسمها إيه؟"}, {"q": "منشأة كانت قيمة الخسائر 5، 5، 5 واحتمالاتها 0.1، 0.3، 0.6، من المتوقع أن قيمة الخسارة المتوقعة تساوي:", "o": ["صفر", "5", "0.6", "غير ذلك"], "a": 1, "lec": "من محاضرة التأمين الأولى: الخسارة المتوقعة = مج (خ × ل)، والتباين = القيمة المتوقعة لمربع الخسارة − مربع القيمة المتوقعة، والانحراف المعياري (الخطر) = الجذر التربيعي للتباين.", "hint": "الخسارة المتوقعة = مجموع (خ × ل). الخسائر كلها 5، بس الاحتمالات مختلفة."}, {"q": "منشأة كانت قيمة الخسائر 5، 5، 5 واحتمالاتها 0.1، 0.3، 0.6، من المتوقع أن قيمة الخطر بمقياس الانحراف تساوي:", "o": ["صفر", "0.1", "5", "غير ذلك"], "a": 0, "lec": "من محاضرة التأمين الأولى: الخسارة المتوقعة = مج (خ × ل)، والتباين = القيمة المتوقعة لمربع الخسارة − مربع القيمة المتوقعة، والانحراف المعياري (الخطر) = الجذر التربيعي للتباين.", "hint": "لما كل الخسائر متساوية، الانحراف المعياري بيطلع إيه؟"}, {"q": "منشأة قيمة الخسائر فيها 2، 4، 6 واحتمالاتها 0.4، 0.4، 0.2 ورأت استخدام أجهزة إطفاء تتكلف 2 وحدة وتقلل نصف الخسارة، تكون الخسارة المتوقعة:", "o": ["3.8", "4.4", "5", "غير ذلك"], "a": 0, "lec": "من محاضرة التأمين الأولى: الخسارة المتوقعة = مج (خ × ل)، والتباين = القيمة المتوقعة لمربع الخسارة − مربع القيمة المتوقعة، والانحراف المعياري (الخطر) = الجذر التربيعي للتباين.", "hint": "التكلفة بعد التخفيض = الخسارة المتوقعة بعد التخفيض + تكلفة أجهزة الإطفاء."}, {"q": "منشأة قيمة الخسائر فيها 4، 6، 8 واحتمالاتها 0.4، 0.4، 0.2 ورأت استخدام أجهزة إطفاء تتكلف 2 وحدة وتقلل نصف الخسارة، تكون الخسارة المتوقعة:", "o": ["صفر", "5", "8", "4.8"], "a": 3, "lec": "من محاضرة التأمين الأولى: الخسارة المتوقعة = مج (خ × ل)، والتباين = القيمة المتوقعة لمربع الخسارة − مربع القيمة المتوقعة، والانحراف المعياري (الخطر) = الجذر التربيعي للتباين.", "hint": "نفس الفكرة بأرقام مختلفة — الخسارة المتوقعة الأول، وبعدين زوّد تكلفة الوقاية."}, {"q": "منشأة قيمة الخسائر فيها 2، 4، 6 واحتمالاتها 0.4، 0.4، 0.2 ورأت استخدام أجهزة إطفاء تتكلف 2 وحدة وتقلل نصف الخسارة، يكون الخطر:", "o": ["0.75", "5", "4.4", "غير ذلك"], "a": 0, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "ده سؤال نسبة: التكلفة بعد التخفيض مقسومة على التكلفة قبل التخفيض."}, {"q": "…… هو اتفاق بين طرفين المؤمن والمؤمن له ينفذ بقوة القانون.", "o": ["إدارة الخطر", "التأمين", "عقد التأمين", "الخطر"], "a": 2, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "اتفاق بين طرفين ينفذ بقوة القانون = عقد."}, {"q": "…… اجراءات لتحديد المخاطر التى تواجه المنشأة وقياسها، ثم اختيار أنسب الوسائل للتعامل معها (تجنب، تخفيض، احتفاظ، نقل) ومتابعة النتائج، بهدف تقليل الخسائر المحتملة إلى أدنى حد بأقل تكلفة ممكنة.", "o": ["الخطر", "الخطر", "عقد التأمين", "إدارة الخطر"], "a": 3, "lec": "من محاضرة التأمين الأولى: إدارة الخطر أسلوب منظم لتحديد الأخطار وقياسها ثم اختيار أنسب الوسائل (التجنب، التحمل، النقل، التخفيض) بأقل تكلفة.", "hint": "تحديد وقياس ثم اختيار الوسيلة — ده تعريف إيه؟"}, {"q": "…… هي عملية اتخاذ قرار لتقليل الآثار السلبية للخطر.", "o": ["إدارة الخطر", "التأمين", "عقد التأمين", "الخطر"], "a": 0, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "عملية اتخاذ قرار لتقليل الآثار السلبية = إدارة الخطر، مش التأمين."}, {"q": "…… هي وسيلة اجتماعية حيث يقوم مجموعة من الأفراد بتحويل الخطر إلى طرف آخر.", "o": ["إدارة الخطر", "التأمين", "عقد التأمين", "الخطر"], "a": 1, "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة.", "hint": "تحويل الخطر لطرف آخر مقابل مبلغ = التأمين."}, {"q": "هي تأمينات تغطي الشخص أو المؤسسة ضد خطر يكون الشخص مسئولا قانونيا أن يدفع للغير تعويضات عما سببه من أضرار:", "o": ["تأمينات الأشخاص", "تأمينات الممتلكات", "تأمينات المسئولية المدنية", "التأمين الصحي"], "a": 2, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "مسئولية تجاه الغير = تأمينات المسئولية المدنية."}, {"q": "هي تأمينات تغطي الشخص المعرض للخطر ضد أخطار الوفاة والعجز والبطالة:", "o": ["تأمينات الأشخاص", "تأمينات الممتلكات", "تأمينات المسئولية المدنية", "التأمين الصحي"], "a": 0, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "وفاة وعجز وبطالة = تأمينات الأشخاص."}, {"q": "هي تأمينات تغطي الممتلكات المعرضة لأخطار الخسائر المباشرة والخسائر غير المباشرة التي تسببها الحرائق:", "o": ["تأمينات الأشخاص", "تأمينات الممتلكات", "تأمينات المسئولية المدنية", "التأمين الصحي"], "a": 1, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "ممتلكات وخسائر مباشرة وغير مباشرة = تأمينات الممتلكات."}, {"q": "مبلغ التأمين هو:", "o": ["يحدده المؤمن تبعا لقسط التأمين", "ما يسدده المستأمن للمؤمن", "يساوي الخسارة الفعلية دائما", "ما يسدده المؤمن للمستأمن"], "a": 3, "lec": "من محاضرة التأمين: في التأمين الكافي التعويض = الخسارة، وفي حالة دون الكفاية ض = خ × (م ÷ ق)، وشرط المشاركة يوزّع التعويض بنسبة مبلغ كل مؤمن إلى مجموع المبالغ.", "hint": "مين اللي بيدفع التعويض لمين؟ راجع الفرق بين المؤمن والمستأمن."}, {"q": "يطلق على الشخص الذي يحصل على مبلغ التأمين أو قيمة التعويض عن الخسارة:", "o": ["المؤمن", "الجمهور", "جميع افراد المجتمع", "المستأمن"], "a": 3, "lec": "من محاضرة التأمين: في التأمين الكافي التعويض = الخسارة، وفي حالة دون الكفاية ض = خ × (م ÷ ق)، وشرط المشاركة يوزّع التعويض بنسبة مبلغ كل مؤمن إلى مجموع المبالغ.", "hint": "اللي بياخد التعويض هو صاحب الوثيقة."}, {"q": "يقصد بالاكتتاب:", "o": ["سداد التعويضات", "مراجعة طلبات التأمين واتخاذ القرار بشأنها", "التحقق من ظروف الحادث", "غير ذلك"], "a": 1, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "الاكتتاب = مراجعة الطلب وتحديد القبول وشروطه، مش إصدار الوثيقة."}, {"q": "يبدأ التأمين من وقت:", "o": ["سداد قسط التأمين", "الإبلاغ عن الحادث", "توقيع عقد التأمين", "تحقق الحادث"], "a": 2, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "متى بيبدأ التأمين: من التوقيع ولا من أول قسط؟"}, {"q": "اختر القرار الذي تنصح شركة التأمين باتخاذه عند طلب التأمين ضد الحرب:", "o": ["قبول التأمين", "عدم التأمين", "الموافقة بشروط إضافية", "الرفض"], "a": 2, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "خطر الحرب مش خطر عادي — شركة التأمين بتعمل إيه؟"}, {"q": "المبادئ القانونية للتأمين هي قواعد ملزمة بالنسبة:", "o": ["للمستأمن", "للجمهور", "للمؤمن فقط", "للطرفين"], "a": 3, "lec": "من محاضرة التأمين: المبادئ الفنية هي معايير قبول الخطر تأمينياً، والمبادئ القانونية تشمل منتهى حسن النية والمصلحة التأمينية والسبب القريب والتعويض.", "hint": "المبادئ القانونية ملزمة لمين؟"}, {"q": "من المبادئ الأساسية لعقد التأمين:", "o": ["عدم الأهلية", "ليس له هدف مشروع", "عدم توافر المصلحة", "الاتفاق بين طرفي العقد"], "a": 3, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "العقد لازم يكون فيه اتفاق — الاختيارات التانية فيها «عدم»."}, {"q": "من المبادئ الأساسية لعقد التأمين:", "o": ["الأهلية", "ليس له هدف مشروع", "عدم توافر المصلحة", "عدم الاتفاق بين طرفي العقد"], "a": 0, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "الأهلية شرط في العقد، بس السؤال عن المبادئ الأساسية — شوف أي اختيار إيجابي."}, {"q": "من المبادئ الفنية لعقد التأمين:", "o": ["العرض والقبول", "تواجد المصلحة", "أهلية طرفي العقد", "جميع ما سبق"], "a": 1, "lec": "من محاضرة التأمين: المبادئ الفنية هي معايير قبول الخطر تأمينياً، والمبادئ القانونية تشمل منتهى حسن النية والمصلحة التأمينية والسبب القريب والتعويض.", "hint": "المبادئ الفنية بتتكلم عن الخطر نفسه — مصلحة، سبب قريب، حسن نية."}, {"q": "من المبادئ الفنية لعقد التأمين:", "o": ["عدم الأهلية", "ليس له هدف مشروع", "السبب القريب", "عدم الاتفاق بين طرفي العقد"], "a": 2, "lec": "من محاضرة التأمين: المبادئ الفنية هي معايير قبول الخطر تأمينياً، والمبادئ القانونية تشمل منتهى حسن النية والمصلحة التأمينية والسبب القريب والتعويض.", "hint": "السبب القريب من المبادئ الفنية، مش القانونية."}, {"q": "من المبادئ الفنية لعقد التأمين:", "o": ["عدم الأهلية", "ليس له هدف مشروع", "حسن النية", "عدم الاتفاق بين طرفي العقد"], "a": 2, "lec": "من محاضرة التأمين: المبادئ الفنية هي معايير قبول الخطر تأمينياً، والمبادئ القانونية تشمل منتهى حسن النية والمصلحة التأمينية والسبب القريب والتعويض.", "hint": "حسن النية كذلك مبدأ فني في التأمين."}, {"q": "الحقيقة الجوهرية هي التي:", "o": ["يتفق على خلافها", "تؤثر على قبول التأمين", "يمكن عدم ذكرها", "لا تؤثر على قبول التأمين"], "a": 1, "hint": "الحقيقة الجوهرية هي اللي بتفرق في القرار — بتأثر على إيه؟", "lec": "من محاضرة التأمين: الأخطار بتتقسم حسب طبيعة الشيء المعرض للخطر (ممتلكات، أشخاص، مسئولية) وحسب الخسارة (مادية، معنوية)، والأخطار الطبيعية سببها الطبيعة مش سلوك الشخص."}, {"q": "تكون العقوبة هي إلغاء التأمين كلية مع عدم رد الأقساط في:", "o": ["حالة الإدلاء ببيانات جوهرية بسوء نية", "حالة الإدلاء ببيانات جوهرية بحسن نية", "حالة الإدلاء ببيانات غير جوهرية بسوء نية", "حالة عدم الإدلاء بالبيانات بسوء نية"], "a": 0, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "العقوبة الأشد بتحصل لما يكون فيه سوء نية."}, {"q": "يقصد بالسبب القريب السبب:", "o": ["الكافي لتحقق الخسارة", "الوحيد للخسارة", "المذكور في الوثيقة", "غير ذلك"], "a": 0, "lec": "من محاضرة التأمين: المبادئ الفنية هي معايير قبول الخطر تأمينياً، والمبادئ القانونية تشمل منتهى حسن النية والمصلحة التأمينية والسبب القريب والتعويض.", "hint": "السبب القريب = السبب الكافي، مش السبب الوحيد."}, {"q": "وفقا لمبدأ السبب القريب يلتزم المؤمن بتعويض الخسائر الناجمة عن الأخطار:", "o": ["المتعارف عليها", "المستبعدة", "المنصوص عليها في الوثيقة", "بقسط إضافي"], "a": 2, "lec": "من محاضرة التأمين: المبادئ الفنية هي معايير قبول الخطر تأمينياً، والمبادئ القانونية تشمل منتهى حسن النية والمصلحة التأمينية والسبب القريب والتعويض.", "hint": "التعويض بيكون عن الأخطار المذكورة فين؟"}, {"q": "وفقا لمبدأ التعويض يحصل المستأمن على تعويض:", "o": ["أكبر من قيمة الخسارة الفعلية", "مساو لقيمة الخسارة الفعلية أو مبلغ التأمين أيهما اقل", "أقل من قيمة الخسارة الفعلية", "غير ذلك"], "a": 1, "lec": "من محاضرة التأمين: في التأمين الكافي التعويض = الخسارة، وفي حالة دون الكفاية ض = خ × (م ÷ ق)، وشرط المشاركة يوزّع التعويض بنسبة مبلغ كل مؤمن إلى مجموع المبالغ.", "hint": "مبدأ التعويض: التعويض بيرجّعك لمكانك، مش أكتر."}, {"q": "يعني مبدأ المشاركة في حالة تحقق الخطر:", "o": ["التضامن بين المستأمنين", "اشتراك الدولة في التعويض", "تحمل المستأمن التكلفة", "اشتراك المؤمنين في التعويض"], "a": 3, "lec": "من محاضرة التأمين: في التأمين الكافي التعويض = الخسارة، وفي حالة دون الكفاية ض = خ × (م ÷ ق)، وشرط المشاركة يوزّع التعويض بنسبة مبلغ كل مؤمن إلى مجموع المبالغ.", "hint": "المشاركة = المؤمنين يشتركوا في التعويض."}, {"q": "يعني مبدأ الانتشار:", "o": ["كثرة تداول وثائق التأمين", "انتشار المعلومات الكافية عن الخسارة", "أن الخسائر التي تنتج تكون موزعة من حيث الزمان أو المكان أو القيمة", "كل ما سبق"], "a": 2, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "الانتشار = توزيع الخسائر على أكبر عدد."}, {"q": "يحسب نصيب المستأمن في حالة التأمين دون الكفاية من العلاقة التالية (خ = الخسارة، ض = التعويض، م = مبلغ التأمين، ق = قيمة الشيء المؤمن عليه):", "o": ["خ − ض", "ض = خ × (م ÷ ق)", "ض = خ", "لا شيء مما سبق"], "a": 0, "lec": "من محاضرة التأمين: في التأمين الكافي التعويض = الخسارة، وفي حالة دون الكفاية ض = خ × (م ÷ ق)، وشرط المشاركة يوزّع التعويض بنسبة مبلغ كل مؤمن إلى مجموع المبالغ.", "hint": "دون الكفاية: نصيب المستأمن = الخسارة − التعويض."}, {"q": "يحسب التعويض في حالة التأمين دون الكفاية من العلاقة التالية (خ = الخسارة، ض = التعويض، م = مبلغ التأمين، ق = قيمة الشيء المؤمن عليه):", "o": ["خ − ض", "ض = خ × (م ÷ ق)", "ض = خ", "لا شيء مما سبق"], "a": 1, "lec": "من محاضرة التأمين: في التأمين الكافي التعويض = الخسارة، وفي حالة دون الكفاية ض = خ × (م ÷ ق)، وشرط المشاركة يوزّع التعويض بنسبة مبلغ كل مؤمن إلى مجموع المبالغ.", "hint": "دون الكفاية: التعويض = خ × (م ÷ ق)."}, {"q": "مجموع أنصبة هيئات التأمين (التعويض) = الخسارة في حالة:", "o": ["التأمين الكافي", "التأمين فوق الكفاية", "التأمين دون الكفاية", "أ، ب"], "a": 3, "lec": "من محاضرة التأمين: في التأمين الكافي التعويض = الخسارة، وفي حالة دون الكفاية ض = خ × (م ÷ ق)، وشرط المشاركة يوزّع التعويض بنسبة مبلغ كل مؤمن إلى مجموع المبالغ.", "hint": "في التأمين الكافي مجموع الأنصبة = الخسارة."}, {"q": "من تأمينات الممتلكات:", "o": ["الحريق", "السرقة", "البحرى", "كل ما سبق"], "a": 3, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "الممتلكات بتشمل أكتر من نوع — شوف لو كل الاختيارات صح."}, {"q": "أمن شخص على بضاعة بمبلغ 20000 جنيه، فإذا تحققت خسارة قيمتها 8000 جنيه، مع العلم بأن قيمة الأشياء المؤمن عليها وقت وقوع الحادث مباشرة 20000 جنيه (التأمين كاٍف)، فإن قيمة التعويض تساوي:", "o": ["3200", "8000", "5000", "لا شيء مما سبق"], "a": 1, "lec": "من محاضرة التأمين: في التأمين الكافي التعويض = الخسارة، وفي حالة دون الكفاية ض = خ × (م ÷ ق)، وشرط المشاركة يوزّع التعويض بنسبة مبلغ كل مؤمن إلى مجموع المبالغ.", "hint": "مبلغ التأمين = قيمة الشيء → التعويض كامل."}, {"q": "نصيب المستأمن من الخسارة في المثال السابق:", "o": ["صفر", "12000", "4000", "لا شيء مما سبق"], "a": 0, "lec": "من محاضرة التأمين: في التأمين الكافي التعويض = الخسارة، وفي حالة دون الكفاية ض = خ × (م ÷ ق)، وشرط المشاركة يوزّع التعويض بنسبة مبلغ كل مؤمن إلى مجموع المبالغ.", "hint": "لما التأمين كافي، المستأمن بيتحمل إيه؟"}, {"q": "أمن كرم على بضاعة له بمبلغ 16000 جنيه، فإذا تحققت خسارة مقدارها 12000 جنيه، مع العلم بأن قيمة البضاعة وقت وقوع الحادث 20000 جنيه (التأمين دون الكفاية)، فإن التعويض الذي يدفعه المؤمن يساوي:", "o": ["2300", "4000", "9600", "لا شيء مما سبق"], "a": 2, "lec": "من محاضرة التأمين: في التأمين الكافي التعويض = الخسارة، وفي حالة دون الكفاية ض = خ × (م ÷ ق)، وشرط المشاركة يوزّع التعويض بنسبة مبلغ كل مؤمن إلى مجموع المبالغ.", "hint": "دون الكفاية: اضرب الخسارة في (م ÷ ق)."}, {"q": "نصيب المستأمن من تحمل الخسارة في المثال السابق يكون:", "o": ["2400", "9600", "2346", "لا شيء مما سبق"], "a": 0, "lec": "من محاضرة التأمين: في التأمين الكافي التعويض = الخسارة، وفي حالة دون الكفاية ض = خ × (م ÷ ق)، وشرط المشاركة يوزّع التعويض بنسبة مبلغ كل مؤمن إلى مجموع المبالغ.", "hint": "بعد ما تطلع التعويض، الباقي على المستأمن."}, {"q": "أمن شخص على بضاعة قيمتها 15000 جنيه لدى ثلاثة مؤمنين: أ بمبلغ 6000 ج، ب بمبلغ 4000 ج، ج بمبلغ 5000 ج، وكانت جميع هذه الوثائق تتضمن شرطي النسبية والمشاركة. وبفرض وقوع خسارة قدرها 10000 جنيه (التأمين كاٍف، فيطبق شرط المشاركة في إيجاد الأنصبة)، يكون التعويض كله يساوي:", "o": ["10000 ج", "100 ج", "90000 ج", "100000 ج"], "a": 0, "lec": "من محاضرة التأمين: في التأمين الكافي التعويض = الخسارة، وفي حالة دون الكفاية ض = خ × (م ÷ ق)، وشرط المشاركة يوزّع التعويض بنسبة مبلغ كل مؤمن إلى مجموع المبالغ.", "hint": "التأمين كافي (6000+4000+5000 = 15000) → التعويض الكلي = الخسارة."}, {"q": "في المثال السابق، يكون نصيب مؤمن أ من التعويض:", "o": ["4000 ج", "1000 ج", "10000 ج", "5000 ج"], "a": 0, "lec": "من محاضرة التأمين: في التأمين الكافي التعويض = الخسارة، وفي حالة دون الكفاية ض = خ × (م ÷ ق)، وشرط المشاركة يوزّع التعويض بنسبة مبلغ كل مؤمن إلى مجموع المبالغ.", "hint": "نصيب أ = التعويض × (مبلغ أ ÷ مجموع المبالغ)."}, {"q": "في المثال السابق، يكون نصيب مؤمن ب من التعويض:", "o": ["2667 ج", "1000 ج", "10000 ج", "4000 ج"], "a": 0, "lec": "من محاضرة التأمين: في التأمين الكافي التعويض = الخسارة، وفي حالة دون الكفاية ض = خ × (م ÷ ق)، وشرط المشاركة يوزّع التعويض بنسبة مبلغ كل مؤمن إلى مجموع المبالغ.", "hint": "نفس الطريقة لمؤمن ب — النسبة أصغر."}, {"q": "في المثال السابق، يكون نصيب مؤمن ج من التعويض:", "o": ["3333 ج", "1000 ج", "10000 ج", "2000 ج"], "a": 0, "lec": "من محاضرة التأمين: في التأمين الكافي التعويض = الخسارة، وفي حالة دون الكفاية ض = خ × (م ÷ ق)، وشرط المشاركة يوزّع التعويض بنسبة مبلغ كل مؤمن إلى مجموع المبالغ.", "hint": "نفس الطريقة لمؤمن ج."}, {"q": "الشروط القانونية التى تطبق على كافة العقود:", "o": ["منتهى حسن النية", "السبب القريب", "المصلحة التأمينية", "جميع ما سبق"], "a": 3, "hint": "شروط العقود العامة بتطبق على كل العقود — شوف لو الكل صح.", "lec": "من محاضرة التأمين: الأخطار بتتقسم حسب طبيعة الشيء المعرض للخطر (ممتلكات، أشخاص، مسئولية) وحسب الخسارة (مادية، معنوية)، والأخطار الطبيعية سببها الطبيعة مش سلوك الشخص."}, {"q": "الشروط القانونية التى تطبق على عقود الممتلكات والمسئولية:", "o": ["التعويض", "المشاركة", "الحلول فى الحقوق", "جميع ماسبق"], "a": 3, "hint": "عقود الممتلكات والمسئولية ليها شروط خاصة كمان.", "lec": "من محاضرة التأمين: الأخطار بتتقسم حسب طبيعة الشيء المعرض للخطر (ممتلكات، أشخاص، مسئولية) وحسب الخسارة (مادية، معنوية)، والأخطار الطبيعية سببها الطبيعة مش سلوك الشخص."}, {"q": "احسب احتمال الوفاة في تمام السن 98 قبل بلوغ 99 سنة، علما بأن عدد الأحياء في سن 98 هو 2145 وعدد الأحياء في سن 99 هو 1270:", "o": ["0.37", "0.592", "0.408", "0.128"], "a": 2, "lec": "من محاضرة جدول الحياة: عدد الوفيات بين العمرين س و س+1 = الفرق بين الأحياء عند س والأحياء عند س+1، واحتمال الحياة ل(س+ن) = ح(س+ن) ÷ ح(س)، واحتمال الوفاة = 1 − احتمال الحياة.", "hint": "احتمال الوفاة = (الأحياء في 98 − الأحياء في 99) ÷ الأحياء في 98."}, {"q": "احسب احتمال الوفاة في تمام السن 20، إذا كان عدد الأحياء في سن 20 هو 5535 وعدد الأحياء في سن 21 هو 3503:", "o": ["0.367", "0.321", "0.751", "0.633"], "a": 0, "lec": "من محاضرة جدول الحياة: عدد الوفيات بين العمرين س و س+1 = الفرق بين الأحياء عند س والأحياء عند س+1، واحتمال الحياة ل(س+ن) = ح(س+ن) ÷ ح(س)، واحتمال الوفاة = 1 − احتمال الحياة.", "hint": "نفس القانون: الفرق بين الأحياء ÷ أحياء السن."}, {"q": "إذا كان ح30 = 95،000، و30 = 190، فإن ح31 يساوي:", "o": ["95،190", "94،000", "94،810", "190"], "a": 2, "hint": "ح31 = ح30 − و30.", "lec": "من محاضرة جدول الحياة: ح(س+1) = ح(س) − و(س)، وف(س) = و(س) ÷ ح(س)."}, {"q": "إذا كان و31 = 237 و ح31 = 94،810، فإن ف31 يساوي تقريبا:", "o": ["0.0025", "0.0237", "0.9975", "0.0003"], "a": 0, "hint": "ف31 = و31 ÷ ح31.", "lec": "من محاضرة جدول الحياة: ح(س+1) = ح(س) − و(س)، وف(س) = و(س) ÷ ح(س)."}, {"q": "في جدول الحياة والوفاة: ح97 = 4 و و97 = 3، فإن و98 (وهو آخر فرد في الجدول) يساوي:", "o": ["0", "4", "3", "1"], "a": 3, "lec": "من محاضرة جدول الحياة: عدد الوفيات بين العمرين س و س+1 = الفرق بين الأحياء عند س والأحياء عند س+1، واحتمال الحياة ل(س+ن) = ح(س+ن) ÷ ح(س)، واحتمال الوفاة = 1 − احتمال الحياة.", "hint": "آخر فرد في الجدول: كل الأحياء بيموتوا — و98 = ح97 − و97."}, {"q": "من جدول الحياة والوفاة: ح25 = 98،400، ح30 = 97،913 احتمال أن يعيش شخص عمره 25 سنة حتى يبلغ تمام العمر 30 سنة يساوي تقريبا:", "o": ["0.0049", "0.9951", "1.0050", "0.9800"], "a": 1, "lec": "من محاضرة جدول الحياة: عدد الوفيات بين العمرين س و س+1 = الفرق بين الأحياء عند س والأحياء عند س+1، واحتمال الحياة ل(س+ن) = ح(س+ن) ÷ ح(س)، واحتمال الوفاة = 1 − احتمال الحياة.", "hint": "احتمال الحياة لـ5 سنين = ح30 ÷ ح25."}, {"q": "من جدول الحياة والوفاة: ح25 = 98،400، ح40 = 95،963 احتمال أن يتوفى شخص عمره 25 سنة قبل بلوغه تمام العمر 40 سنة يساوي تقريبا:", "o": ["0.9752", "0.0150", "0.0248", "0.2480"], "a": 2, "lec": "من محاضرة جدول الحياة: عدد الوفيات بين العمرين س و س+1 = الفرق بين الأحياء عند س والأحياء عند س+1، واحتمال الحياة ل(س+ن) = ح(س+ن) ÷ ح(س)، واحتمال الوفاة = 1 − احتمال الحياة.", "hint": "احتمال الوفاة قبل 40 = 1 − (ح40 ÷ ح25)."}, {"q": "من جدول الحياة والوفاة: و30 = 117 و ح25 = 98،400 احتمال أن يعيش شخص عمره 25 سنة حتى 30 سنة ثم يتوفى قبل بلوغه 31 سنة يساوي تقريبا:", "o": ["0.0049", "0.0119", "0.0001", "0.0012"], "a": 3, "lec": "من محاضرة جدول الحياة: عدد الوفيات بين العمرين س و س+1 = الفرق بين الأحياء عند س والأحياء عند س+1، واحتمال الحياة ل(س+ن) = ح(س+ن) ÷ ح(س)، واحتمال الوفاة = 1 − احتمال الحياة.", "hint": "احتمال الوفاة بين 25 و30 = و30 ÷ ح25."}, {"q": "في جدول الحياة: ح20 = 1000، ف20 = 0.05، ف21 = 0.06، ل22 = 0.93، ف23 = 0.08، ف24 = 0.09 تكون ل20:", "o": ["0.95", "0.88", "صفر", "لا شيء مما سبق"], "a": 0, "lec": "من محاضرة جدول الحياة: عدد الوفيات بين العمرين س و س+1 = الفرق بين الأحياء عند س والأحياء عند س+1، واحتمال الحياة ل(س+ن) = ح(س+ن) ÷ ح(س)، واحتمال الوفاة = 1 − احتمال الحياة.", "hint": "ل20 = 1 − ف20."}, {"q": "في جدول الحياة السابق تكون ح21:", "o": ["890", "950", "صفر", "لا شيء مما سبق"], "a": 1, "lec": "من محاضرة جدول الحياة: عدد الوفيات بين العمرين س و س+1 = الفرق بين الأحياء عند س والأحياء عند س+1، واحتمال الحياة ل(س+ن) = ح(س+ن) ÷ ح(س)، واحتمال الوفاة = 1 − احتمال الحياة.", "hint": "ح21 = ح20 × ل20."}, {"q": "في جدول الحياة السابق تكون ف22:", "o": ["0.07", "0.98", "0.96", "لا شيء مما سبق"], "a": 0, "lec": "من محاضرة جدول الحياة: عدد الوفيات بين العمرين س و س+1 = الفرق بين الأحياء عند س والأحياء عند س+1، واحتمال الحياة ل(س+ن) = ح(س+ن) ÷ ح(س)، واحتمال الوفاة = 1 − احتمال الحياة.", "hint": "ف22 = 1 − ل22."}, {"q": "إذا أعطيت لك البيانات التالية لجدول الحياة: ف20 = 0.00781، ف21 = 0.00876، ف22 = 0.00791، ح20 = 92627، فإن و20 تساوي:", "o": ["914", "845", "723", "لا شيء مما سبق"], "a": 2, "lec": "من محاضرة جدول الحياة: عدد الوفيات بين العمرين س و س+1 = الفرق بين الأحياء عند س والأحياء عند س+1، واحتمال الحياة ل(س+ن) = ح(س+ن) ÷ ح(س)، واحتمال الوفاة = 1 − احتمال الحياة.", "hint": "ح21 = ح20 − و20، و و20 = ح20 × ف20."}, {"q": "في جدول الحياة السابق (ف20 = 0.00781، ف21 = 0.00876، ف22 = 0.00791)، احتمال أن يعيش شخص عمره 20 سنة لمدة 3 سنوات يساوي تقريبا:", "o": ["0.9757", "0.0243", "0.9519", "لا شيء مما سبق"], "a": 0, "lec": "من محاضرة جدول الحياة: عدد الوفيات بين العمرين س و س+1 = الفرق بين الأحياء عند س والأحياء عند س+1، واحتمال الحياة ل(س+ن) = ح(س+ن) ÷ ح(س)، واحتمال الوفاة = 1 − احتمال الحياة.", "hint": "احتمال الحياة 3 سنين = ح23 ÷ ح20، أو (1−ف20)(1−ف21)(1−ف22)."}, {"q": "إذا كان y = (4x+2)/x³ فإن dy/dx يساوي:", "o": ["−6/9x²", "(9x−6)/9x²", "(9x−6)/3x", "(9x−6)/3x"], "a": 0, "hint": "خارج قسمة دالتين: المقام تربيع، وفوق المقام×مشتقة البسط − البسط×مشتقة المقام.", "lec": "من محاضرة التفاضل: مشتقة xⁿ = n xⁿ⁻¹، ومشتقة الثابت = صفر، ومشتقة خارج قسمة دالتين = (المقام × مشتقة البسط − البسط × مشتقة المقام) ÷ المقام²، وبعد الاشتقاق عوّض بقيمة x."}, {"q": "إذا كان y = (15x+3)³ فإن dy/dx يساوي:", "o": ["3(15x+3)³", "3(15x+3)²", "45(15x+3)²", "(15x)³"], "a": 2, "hint": "قوة على قوس: نزّل الأس × القوس^(الأس−1) × مشتقة اللي جوه.", "lec": "من محاضرة التفاضل: مشتقة xⁿ = n xⁿ⁻¹، ومشتقة الثابت = صفر، ومشتقة خارج قسمة دالتين = (المقام × مشتقة البسط − البسط × مشتقة المقام) ÷ المقام²، وبعد الاشتقاق عوّض بقيمة x."}, {"q": "إذا كان f(x) = x²−3 فإن f′(x) يساوي:", "o": ["2x", "x²", "x²+x−2", "2"], "a": 0, "hint": "مشتقة x² = 2x، والثابت = صفر.", "lec": "من محاضرة التفاضل: مشتقة xⁿ = n xⁿ⁻¹، ومشتقة الثابت = صفر، ومشتقة خارج قسمة دالتين = (المقام × مشتقة البسط − البسط × مشتقة المقام) ÷ المقام²، وبعد الاشتقاق عوّض بقيمة x."}, {"q": "إذا كان f(x) = x⁴−5x²+3 فإن f′(x) يساوي:", "o": ["4x³+10x", "x³−10x+3", "x²+x−2", "4x³−10x"], "a": 3, "hint": "كل حد لوحده: 4x³ − 10x.", "lec": "من محاضرة التفاضل: مشتقة xⁿ = n xⁿ⁻¹، ومشتقة الثابت = صفر، ومشتقة خارج قسمة دالتين = (المقام × مشتقة البسط − البسط × مشتقة المقام) ÷ المقام²، وبعد الاشتقاق عوّض بقيمة x."}, {"q": "إذا كان f(x) = (x−4)(x+4) فإن f′(x) يساوي:", "o": ["2x", "x²+16", "x²+x−2", "2"], "a": 0, "hint": "بسّط الأول: (x−4)(x+4) = x²−16، وبعدين فاضل.", "lec": "من محاضرة التفاضل: مشتقة xⁿ = n xⁿ⁻¹، ومشتقة الثابت = صفر، ومشتقة خارج قسمة دالتين = (المقام × مشتقة البسط − البسط × مشتقة المقام) ÷ المقام²، وبعد الاشتقاق عوّض بقيمة x."}, {"q": "إذا كان f(x) = 3(x²−3)⁵ فإن f′(x) يساوي:", "o": ["15(x²−3)⁴", "30x(x²−3)⁴", "x²+x−2", "3(x²−3)⁴"], "a": 1, "hint": "الأس 5 ينزل، والقوس يقل واحد، وتضرب في مشتقة اللي جوه (2x).", "lec": "من محاضرة التفاضل: مشتقة xⁿ = n xⁿ⁻¹، ومشتقة الثابت = صفر، ومشتقة خارج قسمة دالتين = (المقام × مشتقة البسط − البسط × مشتقة المقام) ÷ المقام²، وبعد الاشتقاق عوّض بقيمة x."}, {"q": "إذا كان y = (x−4)/(x−3) فإن y′ يساوي:", "o": ["(x−3)⁻²", "5x(x−3)⁻²", "(x−3)²", "45x(x−3)⁻³"], "a": 0, "hint": "خارج قسمة دالتين — بسّط الناتج.", "lec": "من محاضرة التفاضل: مشتقة xⁿ = n xⁿ⁻¹، ومشتقة الثابت = صفر، ومشتقة خارج قسمة دالتين = (المقام × مشتقة البسط − البسط × مشتقة المقام) ÷ المقام²، وبعد الاشتقاق عوّض بقيمة x."}, {"q": "إذا كانت y = x³+2x²+x فإن dy/dx عند x = 2 تساوي:", "o": ["24", "20", "21", "33"], "a": 2, "hint": "فاضل الأول، بعدين عوّض x=2.", "lec": "من محاضرة التفاضل: مشتقة xⁿ = n xⁿ⁻¹، ومشتقة الثابت = صفر، ومشتقة خارج قسمة دالتين = (المقام × مشتقة البسط − البسط × مشتقة المقام) ÷ المقام²، وبعد الاشتقاق عوّض بقيمة x."}, {"q": "تفاضل الدالة y = 3x يساوي:", "o": ["x", "صفر", "3", "3x+3"], "a": 2, "lec": "من محاضرة التفاضل: مشتقة الثابت = صفر، ومشتقة xⁿ = n xⁿ⁻¹، ومشتقة خارج قسمة دالتين = (المقام × مشتقة البسط − البسط × مشتقة المقام) ÷ المقام².", "hint": "مشتقة 3x = المعامل نفسه."}, {"q": "تفاضل الدالة f(x) = (x+1)(x−3) هو:", "o": ["2x+3", "(x+1)−(x−3)", "(x+1)+2(x−3)", "2x−2"], "a": 3, "lec": "من محاضرة التفاضل: مشتقة الثابت = صفر، ومشتقة xⁿ = n xⁿ⁻¹، ومشتقة خارج قسمة دالتين = (المقام × مشتقة البسط − البسط × مشتقة المقام) ÷ المقام².", "hint": "فك القوسين الأول وبعدين فاضل."}, {"q": "تفاضل الدالة f(x) = (x−4)/(x+3) هو:", "o": ["(x+3)² ∗ 2(x+3)", "−(x+3)² ∗ 2(x+3)", "7(x+3)⁻²", "(x−3)⁻²"], "a": 2, "lec": "من محاضرة التفاضل: مشتقة الثابت = صفر، ومشتقة xⁿ = n xⁿ⁻¹، ومشتقة خارج قسمة دالتين = (المقام × مشتقة البسط − البسط × مشتقة المقام) ÷ المقام².", "hint": "خارج قسمة: المقام تربيع، وفوق 1×(x+3) − (x−4)×1."}, {"q": "تفاضل الدالة f(x) = (x−5)/(x−3) هو:", "o": ["2(x−3)⁻²", "2(x−3)⁻²", "(x−3)² ∗ 2(x−3)", "(x−3)² ∗ 2(x−3)"], "a": 0, "lec": "من محاضرة التفاضل: مشتقة الثابت = صفر، ومشتقة xⁿ = n xⁿ⁻¹، ومشتقة خارج قسمة دالتين = (المقام × مشتقة البسط − البسط × مشتقة المقام) ÷ المقام².", "hint": "نفس الخطوات — بص على الإشارات."}, {"q": "إذا كانت y = 2x³−5x²+x+3 فإن dy/dx عند x = −3 تساوي:", "o": ["85", "99", "7", "9"], "a": 0, "hint": "فاضل، بعدين عوّض x=−3.", "lec": "من محاضرة التفاضل: مشتقة xⁿ = n xⁿ⁻¹، ومشتقة الثابت = صفر، ومشتقة خارج قسمة دالتين = (المقام × مشتقة البسط − البسط × مشتقة المقام) ÷ المقام²، وبعد الاشتقاق عوّض بقيمة x."}, {"q": "تفاضل الدالة f(x) = (x+3)(x−4) هو:", "o": ["2x+3", "(x+1)−(x−3)", "(x+3)+2(x−4)", "2x−1"], "a": 3, "lec": "من محاضرة التفاضل: مشتقة الثابت = صفر، ومشتقة xⁿ = n xⁿ⁻¹، ومشتقة خارج قسمة دالتين = (المقام × مشتقة البسط − البسط × مشتقة المقام) ÷ المقام².", "hint": "فك القوسين ثم فاضل."}, {"q": "تفاضل الدالة f(x) = (x−4)/(2x−7) هو:", "o": ["2(2x−7)⁻²", "−8/(2x−7)²", "(x−3)² × 2(x−3)", "(2x−7)⁻²"], "a": 3, "lec": "من محاضرة التفاضل: مشتقة الثابت = صفر، ومشتقة xⁿ = n xⁿ⁻¹، ومشتقة خارج قسمة دالتين = (المقام × مشتقة البسط − البسط × مشتقة المقام) ÷ المقام².", "hint": "خارج قسمة بمقام (2x−7) — مشتقة المقام 2."}, {"q": "إذا كانت y = −2x⁴−5x²−19 فإن dy/dx عند x = −2 تساوي:", "o": ["299", "99", "84", "129"], "a": 2, "hint": "فاضل، وعوّض x=−2.", "lec": "من محاضرة التفاضل: مشتقة xⁿ = n xⁿ⁻¹، ومشتقة الثابت = صفر، ومشتقة خارج قسمة دالتين = (المقام × مشتقة البسط − البسط × مشتقة المقام) ÷ المقام²، وبعد الاشتقاق عوّض بقيمة x."}];
+
+      const tfData = [{"q": "تكون المجموعتان منفصلتان اذا كان $A=\\{a,b,c\\}, B=\\{c,d,e\\}$", "a": false, "hint": "a,b,c و c,d,e — فيه عنصر مشترك؟ يبقى مش منفصلتين.", "h": "بينهما عنصر مشترك وهو c، لذا فهما ليستا منفصلتين.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة."}, {"q": "$\\overline{A\\cup B} = \\overline{A} \\cup \\overline{B}$", "a": false, "hint": "قاعدة دي مورجان: متممة الاتحاد = تقاطع المتممتين، مش اتحادهم.", "h": "خطأ. حسب قانون ديمورغان: مكملة الاتحاد هي تقاطع المكملات (يجب أن تكون $\\cap$).", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة، ومتممة الاتحاد = تقاطع المتممتين (دي مورجان)."}, {"q": "$A\\cap \\overline{A} = \\emptyset$", "a": true, "hint": "أي عنصر في A ∩ متممتها؟ مستحيل — يبقى المجموعة الخالية.", "h": "صح. لا يوجد أي عنصر مشترك بين المجموعة ومكملتها.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة، ومتممة الاتحاد = تقاطع المتممتين (دي مورجان)."}, {"q": "تكون المجموعتان منفصلتان اذا كان $A=\\{a,b,f\\}, B=\\{c,d,e\\}$", "a": true, "hint": "شوف فيه عنصر مشترك بين {a,b,f} و{c,d,e}.", "h": "صح. لا يوجد أي عنصر مشترك بينهما.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة."}, {"q": "إذا بدلت الصفوف بالأعمدة فقط نحصل على مبدول المصفوفة", "a": true, "hint": "تبديل الصفوف بالأعمدة اسمه إيه؟", "h": "صح. هذا هو التعريف الرياضي لمبدول المصفوفة.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "الدالة التربيعية ترسم بخط افقي موازي محور السينات", "a": false, "hint": "التربيعية بترسم منحنى، مش خط أفقي.", "h": "خطأ. الدالة الثابتة هي التي ترسم بخط أفقي.", "lec": "من محاضرة الدوال: المتغير المستقل هو المدخلات، والتابع هو المخرجات، ودرجة الدالة بتتحدد بأعلى أس في المتغير."}, {"q": "ان رتبة المحدد من مصفوفة 3X1 تساوي رتبة المحدد من مصفوفة 1X3", "a": false, "hint": "3×1 مش زي 1×3 — الرتبة بتتغير.", "h": "خطأ. المحدد لا يُحسب إلا للمصفوفات المربعة فقط.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "الدالة الثابتة هي الدالة التي يكون فيها قيمة (X) مساوية لقيمة f(x) دائما", "a": false, "hint": "f(x)=x دي الدالة المحايدة، مش الثابتة.", "h": "خطأ. هذه تسمى الدالة المحايدة.", "lec": "من محاضرة الدوال: المتغير المستقل هو المدخلات، والتابع هو المخرجات، ودرجة الدالة بتتحدد بأعلى أس في المتغير."}, {"q": "يقال أن A مجموعة جزئية من B إذا كانت عناصر A لا تمثل جزء من عناصر B", "a": false, "hint": "مجموعة جزئية = كل عناصر A موجودة في B. السؤال معكوس.", "h": "خطأ. العكس تماماً هو الصحيح.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة."}, {"q": "المتغير التابع هو المتغير الذي تتحدد قيمته بناءا على متغيرات اخري", "a": true, "hint": "التابع = مخرجات الدالة، بيتحدد من غيره.", "h": "صح. يتبع في قيمته المتغير المستقل.", "lec": "من محاضرة الدوال: المتغير المستقل هو المدخلات، والتابع هو المخرجات، ودرجة الدالة بتتحدد بأعلى أس في المتغير."}, {"q": "يقال أن المصفوفة مفردة اذا كان قيمة محدد المصفوفة تساوى 0", "a": true, "hint": "المفردة = محددها صفر (مفيش معكوس).", "h": "صح. المصفوفة المفردة (Singular) محددها يساوي صفر.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "هو -9 عدد كلي", "a": false, "hint": "−9 سالب — الأعداد الكلية بتبدأ من صفر.", "h": "خطأ. الأعداد الكلية تبدأ من صفر ولا تشمل الأعداد السالبة.", "lec": "من محاضرة الأعداد: العدد النسبي هو اللي ينفع يتحول لكسر عشري منتهٍ أو دوري، وغير النسبي زي الجذور وπ."}, {"q": "يشترط لضرب مصفوفتين ان يكون عدد اعمدة المصفوفة الأولي مساويا لعدد الصفوف للمصفوفة الثانية", "a": true, "hint": "شرط الضرب: أعمدة الأولى = صفوف التانية.", "h": "صح. هذا هو شرط ضرب المصفوفات الأساسي.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "المصفوفة القطرية هي مصفوفة مجموع عناصر قطرها الرئيسي متساوية وتساوي الواحد الصحيح", "a": false, "hint": "القطرية مش شرط تساوي الواحد — دي القياسية/المحايدة.", "h": "خطأ. هذه تسمى مصفوفة الوحدة، وليس القطرية بشكل عام.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "المصفوفة القياسية التي يكون مجموع عناصر قطرها الرئيسي متساوية", "a": true, "hint": "القياسية عناصر قطرها كلها متساوية.", "h": "صح. (يقصد جميع عناصر قطرها متساوية).", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "يقال أن المصفوفة متماثلة اذا تساوت المصفوفة مع مبدولها", "a": true, "hint": "متماثلة = A = منقولها.", "h": "صح. $A = A^T$.", "lec": "من محاضرة المصفوفات والمحددات: جمع/طرح المصفوفات عنصراً بعنصر بشرط نفس الرتبة، والضرب صف × عمود، وحل المعادلتين بقاعدة كرامر س = Δس ÷ Δ."}, {"q": "اذا كان $A=\\{a,b,e\\}, B=\\{b,c,d,f,g,k\\}$ فان $A \\subset B$", "a": false, "hint": "A فيه e، وB مش فيه e — يبقى A ⊂ B؟", "h": "خطأ. العنصر a غير موجود في B، لذا A ليست جزئية من B.", "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة، ومتممة الاتحاد = تقاطع المتممتين (دي مورجان)."}, {"q": "المتغير المستقل هو المتغير الذي يتأثر بالمتغير التابع", "a": false, "hint": "المستقل هو اللي بيأثر ولا اللي بيتأثر؟", "h": "خطأ. التابع هو الذي يتأثر بالمستقل.", "lec": "من محاضرة الدوال: المتغير المستقل هو المدخلات، والتابع هو المخرجات، ودرجة الدالة بتتحدد بأعلى أس في المتغير."}, {"q": "يقال أن الدالة تربيعية إذا كانت من الدرجة الأولي", "a": false, "hint": "التربيعية درجتها 2، مش 1.", "h": "خطأ. الدالة التربيعية من الدرجة الثانية.", "lec": "من محاضرة الدوال: المتغير المستقل هو المدخلات، والتابع هو المخرجات، ودرجة الدالة بتتحدد بأعلى أس في المتغير."}, {"q": "الخطر هو الحالة النفسية التي تلازم الشخص عند اتخاذ القرار.", "a": true, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "الحالة النفسية المصاحبة للقرار = الخطر."}, {"q": "الخطر هو حالة معنوية تلازم الشخص عند اتخاذ قراراته وهو متأكد.", "a": false, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "«متأكد» — لو متأكد يبقى مفيش خطر."}, {"q": "يعرف الخطر بأنه الشعور بعدم التأكد عند اتخاذ القرارات.", "a": true, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "الشعور بعدم التأكد ده تعريف الخطر."}, {"q": "الشك أو التأكد يمثلان ركنا أساسيا من أركان الخطر، فإذا انعدم الشك وأصبح الفرد متأكدا بخصوص الظواهر المحيطة به زاد الخطر.", "a": false, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "لو انعدم الشك خلاص مفيش خطر."}, {"q": "الحادث Accident هو التحقق الفعلي Occurrence Actual للظاهرة نفسها.", "a": true, "hint": "الحادث = التحقق الفعلي للظاهرة.", "lec": "من محاضرة التأمين: الأخطار بتتقسم حسب طبيعة الشيء المعرض للخطر (ممتلكات، أشخاص، مسئولية) وحسب الخسارة (مادية، معنوية)، والأخطار الطبيعية سببها الطبيعة مش سلوك الشخص."}, {"q": "الخسارة هي التحقق المادي للخطر.", "a": true, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "الخسارة = التحقق المادي للخطر."}, {"q": "الخسارة العرضية هي الخسارة التي تحدث عن طريق الصدفة غير المتعمدة التي تقبل في الأخطار المؤمن عليها.", "a": true, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "العرضية = صدفة غير متعمدة وقابلة للتأمين."}, {"q": "مسببات الخطر Hazards هي مجموعة العوامل التي لا تؤثر بالزيادة أو بالنقص على فرصة تحقق الحادث ونتائجه.", "a": false, "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة.", "hint": "مسببات الخطر بتأثر بالزيادة والنقص — كلمة «لا تؤثر» هي الغلط."}, {"q": "مسببات الخطر تنقسم إلى مسببات طبيعية ومسببات غير طبيعية.", "a": true, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "طبيعية وغير طبيعية — التقسيم صحيح."}, {"q": "مسببات الخطر تنقسم إلى مسببات طبيعية مثل السرقة ومسببات غير طبيعية مثل البراكين.", "a": false, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "السرقة مش طبيعية والبراكين مش غير طبيعية — مقلوبة."}, {"q": "معنى الأخطار المعتادة الأخطار العادية والمتعارف عليها.", "a": true, "hint": "المعتادة = العادية المتعارف عليها.", "lec": "من محاضرة التأمين: الأخطار بتتقسم حسب طبيعة الشيء المعرض للخطر (ممتلكات، أشخاص، مسئولية) وحسب الخسارة (مادية، معنوية)، والأخطار الطبيعية سببها الطبيعة مش سلوك الشخص."}, {"q": "معنى الأخطار المعتادة الأخطار النادرة.", "a": false, "hint": "«معتادة» مش معناها نادرة.", "lec": "من محاضرة التأمين: الأخطار بتتقسم حسب طبيعة الشيء المعرض للخطر (ممتلكات، أشخاص، مسئولية) وحسب الخسارة (مادية، معنوية)، والأخطار الطبيعية سببها الطبيعة مش سلوك الشخص."}, {"q": "تتميز الأخطار العادية بالقابلية للتحديد وبالتالي إمكانية قبول التأمين عليها.", "a": true, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "قابلة للتحديد = ينفع التأمين عليها."}, {"q": "من شروط قبول الخطر أن تكون الوحدات متجانسة والخسارة عرضية.", "a": true, "lec": "من محاضرة التأمين: المبادئ الفنية هي معايير قبول الخطر تأمينياً، والمبادئ القانونية تشمل منتهى حسن النية والمصلحة التأمينية والسبب القريب والتعويض.", "hint": "تجانس الوحدات + خسارة عرضية = شروط قبول."}, {"q": "من الشروط الواجب توافرها في الخطر لقبوله تأمينيا أن تكون الخسارة متعمدة.", "a": false, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "الخسارة المتعمدة مش قابلة للتأمين."}, {"q": "تنقسم الأخطار تبعا لتأثيرها على النشاط الاقتصادي للفرد والمجتمع إلى أخطار اقتصادية وغير اقتصادية.", "a": true, "hint": "تأثيرها اقتصادي/غير اقتصادي — التقسيم صح.", "lec": "من محاضرة التأمين: الأخطار بتتقسم حسب طبيعة الشيء المعرض للخطر (ممتلكات، أشخاص، مسئولية) وحسب الخسارة (مادية، معنوية)، والأخطار الطبيعية سببها الطبيعة مش سلوك الشخص."}, {"q": "تنقسم الأخطار تبعا لتأثيرها على النشاط الاقتصادي للفرد والمجتمع إلى أخطار خاصة وأخطار عامة.", "a": false, "hint": "خاصة/عامة ده تقسيم تاني، مش التأثير الاقتصادي.", "lec": "من محاضرة التأمين: الأخطار بتتقسم حسب طبيعة الشيء المعرض للخطر (ممتلكات، أشخاص، مسئولية) وحسب الخسارة (مادية، معنوية)، والأخطار الطبيعية سببها الطبيعة مش سلوك الشخص."}, {"q": "تقسم الأخطار على حسب الخسارة الناتجة وقابليتها للقياس إلى أخطار اقتصادية وأخطار غير اقتصادية.", "a": false, "hint": "القابلية للقياس = مادية ومعنوية، مش اقتصادية.", "lec": "من محاضرة التأمين: الأخطار بتتقسم حسب طبيعة الشيء المعرض للخطر (ممتلكات، أشخاص، مسئولية) وحسب الخسارة (مادية، معنوية)، والأخطار الطبيعية سببها الطبيعة مش سلوك الشخص."}, {"q": "تنقسم الأخطار تبعا للخسارة الناتجة إلى أخطار مادية وأخطار معنوية.", "a": true, "hint": "مادية ومعنوية = تقسيم حسب الخسارة.", "lec": "من محاضرة التأمين: الأخطار بتتقسم حسب طبيعة الشيء المعرض للخطر (ممتلكات، أشخاص، مسئولية) وحسب الخسارة (مادية، معنوية)، والأخطار الطبيعية سببها الطبيعة مش سلوك الشخص."}, {"q": "تنقسم الأخطار تبعا لطبيعة الأشياء المعرضة للخطر إلى أخطار ممتلكات واشخاص ومسئولية مدنية.", "a": true, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "ممتلكات/أشخاص/مسئولية = حسب طبيعة الشيء."}, {"q": "تنقسم الأخطار تبعا لطبيعة الأشياء المعرضة للخطر إلى أخطار مادية وأخطار معنوية.", "a": false, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "مادية ومعنوية مش تقسيم طبيعة الأشياء."}, {"q": "أخطار الحياة والوفاة تشمل الأخطار التي يتعرض لها الأشخاص مثل المرض والوفاة والشيخوخة.", "a": true, "hint": "مرض ووفاة وشيخوخة = أخطار حياة.", "lec": "من محاضرة التأمين: الأخطار بتتقسم حسب طبيعة الشيء المعرض للخطر (ممتلكات، أشخاص، مسئولية) وحسب الخسارة (مادية، معنوية)، والأخطار الطبيعية سببها الطبيعة مش سلوك الشخص."}, {"q": "من أمثلة أخطار الممتلكات الحريق والسرقة والسطو.", "a": true, "hint": "حريق وسرقة وسطو = ممتلكات.", "lec": "من محاضرة التأمين: الأخطار بتتقسم حسب طبيعة الشيء المعرض للخطر (ممتلكات، أشخاص، مسئولية) وحسب الخسارة (مادية، معنوية)، والأخطار الطبيعية سببها الطبيعة مش سلوك الشخص."}, {"q": "من أمثلة الأخطار غير الطبيعية الزلازل والبراكين، ومن أمثلة الأخطار الطبيعية السرقة والحريق والسطو.", "a": false, "hint": "السرقة مش خطر طبيعي — مقلوبة.", "lec": "من محاضرة التأمين: الأخطار بتتقسم حسب طبيعة الشيء المعرض للخطر (ممتلكات، أشخاص، مسئولية) وحسب الخسارة (مادية، معنوية)، والأخطار الطبيعية سببها الطبيعة مش سلوك الشخص."}, {"q": "تعرف الأخطار الطبيعية بأنها الأخطار التي تحدث بسبب سلوك الشخص مثل الحريق والسرقة.", "a": false, "hint": "الطبيعية مش بسبب سلوك الشخص — دي غير الطبيعية.", "lec": "من محاضرة التأمين: الأخطار بتتقسم حسب طبيعة الشيء المعرض للخطر (ممتلكات، أشخاص، مسئولية) وحسب الخسارة (مادية، معنوية)، والأخطار الطبيعية سببها الطبيعة مش سلوك الشخص."}, {"q": "الخسارة المتوقعة هي حاصل ضرب مقياسين هما الخسارة والانحراف المعياري.", "a": false, "lec": "من محاضرة التأمين الأولى: الخسارة المتوقعة = مج (خ × ل)، والتباين = القيمة المتوقعة لمربع الخسارة − مربع القيمة المتوقعة، والانحراف المعياري (الخطر) = الجذر التربيعي للتباين.", "hint": "الخسارة المتوقعة = خ × ل، مش خ × الانحراف."}, {"q": "الخسارة المتوقعة هي حاصل ضرب مقياسين هما الخسارة والاحتمال.", "a": true, "lec": "من محاضرة التأمين الأولى: الخسارة المتوقعة = مج (خ × ل)، والتباين = القيمة المتوقعة لمربع الخسارة − مربع القيمة المتوقعة، والانحراف المعياري (الخطر) = الجذر التربيعي للتباين.", "hint": "مج(خ × ل) — صح."}, {"q": "وفقا لمقياس الخسارة المتوقعة يقاس الخطر على أساس ضرب مقياسي الخسارة والاحتمال.", "a": true, "lec": "من محاضرة التأمين الأولى: الخسارة المتوقعة = مج (خ × ل)، والتباين = القيمة المتوقعة لمربع الخسارة − مربع القيمة المتوقعة، والانحراف المعياري (الخطر) = الجذر التربيعي للتباين.", "hint": "نفس القاعدة: خسارة × احتمال."}, {"q": "يعد مقياس درجة الخطورة من مقاييس الخطر التي تصلح لقياس الأخطار المعنوية.", "a": true, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "درجة الخطورة للأخطار المعنوية اللي مالهاش رقم."}, {"q": "في منشأة كانت قيمة الخسائر 2، 4، 6 واحتمالاتها 0.2، 0.4، 0.4 تكون الخسارة المتوقعة 4.4.", "a": true, "lec": "من محاضرة التأمين الأولى: الخسارة المتوقعة = مج (خ × ل)، والتباين = القيمة المتوقعة لمربع الخسارة − مربع القيمة المتوقعة، والانحراف المعياري (الخطر) = الجذر التربيعي للتباين.", "hint": "(2×0.2)+(4×0.4)+(6×0.4) = 0.4+1.6+2.4."}, {"q": "شخص يريد شراء منزل في منطقة معينة، وعلم أن عدد حوادث السرقة في السنة السابقة بلغ 15 حادثة من بين 10000 منزل في المنطقة، وأن قيمة الخسارة الناتجة عن الحادث الواحد بلغت 20000 جنيه، فإن الخطر الذي يتعرض له يساوي 2520 جنيها.", "a": false, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "السرقة عددها قليل — ده معناه خطر عالي ولا منخفض؟"}, {"q": "الشك أو التأكد تمثلا ركنا أساسياً من أركان الخطر فإذا انعدم الشك وأصبح الفرد متأكداً بخصوص الظواهر المحيطة به ازد الخطر.", "a": false, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "لو بقى متأكد خلاص مفيش شك — ومفيش خطر."}, {"q": "وفقا لقانون الأعداد الكبيرة يقل الفرق بين الاحتمال الفعلي والتقديري وبين الخسارة الفعلية والمتوقعة.", "a": true, "lec": "من محاضرة التأمين الأولى: الخسارة المتوقعة = مج (خ × ل)، والتباين = القيمة المتوقعة لمربع الخسارة − مربع القيمة المتوقعة، والانحراف المعياري (الخطر) = الجذر التربيعي للتباين.", "hint": "قانون الأعداد الكبيرة: الفرق بيقل لما عدد الوحدات يزيد."}, {"q": "وفقا لقانون الأعداد الكبيرة يزيد الفرق بين الاحتمال الفعلي والمتوقع وبين الخسارة الفعلية والمتوقعة.", "a": false, "lec": "من محاضرة التأمين الأولى: الخسارة المتوقعة = مج (خ × ل)، والتباين = القيمة المتوقعة لمربع الخسارة − مربع القيمة المتوقعة، والانحراف المعياري (الخطر) = الجذر التربيعي للتباين.", "hint": "«يزيد» هي الغلط — القانون بيقول يقل."}, {"q": "يعني مبدأ الانتشار أن الخسائر التي تنتج تكون موزعة من حيث الزمان أو المكان أو القيمة.", "a": true, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "الانتشار = توزيع الخسائر على الزمان أو المكان أو القيمة."}, {"q": "التأمين من وسائل تجنب الخطر في طرق إدارة الخطر، أي الامتناع نهائيا عن اتخاذ القرار المتعلق بالخطر.", "a": false, "lec": "من محاضرة التأمين الأولى: إدارة الخطر أسلوب منظم لتحديد الأخطار وقياسها ثم اختيار أنسب الوسائل (التجنب، التحمل، النقل، التخفيض) بأقل تكلفة.", "hint": "التأمين نقل خطر، مش تجنّب — التجنب معناه الامتناع نهائياً."}, {"q": "التأمين هو طريقة لتجنب الخطر.", "a": false, "lec": "من محاضرة التأمين الأولى: إدارة الخطر أسلوب منظم لتحديد الأخطار وقياسها ثم اختيار أنسب الوسائل (التجنب، التحمل، النقل، التخفيض) بأقل تكلفة.", "hint": "التأمين مش تجنب — انت بتواجه الخطر بس بتنقله."}, {"q": "التأمين هو نظام لنقل الخطر.", "a": true, "lec": "من محاضرة التأمين الأولى: إدارة الخطر أسلوب منظم لتحديد الأخطار وقياسها ثم اختيار أنسب الوسائل (التجنب، التحمل، النقل، التخفيض) بأقل تكلفة.", "hint": "التأمين بينقل الخطر لشركة — صح."}, {"q": "توفير الحماية للقوى العاملة عن طريق تجنب الخطر.", "a": false, "lec": "من محاضرة التأمين الأولى: إدارة الخطر أسلوب منظم لتحديد الأخطار وقياسها ثم اختيار أنسب الوسائل (التجنب، التحمل، النقل، التخفيض) بأقل تكلفة.", "hint": "حماية القوى العاملة مش عن طريق تجنب الخطر."}, {"q": "عملية تخفيض الخطر وسيلة اجتماعية حيث يقوم مجموعة من الأفراد بتحويل الخطر إلى طرف آخر.", "a": false, "lec": "من محاضرة المجموعات: التقاطع = العناصر المشتركة، والاتحاد = كل العناصر بدون تكرار، والمتممة = عناصر المجموعة الشاملة اللي مش في المجموعة.", "hint": "اللي بيحوّل الخطر لطرف تاني هو التأمين، مش التخفيض."}, {"q": "من وسائل نقل الخطر استخدام أجهزة الإنذار وطفايات الحريق.", "a": false, "lec": "من محاضرة التأمين الأولى: إدارة الخطر أسلوب منظم لتحديد الأخطار وقياسها ثم اختيار أنسب الوسائل (التجنب، التحمل، النقل، التخفيض) بأقل تكلفة.", "hint": "الإنذار والطفايات = تخفيض، مش نقل."}, {"q": "من وسائل نقل الخطر استخدام وسائل الإطفاء.", "a": false, "lec": "من محاضرة التأمين الأولى: إدارة الخطر أسلوب منظم لتحديد الأخطار وقياسها ثم اختيار أنسب الوسائل (التجنب، التحمل، النقل، التخفيض) بأقل تكلفة.", "hint": "الإطفاء بيقلل الخسارة — يعني تخفيض."}, {"q": "تنقسم مسببات الخطر الى مسببات طبيعية مثل الزلازل، وغير طبيعية مثل السرقة.", "a": true, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "زلازل طبيعية والسرقة غير طبيعية — التقسيم صح."}, {"q": "من طرق إدارة الخطر التي تصلح لإدارة الأخطار المعنوية مثل الألم والحزن نقل الخطر.", "a": false, "lec": "من محاضرة التأمين الأولى: إدارة الخطر أسلوب منظم لتحديد الأخطار وقياسها ثم اختيار أنسب الوسائل (التجنب، التحمل، النقل، التخفيض) بأقل تكلفة.", "hint": "الأخطار المعنوية زي الحزن مالهاش نقل — بتنفع معاها التحمل."}, {"q": "من طرق إدارة الخطر التي تصلح لإدارة الأخطار المعنوية والشاذة تحمل الخطر.", "a": true, "lec": "من محاضرة التأمين الأولى: إدارة الخطر أسلوب منظم لتحديد الأخطار وقياسها ثم اختيار أنسب الوسائل (التجنب، التحمل، النقل، التخفيض) بأقل تكلفة.", "hint": "التحمل هو المناسب للأخطار المعنوية والشاذة."}, {"q": "في حالة استخدام طرق تخفيض الخطر تكون التكلفة ثمن المعدات.", "a": true, "lec": "من محاضرة التأمين الأولى: إدارة الخطر أسلوب منظم لتحديد الأخطار وقياسها ثم اختيار أنسب الوسائل (التجنب، التحمل، النقل، التخفيض) بأقل تكلفة.", "hint": "تخفيض = ثمن المعدات."}, {"q": "في حالة استخدام طرق نقل الخطر تكون التكلفة هي أجر نقل الخطر.", "a": true, "lec": "من محاضرة التأمين الأولى: إدارة الخطر أسلوب منظم لتحديد الأخطار وقياسها ثم اختيار أنسب الوسائل (التجنب، التحمل، النقل، التخفيض) بأقل تكلفة.", "hint": "نقل = أجر نقل الخطر (القسط)."}, {"q": "من معايير اختيار طرق إدارة الخطر التكلفة والخسارة.", "a": true, "lec": "من محاضرة التأمين الأولى: إدارة الخطر أسلوب منظم لتحديد الأخطار وقياسها ثم اختيار أنسب الوسائل (التجنب، التحمل، النقل، التخفيض) بأقل تكلفة.", "hint": "معايير الاختيار: التكلفة والخسارة."}, {"q": "التأمين نظام لمواجهة أخطار حقيقية، بينما المقامرة تخلق خطرا جديدا يسمى خطر المضاربة.", "a": true, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "التأمين لأخطار حقيقية، والمقامرة بتخلق خطر المضاربة."}, {"q": "المقامرة نظام لمواجهة أخطار حقيقية، بينما التأمين يخلق خطرا جديدا يسمى خطر المضاربة.", "a": false, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "مقلوبة — التأمين هو اللي بيواجه الأخطار الحقيقية."}, {"q": "يهدف التأمين إلى تربح المستأمن على حساب المؤمن (شركة التأمين.)", "a": false, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "التأمين مش للتربح — ده الفرق الجوهري عن المقامرة."}, {"q": "من خصائص التأمين تجميع المخاطر وتمييزها.", "a": true, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "تجميع المخاطر من خصائص التأمين."}, {"q": "من أهم الوظائف الاقتصادية للتأمين توفير العملات الأجنبية وبالتالي تخفيض العجز في ميزان المدفوعات.", "a": true, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "العملات الأجنبية وميزان المدفوعات من الوظائف الاقتصادية."}, {"q": "يساهم التأمين في زيادة العملات الأجنبية وبالتالي المساهمة في الاقتصاد القومي.", "a": true, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "نفس الفكرة: زيادة العملات الأجنبية."}, {"q": "يعمل التأمين على تنمية رأس المال المساهم في العملية الإنتاجية بسبب استثمار الاحتياطيات المحتجزة.", "a": true, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "استثمار الاحتياطيات → تنمية رأس المال."}, {"q": "يعرف التأمين بأنه عقد بين طرفين أحدهما شركة التأمين والآخر المستأمن.", "a": true, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "عقد بين شركة التأمين والمستأمن — صح."}, {"q": "المستأمن هو من يقوم بالتعاقد مع شركة التأمين من أجل طلب التأمين.", "a": true, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "المستأمن هو اللي بيتعاقد طالباً التأمين."}, {"q": "يعرف المؤمن في أطراف التعاقد في التأمين بأنه الذي يتم التأمين لصالحه.", "a": false, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "المؤمن هو شركة التأمين، مش اللي التأمين لصالحه."}, {"q": "ينقسم التأمين من حيث الإلزام إلى تأمين تجاري وتأمين غير تجاري.", "a": false, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "التقسيم حسب الإلزام: إجباري واختياري، مش تجاري/غير تجاري."}, {"q": "التأمين الاختياري يتم بمحض إرادة المؤمن له دون أي إجبار.", "a": true, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "اختياري = بمحض إرادة المؤمن له."}, {"q": "التأمين الاختياري يتم بمحض إرادة المؤمن له دون أي إجبار، ومن أمثلة ذلك التأمين على الحياة.", "a": true, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "التأمين على الحياة مثال على الاختياري."}, {"q": "التأمين الاختياري يتم وفقا لقوانين الدولة مثل التأمين الاجتماعي والصحي.", "a": false, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "الاجتماعي والصحي إجباري بقانون، مش اختياري."}, {"q": "التأمين الإلزامي يتم بمحض إرادة المؤمن له دون أي إجبار، ومن أمثلة ذلك التأمين على الحياة.", "a": false, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "الإلزامي مش بمحض الإرادة."}, {"q": "تعرف وثائق التأمين على الممتلكات بأنها وثائق تعويض.", "a": true, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "وثائق الممتلكات = وثائق تعويض."}, {"q": "تعرف المبادئ الفنية في التأمين بأنها المعايير والإجراءات المتبعة لقبول أو رفض التأمين من قبل شركة التأمين.", "a": true, "lec": "من محاضرة التأمين: المبادئ الفنية هي معايير قبول الخطر تأمينياً، والمبادئ القانونية تشمل منتهى حسن النية والمصلحة التأمينية والسبب القريب والتعويض.", "hint": "المبادئ الفنية = معايير قبول أو رفض التأمين."}, {"q": "وفقا للتعاقد في التأمين تبدأ مدة التأمين من وقت وقوع الحادث وتحقق الخطر.", "a": false, "lec": "من محاضرة التأمين الأولى: الخطر ظاهرة تواجه الإنسان في كل زمان، وهو حالة من عدم التأكد ترتبط بالشك في نتائج القرار، والخسارة نتيجة تحققه.", "hint": "مدة التأمين بتبدأ من التعاقد، مش من الحادث."}, {"q": "علاقة التعاقد في التأمين تعني أن المؤمن يمكنه تعديل التزام المستأمن دون الرجوع إليه.", "a": false, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "المؤمن مايعدّلش التزامات المستأمن من غير رجوع له."}, {"q": "يقصد بمبدأ منتهى حسن النية أن يدلي المستأمن بكافة البيانات الجوهرية صحيحة.", "a": true, "lec": "من محاضرة التأمين: المبادئ الفنية هي معايير قبول الخطر تأمينياً، والمبادئ القانونية تشمل منتهى حسن النية والمصلحة التأمينية والسبب القريب والتعويض.", "hint": "حسن النية = بيانات جوهرية صحيحة."}, {"q": "تكون العقوبة هي إلغاء التأمين كلية مع عدم رد الأقساط في حالة عدم الإدلاء ببيانات جوهرية بسوء نية.", "a": true, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "سوء النية → إلغاء بدون رد الأقساط."}, {"q": "وفقا لمبدأ التعويض يحصل المستأمن على تعويض أقل من الخسارة الفعلية أحيانا.", "a": true, "lec": "من محاضرة التأمين: في التأمين الكافي التعويض = الخسارة، وفي حالة دون الكفاية ض = خ × (م ÷ ق)، وشرط المشاركة يوزّع التعويض بنسبة مبلغ كل مؤمن إلى مجموع المبالغ.", "hint": "التعويض ممكن يقل عن الخسارة الفعلية (دون الكفاية/المشاركة)."}, {"q": "في التأمين فوق الكفاية يقل مبلغ التأمين عن قيمة الشيء موضوع التأمين.", "a": false, "lec": "من محاضرة التأمين: في التأمين الكافي التعويض = الخسارة، وفي حالة دون الكفاية ض = خ × (م ÷ ق)، وشرط المشاركة يوزّع التعويض بنسبة مبلغ كل مؤمن إلى مجموع المبالغ.", "hint": "فوق الكفاية: مبلغ التأمين أكبر من القيمة، مش أقل."}, {"q": "من التزامات المؤمن له إبلاغ شركة التأمين فور وقوع الحادث.", "a": true, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "الإبلاغ الفوري من التزامات المؤمن له."}, {"q": "تقوم شركات التأمين بتكوين احتياطياتها لمواجهة التزاماتها اتجاه المواطنين بصفة عامة.", "a": false, "lec": "من محاضرة التأمين الثانية: التأمين نظام لإعادة توزيع الخطر ونقله من المستأمن إلى المؤمن مقابل قسط، ويقوم على تجميع المخاطر والتضامن بين المستأمنين.", "hint": "الاحتياطيات لمواجهة التزاماتها تجاه المؤمنين، مش المواطنين عموماً."}, {"q": "إذا كان احتمال الحياة 0.99858 فإن احتمال الوفاة يكون 0.00124.", "a": false, "lec": "من محاضرة جدول الحياة: عدد الوفيات بين العمرين س و س+1 = الفرق بين الأحياء عند س والأحياء عند س+1، واحتمال الحياة ل(س+ن) = ح(س+ن) ÷ ح(س)، واحتمال الوفاة = 1 − احتمال الحياة.", "hint": "0.99858 + 0.00124 لازم يساوي 1 — اجمعهم."}, {"q": "إذا كان احتمال الوفاة 0.00155 فإن احتمال الحياة يكون 0.99845.", "a": true, "lec": "من محاضرة جدول الحياة: عدد الوفيات بين العمرين س و س+1 = الفرق بين الأحياء عند س والأحياء عند س+1، واحتمال الحياة ل(س+ن) = ح(س+ن) ÷ ح(س)، واحتمال الوفاة = 1 − احتمال الحياة.", "hint": "1 − 0.00155 = 0.99845."}];
+
+      const essayData = [
+  {
+    "q": "إذا كان $B=\\begin{bmatrix}1 & 4 \\\\ 2 & 3\\end{bmatrix}, A=\\begin{bmatrix}2 & 5 \\\\ 3 & 3\\end{bmatrix}$. أوجد ناتج جمع A+B وناتج طرح A-B",
+    "s": "الجمع: نجمع العناصر المتناظرة.<br> $A+B = \\begin{bmatrix}3 & 9 \\\\ 5 & 6\\end{bmatrix}$ <br><br>الطرح: نطرح العناصر المتناظرة.<br> $A-B = \\begin{bmatrix}1 & 1 \\\\ 1 & 0\\end{bmatrix}$",
+    "exp": "قاعدة جمع وطرح المصفوفات: بنجمع أو بنطرح العناصر المتناظرة فقط، وبشرط إن المصفوفتين من نفس الرتبة"
+  },
+  {
+    "q": "إذا كان $B=\\begin{bmatrix}1 & 4 \\\\ 2 & 3\\end{bmatrix}, A=\\begin{bmatrix}2 & 5 \\\\ 3 & 3\\end{bmatrix}$. أوجد حاصل ضرب AB وحاصل ضرب BA. هل يتساوى ناتج AB مع BA؟",
+    "s": "$A \\times B = \\begin{bmatrix}(2\\times1 + 5\\times2) & (2\\times4 + 5\\times3) \\\\ (3\\times1 + 3\\times2) & (3\\times4 + 3\\times3)\\end{bmatrix} = \\begin{bmatrix}12 & 23 \\\\ 9 & 21\\end{bmatrix}$<br><br>$B \\times A = \\begin{bmatrix}(1\\times2 + 4\\times3) & (1\\times5 + 4\\times3) \\\\ (2\\times2 + 3\\times3) & (2\\times5 + 3\\times3)\\end{bmatrix} = \\begin{bmatrix}14 & 17 \\\\ 13 & 19\\end{bmatrix}$<br><br>نلاحظ أن: $AB \\neq BA$",
+    "exp": "الضرب: بنضرب صف المصفوفة الأولى في عمود التانية (عنصر × عنصر وجمع)، والضرب مش إبدالي يعني غالباً AB ≠ BA"
+  },
+  {
+    "q": "إذا كان $U=\\{2,4,6,8,10,12,14,16,18\\}$, $A=\\{4,6,8,10\\}$, $B=\\{2,8,12,18\\}$. أوجد $A \\cap B$, $A \\cup B$, $\\overline{A}$, $\\overline{B}$, $A-B$, $B-A$ وغيرها",
+    "s": "$A \\cap B = \\{8\\}$<br>$A \\cup B = \\{2,4,6,8,10,12,18\\}$<br>$\\overline{A} = \\{2,12,14,16,18\\}$<br>$\\overline{B} = \\{4,6,10,14,16\\}$<br>$A - B = \\{4,6,10\\}$<br>$B - A = \\{2,12,18\\}$",
+    "exp": "من تعريفات المجموعات: التقاطع = العناصر المشتركة، الاتحاد = كل العناصر، المتممة = عناصر U اللي مش في A"
+  },
+  {
+    "q": "إذا كان $U=\\{1,2,3,4,5,6,7,8\\}$, $A=\\{1,2\\}$, $B=\\{7,8\\}$, $C=\\{1,2,3\\}$. أوجد: $A \\cup B$, $A \\cup C$, $A \\cap C$, $\\overline{A}$, $\\overline{A \\cup B}$",
+    "s": "$A \\cup B = \\{1,2,7,8\\}$<br>$A \\cup C = \\{1,2,3\\}$<br>$A \\cap C = \\{1,2\\}$<br>$\\overline{A} = \\{3,4,5,6,7,8\\}$<br>$\\overline{A \\cup B} = \\{3,4,5,6\\}$",
+    "exp": "نفس قواعد المجموعات: التقاطع والاتحاد والمتممة، والمتممة بتتقاس على المجموعة الشاملة U"
+  },
+  {
+    "q": "إذا كانت التكلفة الثابتة 2000 جنيه شهريا، والتكلفة المتغيرة 25 جنيه للوحدة. عبر عن دالة التكلفة كدالة خطية",
+    "s": "التكلفة الكلية (y) تتكون من التكلفة الثابتة مضافاً إليها التكلفة المتغيرة للوحدة مضروبة في عدد الوحدات (x).<br><br> المعادلة: $y = 2000 + 25x$",
+    "exp": "دالة التكلفة الخطية: التكلفة الكلية = التكلفة الثابتة + (التكلفة المتغيرة × عدد الوحدات)"
+  },
+  {
+    "q": "مندوب مبيعات مرتبه الأساسي 500 جنيه ويتقاضى عمولة 8% من المبيعات التي تزيد عن 6000 جنيه. عبر عن دخله الشهري كدالة، وحدد المجال، واحسب الدخل لمبيعات 5000 و 8000",
+    "s": "الدالة: $y = 500 + 0.08x$<br>المجال: $[6000, \\infty[$<br>عند مبيعات 5000: الدخل = 500 جنيه (لأنه لم يتخط 6000).<br>عند مبيعات 8000: الدخل = $500 + 0.08(8000) = 1140$ (وفقاً لطريقة حل البنك)",
+    "exp": "دالة الدخل بالعمولة: الجزء الثابت + نسبة من المبيعات، والمجال بيبدأ من الحد اللي بتتحقق عنده العمولة"
+  },
+  {
+    "q": "اوجد الحدين الثالث والسابع من المتتابعة 5, 8, 11 ثم اوجد مجموع المائة حد الأولى منها",
+    "s": "الأساس $d = 8 - 5 = 3$.<br>الحد الثالث: $a_3 = 11$<br>الحد السابع: $a_7 = 5 + (7-1)3 = 23$<br>مجموع 100 حد: $S_{100} = \\frac{100}{2} [2(5) + 99(3)] = 15350$",
+    "exp": "متتابعة حسابية: الحد النوني أₙ = أ + (ن−1)د، ومجموع أول ن حد = (ن÷2)[2أ + (ن−1)د]"
+  },
+  {
+    "q": "اوجد الحدين الثالث والسابع من المتتابعة 5, 15, 45 ثم اوجد مجموع العشر حدود الأولى منها",
+    "s": "متتابعة هندسية أساسها $r = \\frac{15}{5} = 3$.<br>الحد الثالث: $a_3 = 45$<br>الحد السابع: $a_7 = 5(3^{6}) = 3645$<br>مجموع 10 حدود: $S_{10} = 5(\\frac{3^{10} - 1}{3-1}) = 147620$",
+    "exp": "متتابعة هندسية: الحد النوني أₙ = أ ر^(ن−1)، ومجموع أول ن حد = أ(رⁿ−1) ÷ (ر−1)"
+  },
+  {
+    "q": "أوجد مجموعة الحل للنظام التالي باستخدام المحددات: $2x+3y=8$, $4x+5y=14$",
+    "s": "محدد المعاملات $\\Delta = (2\\times5) - (3\\times4) = 10 - 12 = -2$<br>$\\Delta_x = (8\\times5) - (3\\times14) = 40 - 42 = -2$<br>$\\Delta_y = (2\\times14) - (8\\times4) = 28 - 32 = -4$<br>$x = \\frac{-2}{-2} = 1$<br>$y = \\frac{-4}{-2} = 2$",
+    "exp": "حل المعادلتين بالمحددات (قاعدة كرامر): Δ محدد المعاملات، ثم Δس و Δص، و س = Δس÷Δ و ص = Δص÷Δ"
+  },
+  {
+    "q": "إذا كان $E=\\begin{bmatrix}4 & 3 \\\\ 1 & -2\\end{bmatrix}$, $F=\\begin{bmatrix}-8 & 1 \\\\ 0 & 3\\end{bmatrix}$. أوجد E+F, E-F, 2E, 3F",
+    "s": "$E+F = \\begin{bmatrix}-4 & 4 \\\\ 1 & 1\\end{bmatrix}$<br><br>$E-F = \\begin{bmatrix}12 & 2 \\\\ 1 & -5\\end{bmatrix}$<br><br>$2E = \\begin{bmatrix}8 & 6 \\\\ 2 & -4\\end{bmatrix}$<br><br>$3F = \\begin{bmatrix}-24 & 3 \\\\ 0 & 9\\end{bmatrix}$",
+    "exp": "الجمع والطرح عنصر بعنصر، والضرب في عدد ثابت بيضرب كل عنصر في المصفوفة"
+  },
+  {
+    "q": "احسب المشتقة الأولى لكل من:<br>(i) y = 3x<br>(ii) y = x² + 5<br>(iii) f(x) = 5x⁴ + 4x³ + 3x² − 2x<br>(iv) y = (x² + 2x − 1) / (x² + 3x − 2)",
+    "s": "(i) y′ = 3<br>(ii) y′ = 2x<br>(iii) f′(x) = 20x³ + 12x² + 6x − 2<br>(iv) y′ = [(2x+2)(x²+3x−2) − (x²+2x−1)(2x+3)] / (x²+3x−2)²<br>ثم بالتبسيط: y′ = (x² − 2x − 1) / (x² + 3x − 2)²",
+    "exp": "قواعد الاشتقاق: مشتقة الحد الأسّي (ن س^(ن−1))، ومشتقة الجمع حد بحد، وخارج القسمة = (مقام×مشتقة البسط − بسط×مشتقة المقام) ÷ المقام²"
+  },
+  {
+    "q": "في جدول الحياة توافرت البيانات التالية:<br>ح20 = 1000 ، ف20 = 0.05 ، ف21 = 0.06 ، ل22 = 0.93 ، ف23 = 0.08 ، ف24 = 0.09<br>المطلوب: حساب كل مما يلي: (1) ل20   (2) ح21",
+    "s": "(1) ل20 = 1 − ف20 = 1 − 0.05 = 0.95 ، لأن ل س + ف س = 1<br>(2) ح21 = ل20 × ح20 = 0.95 × 1000 = 950 ، من علاقة احتمال الحياة: ل س = ح س+1 ÷ ح س",
+    "exp": "جدول الحياة: احتمال الحياة + احتمال الوفاة = 1 (ل س + ف س = 1)، وعدد الأحياء في العمر التالي = الأحياء − الوفيات (ح س+1 = ح س − و س)"
+  },
+  {
+    "q": "استكمل البيانات الناقصة في المقتطف التالي من جدول الحياة والوفاة:<br>العمر | الأحياء | الوفيات | احتمال الحياة | احتمال الوفاة<br>50 | 90،835 | ؟ | ؟ | 0.009<br>51 | ؟ | 932 | ؟ | ؟<br>52 | ؟ | ؟ | 0.9883 | ؟<br>53 | ؟ | — | — | —",
+    "s": "العمر | الأحياء | الوفيات | احتمال الحياة | احتمال الوفاة<br>50 | 90،835 | 818 | 0.991 | 0.009<br>51 | 90،017 | 932 | 0.9896 | 0.0104<br>52 | 89،085 | 1،042 | 0.9883 | 0.0117<br>53 | 88،043 | — | — | —<br>و50 = ح50 × ف50 = 90،835 × 0.009 ≈ 818 ، ل50 = 1 − 0.009 = 0.991<br>ح51 = ح50 − و50 = 90،835 − 818 = 90،017 ، ف51 = و51 ÷ ح51 = 932 ÷ 90،017 ≈ 0.0104 ، ل51 = 1 − 0.0104 = 0.9896<br>ح52 = ح51 − و51 = 90،017 − 932 = 89،085 ، ف52 = 1 − 0.9883 = 0.0117 ، و52 = 89،085 × 0.0117 ≈ 1،042<br>ح53 = ح52 − و52 = 89،085 − 1،042 = 88،043",
+    "exp": "نفس علاقات الجدول: و س = ح س × ف س، ف س = و س ÷ ح س، ل س = 1 − ف س، وبنكمل الصف بالصف"
+  },
+  {
+    "q": "شخصان (أ) وعمره 30 سنة، و(ب) وعمره 40 سنة، إذا علمت من جدول الحياة أن احتمال أن يعيش (أ) لمدة 10 سنوات هو 0.96 واحتمال أن يعيش (ب) لمدة 10 سنوات هو 0.92، وبفرض أن حياة أو وفاة كل منهما مستقلة عن الآخر، احسب الاحتمالات التالية بعد مرور 10 سنوات:<br>(1) احتمال أن يعيش الاثنان معا.<br>(2) احتمال أن يتوفى الاثنان معا.<br>(3) احتمال أن يعيش (أ) فقط ويتوفى (ب).<br>(4) احتمال أن يعيش واحد منهما على الأقل",
+    "s": "احتمال وفاة (أ) = 1 − 0.96 = 0.04 ، واحتمال وفاة (ب) = 1 − 0.92 = 0.08<br>(1) احتمال أن يعيش الاثنان معا = 0.96 × 0.92 = 0.8832<br>(2) احتمال أن يتوفى الاثنان معا = 0.04 × 0.08 = 0.0032<br>(3) احتمال أن يعيش (أ) فقط ويتوفى (ب) = 0.96 × 0.08 = 0.0768<br>(4) احتمال أن يعيش واحد منهما على الأقل = 1 − احتمال وفاة الاثنين معا = 1 − 0.0032 = 0.9968",
+    "exp": "الاحتمالات المستقلة: احتمال الحدثين معاً = حاصل ضرب الاحتمالين، واحتمال واحد على الأقل = 1 − احتمال عدم تحقق الاثنين"
+  },
+  {
+    "q": "في جدول الحياة توافرت البيانات التالية:<br>ح20 = 1000 ، ف20 = 0.95 ، ف21 = 0.07 ، ل22 = 0.03 ، ف23 = 0.09 ، ف24 = 0.02<br>المطلوب حساب كل مما يلي: (1) ل20   (2) ح21",
+    "s": "(1) ل20 = 1 − ف20 = 1 − 0.95 = 0.05<br>(2) ح21 = ل20 × ح20 = 0.05 × 1000 = 50",
+    "exp": "مفاهيم إدارة الخطر والمبادئ الفنية من محاضرة التأمين الأولى: طرق إدارة الخطر أربعة (التجنب، التحمل، النقل، التخفيض)، والمبادئ الفنية هي معايير قبول الخطر تأمينياً"
+  },
+  {
+    "q": "تكلم بإيجاز عن:<br>- مفهوم الخطر.<br>- مفهوم إدارة الخطر.<br>- وضح طرق إدارة الخطر الأربعة (التجنب – التحمل – النقل – التخفيض).<br>- المبادئ الفنية.<br>- شروط قبول الخطر تأمينيا.<br>- مبدأ منتهى حسن النية.<br>- مبدأ السبب القريب.<br>- مبدأ المصلحة التأمينية",
+    "s": "الخطر: حالة معنوية تلازم الشخص متخذ القرار عند اتخاذه لقراراته اليومية، ويرتبط الخطر بالشك وعدم التأكد.<br>مفهوم إدارة الخطر: أسلوب علمي منظم لتحديد الأخطار وقياسها ثم اختيار الطريقة الأنسب للتعامل مع كل خطر بأقل تكلفة ممكنة.<br>(1) تجنب الخطر: الامتناع نهائيا عن اتخاذ القرار المتعلق بالخطر.<br>(2) تحمل الخطر: تحمل الشخص نتائج الخطر بنفسه، وتصلح للأخطار المعنوية والشاذة.<br>(3) نقل (تحويل) الخطر: تحويل الخطر إلى طرف آخر مثل شركة التأمين، وتكون التكلفة هي أجر نقل الخطر (قسط التأمين).<br>(4) تخفيض الخطر: تقليل احتمال تحقق الحادث أو حجم الخسارة باستخدام وسائل الوقاية والمنع مثل أجهزة الإنذار والإطفاء، وتكون التكلفة ثمن المعدات.<br>المبادئ الفنية للتأمين: هي المعايير والإجراءات التي تتبعها شركة التأمين لقبول أو رفض التأمين.<br>مبدأ حسن النية: يلتزم المستأمن بالإدلاء بكافة البيانات الجوهرية صحيحة، والحقيقة الجوهرية هي التي تؤثر على قبول التأمين. وإذا أدلى ببيانات جوهرية بسوء نية يلغى التأمين كلية مع عدم رد الأقساط.<br>مبدأ المصلحة التأمينية: يجب أن تكون للمستأمن مصلحة مالية مشروعة في الشيء المؤمن عليه، بحيث يتضرر ماديا من تحقق الخطر ويستفيد من بقاء الشيء سليما.<br>مبدأ السبب القريب: السبب الكافي لتحقق الخسارة، ويلتزم المؤمن بتعويض الخسائر الناجمة عن الأخطار المنصوص عليها في الوثيقة",
+    "exp": "التأمين الكافي: مبلغ التأمين = قيمة الشيء وقت الحادث، فالتعويض = قيمة الخسارة كاملة، ونصيب المستأمن = صفر"
+  },
+  {
+    "q": "أمن شخص على بضاعة بمبلغ 20000 جنيه، فإذا تحققت خسارة قيمتها 8000 جنيه، مع العلم بأن قيمة الأشياء المؤمن عليها وقت وقوع الحادث مباشرة 20000 جنيه (التأمين كافٍ)، احسب:<br>- قيمة التعويض.<br>- قيمة ما يتحمله المستأمن",
+    "s": "مبلغ التأمين = قيمة الشيء = 20000 جنيه، إذن التأمين كافٍ (ض = خ).<br>التعويض = 8000 جنيه.<br>نصيب المستأمن من الخسارة = خ − ض = 8000 − 8000 = صفر",
+    "exp": "التأمين دون الكفاية: التعويض = الخسارة × (مبلغ التأمين ÷ قيمة الشيء)، ونصيب المستأمن = الخسارة − التعويض"
+  },
+  {
+    "q": "أمن كرم على بضاعة له بمبلغ 16000 جنيه، فإذا تحققت خسارة مقدارها 12000 جنيه، مع العلم بأن قيمة البضاعة وقت وقوع الحادث 20000 جنيه (التأمين دون الكفاية)، احسب:<br>- قيمة التعويض.<br>- قيمة ما يتحمله المستأمن",
+    "s": "التأمين دون الكفاية (مبلغ التأمين 16000 < قيمة البضاعة 20000):<br>التعويض = الخسارة × (مبلغ التأمين ÷ قيمة الشيء) = 12000 × (16000 ÷ 20000) = <b>9600 جنيه</b><br>نصيب المستأمن (كرم) من الخسارة = الخسارة − التعويض = 12000 − 9600 = <b>2400 جنيه</b><br><span style='font-size:.9em;opacity:.8'>(نفس أرقام سؤال الاختياري في البنك: التعويض 9600، ونصيب المستأمن 2400)</span>",
+    "exp": "شرط المشاركة: التعويض الكلي = الخسارة (لأن التأمين كافٍ)، ونصيب كل مؤمن = الخسارة × (مبلغ تأمينه ÷ مجموع مبالغ التأمين)"
+  },
+  {
+    "q": "أمن شخص على بضاعة قيمتها 15000 جنيه لدى ثلاثة مؤمنين: أ بمبلغ 6000 ج، ب بمبلغ 4000 ج، ج بمبلغ 5000 ج، وكانت جميع هذه الوثائق تتضمن شرطي النسبية والمشاركة. وبفرض وقوع خسارة قدرها 10000 جنيه (التأمين كافٍ، نطبق المشاركة في إيجاد الأنصبة)، احسب:<br>- قيمة التعويض.<br>- نصيب المؤمن أ في تحمل التعويض.<br>- نصيب المؤمن ب في تحمل التعويض.<br>- نصيب المؤمن ج في تحمل التعويض",
+    "s": "التأمين كافٍ (مجموع مبالغ التأمين 6000 + 4000 + 5000 = 15000 = قيمة البضاعة)، فالتعويض الكلي = الخسارة = <b>10000 جنيه</b>.<br>بنطبق شرط المشاركة في توزيع الأنصبة:<br>نصيب المؤمن أ = 10000 × (6000 ÷ 15000) = <b>4000 جنيه</b><br>نصيب المؤمن ب = 10000 × (4000 ÷ 15000) = <b>2667 جنيه</b><br>نصيب المؤمن ج = 10000 × (5000 ÷ 15000) = <b>3333 جنيه</b><br><span style='font-size:.9em;opacity:.8'>(نفس نتائج أسئلة الاختياري في البنك: 4000 / 2667 / 3333)</span>"
+  }
+]
+
+      // State
+      let score = parseInt(sessionStorage.getItem("quiz_score_v3")) || 0;
+      let answersState =
+        JSON.parse(sessionStorage.getItem("answers_state_v3")) || {};
+
+      function updateScore(points) {
+        score += points;
+        sessionStorage.setItem("quiz_score_v3", score);
+        document.getElementById("score-counter").innerText = score;
+      }
+
+      function resetProgress() {
+        sessionStorage.clear();
+        location.reload();
+      }
+
+      function saveAnswer(qId, isCorrect, selectedStr) {
+        answersState[qId] = { correct: isCorrect, selected: selectedStr };
+        sessionStorage.setItem(
+          "answers_state_v3",
+          JSON.stringify(answersState),
+        );
+      }
+
+      // ================= Rendering: lazy, per-card =================
+      const LABELS = ["أ", "ب", "ج", "د"];
+      const CHUNK = 6;
+      const mounted = { mcq: 0, tf: 0, essay: 0 };
+      const lists = { mcq: mcqData, tf: tfData, essay: essayData };
+      let essayAllOpen = false;
+      let observer = null;
+
+      function typeset(nodes) {
+        if (window.MathJax && MathJax.typesetPromise) {
+          try {
+            MathJax.typesetPromise(nodes).catch(function () {});
+          } catch (e) {}
+        }
+      }
+
+      function esc(s) {
+        return String(s == null ? "" : s)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function hintBlock(qId, hint) {
+        return (
+          '<div id="hint-' + qId + '" class="hidden mb-4 p-3 bg-yellow-50 dark:bg-yellow-900/20 text-yellow-900 dark:text-yellow-200 rounded-xl text-xs sm:text-sm border border-yellow-200 dark:border-yellow-700/50 leading-relaxed"><span class="ml-1">💡</span> <span class="math-text">' +
+          (hint || "راجع القوانين المرتبطة بالسؤال.") +
+          "</span></div>"
+        );
+      }
+
+      function explanationBlock(state, isCorrect, q) {
+        if (!state) return "";
+        var tone = isCorrect
+          ? "bg-green-50 dark:bg-green-900/20 border-green-300 dark:border-green-800 text-green-900 dark:text-green-300"
+          : "bg-red-50 dark:bg-red-900/20 border-red-300 dark:border-red-800 text-red-900 dark:text-red-300";
+        var head = isCorrect ? "✅ إجابة صحيحة" : "❌ إجابة خاطئة — الإجابة الصحيحة موضّحة بالأخضر";
+        var body = "";
+        if (q.h) {
+          body +=
+            '<p class="text-xs sm:text-sm leading-relaxed bg-white/60 dark:bg-slate-800/60 p-3 rounded-lg border border-slate-200/50 dark:border-slate-700/50"><strong>ليه؟</strong> <span class="math-text">' +
+            q.h +
+            "</span></p>";
+        }
+        if (q.lec) {
+          body +=
+            '<p class="text-xs sm:text-sm leading-relaxed mt-2 bg-white/60 dark:bg-slate-800/60 p-3 rounded-lg border border-slate-200/50 dark:border-slate-700/50"><strong>من المحاضرة:</strong> <span class="math-text">' +
+            q.lec +
+            "</span></p>";
+        }
+        return '<div class="mt-4 p-4 rounded-xl border ' + tone + '"><h4 class="font-bold text-sm sm:text-base mb-2">' + head + "</h4>" + body + "</div>";
+      }
+
+      // ---------- MCQ card ----------
+      function cardMCQ(idx) {
+        var q = mcqData[idx];
+        var qId = "mcq_" + idx;
+        var state = answersState[qId];
+        var optsHtml = "";
+
+        q.o.forEach(function (opt, optIdx) {
+          var isAns = optIdx === q.a;
+          var label = LABELS[optIdx] || "";
+          var btnClass =
+            "w-full text-right p-3 sm:p-4 border rounded-xl transition-all font-bold outline-none flex items-center gap-3 text-sm sm:text-base overflow-hidden ";
+          var labelClass =
+            "px-2.5 py-0.5 rounded text-xs sm:text-sm font-extrabold border shrink-0 ";
+
+          if (state) {
+            if (isAns) {
+              btnClass +=
+                "bg-green-50 dark:bg-green-900/30 border-green-500 text-green-900 dark:text-green-300 shadow-sm";
+              labelClass +=
+                "bg-green-200 dark:bg-green-800 border-green-300 dark:border-green-700 text-green-800 dark:text-green-100";
+            } else if (state.selected === opt) {
+              btnClass +=
+                "bg-red-50 dark:bg-red-900/30 border-red-400 text-red-800 dark:text-red-300 line-through opacity-80";
+              labelClass +=
+                "bg-red-200 dark:bg-red-800 border-red-300 dark:border-red-700 text-red-800 dark:text-red-100";
+            } else {
+              btnClass +=
+                "bg-slate-50 dark:bg-slate-800/50 border-slate-200 dark:border-slate-700 text-slate-400 dark:text-slate-500 opacity-60 cursor-not-allowed";
+              labelClass +=
+                "bg-slate-100 dark:bg-slate-700 border-slate-200 dark:border-slate-600 text-slate-400 dark:text-slate-500";
+            }
+          } else {
+            btnClass +=
+              "bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:border-blue-400 dark:hover:border-blue-500 hover:bg-blue-50 dark:hover:bg-slate-700 cursor-pointer";
+            labelClass +=
+              "bg-slate-100 dark:bg-slate-700 border-slate-200 dark:border-slate-600 text-slate-600 dark:text-slate-400";
+          }
+
+          optsHtml +=
+            '<button ' +
+            (state ? "disabled" : "") +
+            ' onclick="handleMCQ(' +
+            idx +
+            "," +
+            optIdx +
+            ')" class="' +
+            btnClass +
+            '"><span class="' +
+            labelClass +
+            '">' +
+            label +
+            '</span><span class="math-text">' +
+            opt +
+            "</span></button>";
+        });
+
+        var isCorrect = state ? state.selected === q.o[q.a] : false;
+
+        return (
+          '<div id="card-' +
+          qId +
+          '" class="question-card bg-white dark:bg-slate-800 rounded-2xl shadow-sm p-4 sm:p-6 border border-slate-200 dark:border-slate-700">' +
+          '<div class="flex justify-between items-start mb-4 sm:mb-5 gap-3">' +
+          '<h3 class="text-sm sm:text-lg font-bold text-slate-800 dark:text-slate-200 leading-loose">' +
+          '<span class="text-white bg-blue-500 dark:bg-blue-600 px-2.5 py-0.5 rounded-lg ml-2 text-xs sm:text-sm">' +
+          (idx + 1) +
+          "</span> " +
+          '<span class="math-text">' +
+          q.q +
+          "</span></h3>" +
+          '<button onclick="toggleHint(\'' +
+          qId +
+          "')\" class=\"" +
+          (state ? "hidden" : "block") +
+          ' text-xs bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 px-3 py-1.5 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-600 transition whitespace-nowrap border border-slate-200 dark:border-slate-600 font-medium">💡 تلميح</button>' +
+          "</div>" +
+          hintBlock(qId, q.hint) +
+          '<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">' +
+          optsHtml +
+          "</div>" +
+          explanationBlock(state, isCorrect, q) +
+          "</div>"
+        );
+      }
+
+      // ---------- TF card ----------
+      function cardTF(idx) {
+        var q = tfData[idx];
+        var qId = "tf_" + idx;
+        var state = answersState[qId];
+
+        function renderBtn(isTrueBtn) {
+          var isAns = isTrueBtn === q.a;
+          var label = isTrueBtn ? "صح ✔" : "خطأ ✖";
+          var btnClass =
+            "w-full text-center p-3 sm:p-4 border rounded-xl transition-all font-bold text-sm sm:text-base outline-none overflow-hidden ";
+          if (state) {
+            if (isAns) {
+              btnClass +=
+                "bg-green-50 dark:bg-green-900/30 border-green-500 text-green-900 dark:text-green-300";
+            } else if (state.selected === isTrueBtn) {
+              btnClass +=
+                "bg-red-50 dark:bg-red-900/30 border-red-400 text-red-800 dark:text-red-300 opacity-80";
+            } else {
+              btnClass +=
+                "bg-slate-50 dark:bg-slate-800/50 border-slate-200 dark:border-slate-700 text-slate-400 dark:text-slate-500 opacity-60 cursor-not-allowed";
+            }
+          } else {
+            btnClass +=
+              "bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 hover:border-green-400 dark:hover:border-green-500 hover:bg-green-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 cursor-pointer";
+          }
+          return (
+            '<button ' +
+            (state ? "disabled" : "") +
+            ' onclick="handleTF(' +
+            idx +
+            "," +
+            isTrueBtn +
+            ')" class="' +
+            btnClass +
+            '">' +
+            label +
+            "</button>"
+          );
+        }
+
+        var isCorrect = state ? state.selected === q.a : false;
+
+        return (
+          '<div id="card-' +
+          qId +
+          '" class="question-card bg-white dark:bg-slate-800 rounded-2xl shadow-sm p-4 sm:p-6 border border-slate-200 dark:border-slate-700">' +
+          '<div class="flex justify-between items-start mb-4 gap-3">' +
+          '<h3 class="text-sm sm:text-base font-bold text-slate-800 dark:text-slate-200 leading-loose">' +
+          '<span class="text-white bg-green-500 dark:bg-green-600 px-2 py-0.5 rounded ml-2 text-xs">' +
+          (idx + 1) +
+          "</span> " +
+          '<span class="math-text">' +
+          q.q +
+          "</span></h3>" +
+          '<button onclick="toggleHint(\'' +
+          qId +
+          "')\" class=\"" +
+          (state ? "hidden" : "block") +
+          ' text-xs bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 px-2 py-1 rounded hover:bg-slate-200 dark:hover:bg-slate-600 transition border border-slate-200 dark:border-slate-600">💡 تلميح</button>' +
+          "</div>" +
+          hintBlock(qId, q.hint) +
+          '<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">' +
+          renderBtn(true) +
+          renderBtn(false) +
+          "</div>" +
+          explanationBlock(state, isCorrect, q) +
+          "</div>"
+        );
+      }
+
+      // ---------- Essay card ----------
+      function cardEssay(idx) {
+        var q = essayData[idx];
+        var qId = "essay_" + idx;
+        var state = answersState[qId];
+        var open = !!state || essayAllOpen;
+
+        var answer = "";
+        if (open) {
+          answer =
+            '<div id="sol-' +
+            qId +
+            '" class="p-4 sm:p-5 bg-slate-50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-700 rounded-xl mt-4">' +
+            '<h4 class="font-bold text-sm text-slate-500 dark:text-slate-400 mb-3 border-b border-slate-200 dark:border-slate-700 pb-2">الإجابة</h4>' +
+            '<div class="answer-box essay-text text-slate-800 dark:text-slate-200 text-sm sm:text-base leading-loose text-right" dir="rtl">' +
+            q.s +
+            "</div>" +
+            (q.exp
+              ? '<div class="mt-4 pt-3 border-t border-slate-200 dark:border-slate-700"><h4 class="font-bold text-sm text-slate-500 dark:text-slate-400 mb-2">الشرح</h4><div class="answer-box essay-text text-slate-700 dark:text-slate-300 text-sm sm:text-base leading-loose text-right" dir="rtl">' +
+                q.exp +
+                "</div></div>"
+              : "") +
+            "</div>";
+        }
+
+        return (
+          '<div id="card-' +
+          qId +
+          '" class="question-card bg-white dark:bg-slate-800 rounded-2xl shadow-sm p-5 sm:p-8 border-r-4 border-blue-500 border-y border-l border-slate-200 dark:border-slate-700 dark:border-r-blue-500">' +
+          '<h3 class="text-sm sm:text-lg font-bold text-slate-800 dark:text-slate-200 leading-loose mb-5">' +
+          '<span class="text-blue-600 dark:text-blue-300 bg-blue-50 dark:bg-blue-900/30 px-2 py-1 rounded text-xs ml-2 border border-blue-100 dark:border-blue-800">سؤال ' +
+          (idx + 1) +
+          "</span> " +
+          '<span class="math-text">' +
+          q.q +
+          "</span></h3>" +
+          (open
+            ? ""
+            : '<button onclick="showEssay(' +
+              idx +
+              ')" class="w-full bg-slate-50 dark:bg-slate-700/50 text-blue-600 dark:text-blue-400 font-bold py-3 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-700 transition border border-slate-200 dark:border-slate-600 text-sm sm:text-base">إظهار الإجابة</button>') +
+          answer +
+          "</div>"
+        );
+      }
+
+      function cardFor(tab, idx) {
+        if (tab === "mcq") return cardMCQ(idx);
+        if (tab === "tf") return cardTF(idx);
+        return cardEssay(idx);
+      }
+
+      // ---------- Lazy mounting ----------
+      function ensureObserver() {
+        if (!observer) {
+          observer = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (e) {
+                if (!e.isIntersecting) return;
+                var id = e.target.id || "";
+                var tab = id.replace("sentinel-", "");
+                if (lists[tab]) {
+                  observer.unobserve(e.target);
+                  appendChunk(tab);
+                }
+              });
+            },
+            { rootMargin: "900px 0px" },
+          );
+        }
+        return observer;
+      }
+
+      function appendChunk(tab) {
+        var data = lists[tab];
+        var container = document.getElementById(tab + "-container");
+        var start = mounted[tab];
+        if (!container || start >= data.length) return;
+        var end = Math.min(start + CHUNK, data.length);
+        var html = "";
+        for (var i = start; i < end; i++) html += cardFor(tab, i);
+
+        var sentinel = document.getElementById("sentinel-" + tab);
+        if (sentinel) sentinel.remove();
+        container.insertAdjacentHTML("beforeend", html);
+        mounted[tab] = end;
+
+        var nodes = Array.prototype.slice.call(container.children, start, end);
+        typeset(nodes);
+
+        if (end < data.length) {
+          var s = document.createElement("div");
+          s.id = "sentinel-" + tab;
+          s.className =
+            "h-1 w-full " + (tab === "tf" ? "col-span-full" : "");
+          container.appendChild(s);
+          ensureObserver().observe(s);
+        }
+      }
+
+      function mountTab(tab) {
+        if (mounted[tab] > 0) return;
+        appendChunk(tab);
+      }
+
+      function refreshCard(tab, idx) {
+        var qId = tab + "_" + idx;
+        var el = document.getElementById("card-" + qId);
+        if (!el) return;
+        var tmp = document.createElement("div");
+        tmp.innerHTML = cardFor(tab, idx);
+        var fresh = tmp.firstElementChild;
+        el.replaceWith(fresh);
+        typeset([fresh]);
+      }
+
+      // ---------- Interaction ----------
+      function handleMCQ(idx, optIdx) {
+        var q = mcqData[idx];
+        var qId = "mcq_" + idx;
+        if (answersState[qId]) return;
+        var isCorrect = optIdx === q.a;
+        saveAnswer(qId, isCorrect, q.o[optIdx]);
+        if (isCorrect) updateScore(5);
+        refreshCard("mcq", idx);
+      }
+
+      function handleTF(idx, val) {
+        var q = tfData[idx];
+        var qId = "tf_" + idx;
+        if (answersState[qId]) return;
+        var isCorrect = val === q.a;
+        saveAnswer(qId, isCorrect, val);
+        if (isCorrect) updateScore(5);
+        refreshCard("tf", idx);
+      }
+
+      function showEssay(idx) {
+        var qId = "essay_" + idx;
+        saveAnswer(qId, true, "viewed");
+        refreshCard("essay", idx);
+      }
+
+      function revealAllEssays() {
+        essayAllOpen = !essayAllOpen;
+        var btn = document.getElementById("essay-reveal-all");
+        if (btn) btn.innerText = essayAllOpen ? "إخفاء كل الإجابات" : "إظهار كل الإجابات";
+        for (var i = 0; i < mounted.essay; i++) refreshCard("essay", i);
+      }
+
+      function toggleHint(qId) {
+        var el = document.getElementById("hint-" + qId);
+        if (el) el.classList.toggle("hidden");
+      }
+
+      function switchTab(tabId) {
+        document.querySelectorAll(".tab-btn").forEach(function (btn) {
+          btn.classList.remove("active");
+        });
+        var t = document.getElementById("tab-" + tabId);
+        if (t) t.classList.add("active");
+        document.querySelectorAll(".tab-content").forEach(function (c) {
+          c.classList.add("hidden");
+        });
+        var c = document.getElementById("content-" + tabId);
+        if (c) c.classList.remove("hidden");
+        if (lists[tabId]) mountTab(tabId);
+      }
+
+      // ---------- Init ----------
+      function initCounts() {
+        var set = function (id, n) {
+          var el = document.getElementById(id);
+          if (el) el.innerText = el.innerText.replace(/\(\d+\)/, "(" + n + ")");
+        };
+        set("tab-mcq", mcqData.length);
+        set("tab-tf", tfData.length);
+        set("tab-essay", essayData.length);
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        document.getElementById("score-counter").innerText = score;
+        initCounts();
+        mountTab("mcq");
+      });
+
+    </script>
+  </body>
+</html>
+
