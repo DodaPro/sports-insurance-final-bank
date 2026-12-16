@@ -1,15 +1,8 @@
 <!doctype html>
-<html lang="ar" dir="rtl" class="dark">
+<html lang="ar" dir="rtl">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#073D32" />
-    <!-- FULK brand favicon (emerald & antique gold) -->
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23073D32'/%3E%3Crect x='3' y='3' width='58' height='58' rx='13' fill='none' stroke='%23C5A15B' stroke-width='2.5'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%23C5A15B' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23F4F0E6'/%3E%3C/svg%3E"
-    />
     <title>بنك أسئلة رياضة وتأمين - الفاينال + الميد ترم - د/ شيماء جمال</title>
 
     <!-- Tailwind CSS -->
@@ -20,50 +13,16 @@
         theme: {
           extend: {
             fontFamily: {
-              sans: ["Cairo", "Inter", "system-ui", "sans-serif"],
-              display: ["Plus Jakarta Sans", "Cairo", "sans-serif"],
-            },
-            // FULK identity palette: the emerald/slate scale and the gold/blue
-            // scale are re-pointed so every existing utility class in this page
-            // renders in the FULK emerald + antique-gold system.
-            colors: {
-              slate: {
-                50: "#F6F2E9",
-                100: "#EDE6D6",
-                200: "#DCD2BC",
-                300: "#C2B7A0",
-                400: "#9AAE9F",
-                500: "#4F6B5C",
-                600: "#3F6155",
-                700: "#1B4F42",
-                800: "#092B25",
-                900: "#073D32",
-                950: "#04241E",
-              },
-              blue: {
-                50: "#FBF6EA",
-                100: "#F3E9D2",
-                200: "#E7D5AC",
-                300: "#DCC28C",
-                400: "#CFAE6C",
-                500: "#C5A15B",
-                600: "#B08D4A",
-                700: "#8F7038",
-                800: "#6B532A",
-                900: "#4A3A1E",
-                950: "#2E2412",
-              },
+              sans: ["Tajawal", "sans-serif"],
             },
           },
         },
       };
     </script>
 
-    <!-- Google Fonts (FULK identity: Cairo for Arabic, Plus Jakarta Sans for display) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Google Fonts -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap"
       rel="stylesheet"
     />
 
@@ -192,182 +151,64 @@
           transform: translateY(0);
         }
       }
-
-      /* ===== FULK visual identity layer (emerald + antique gold) ===== */
-      :root {
-        --fulk-emerald: #073d32;
-        --fulk-surface: #092b25;
-        --fulk-gold: #c5a15b;
-        --fulk-gold-soft: #cfae6c;
-        --fulk-gold-deep: #8f7038;
-        --fulk-cream: #f4f0e6;
-        --fulk-sage: #9aae9f;
-      }
-      body {
-        font-family: "Cairo", "Inter", system-ui, -apple-system, sans-serif;
-      }
-      .font-display {
-        font-family: "Plus Jakarta Sans", "Cairo", sans-serif;
-      }
-      .font-arabic {
-        font-family: "Cairo", system-ui, sans-serif;
-      }
-      /* ambient emerald + gold glow, same feel as the FINAL EXAM HUB */
-      body {
-        background-repeat: no-repeat;
-        background-attachment: fixed;
-        background-image: radial-gradient(
-            820px 420px at 50% -10%,
-            rgba(197, 161, 91, 0.16),
-            transparent 70%
-          ),
-          radial-gradient(
-            680px 380px at 85% 4%,
-            rgba(9, 43, 37, 0.45),
-            transparent 72%
-          );
-      }
-      .dark body {
-        background-image: radial-gradient(
-            900px 460px at 50% -12%,
-            rgba(197, 161, 91, 0.18),
-            transparent 70%
-          ),
-          radial-gradient(
-            720px 420px at 88% 6%,
-            rgba(9, 43, 37, 0.9),
-            transparent 72%
-          ),
-          radial-gradient(
-            620px 420px at 8% 92%,
-            rgba(197, 161, 91, 0.07),
-            transparent 70%
-          );
-      }
-      .tab-btn.active {
-        border-bottom-color: #c5a15b;
-        color: #8f7038;
-      }
-      .dark .tab-btn.active {
-        border-bottom-color: #c5a15b;
-        color: #cfae6c;
-      }
-      /* question cards: gold hairline + soft lift */
-      .question-card {
-        border-color: rgba(197, 161, 91, 0.28) !important;
-      }
-      .dark .question-card {
-        border-color: rgba(197, 161, 91, 0.22) !important;
-        box-shadow: 0 14px 34px -24px rgba(0, 0, 0, 0.85);
-      }
-      .question-card:hover {
-        box-shadow: 0 16px 36px -22px rgba(197, 161, 91, 0.35);
-      }
-      header {
-        box-shadow: 0 12px 30px -28px rgba(0, 0, 0, 0.9);
-      }
-      ::-webkit-scrollbar-thumb {
-        background: rgba(197, 161, 91, 0.55);
-      }
-      .dark ::-webkit-scrollbar-thumb {
-        background: rgba(197, 161, 91, 0.45);
-      }
-      ::selection {
-        background: rgba(197, 161, 91, 0.35);
-      }
-      /* readable text on gold / amber filled badges */
-      [class*="text-white"][class*="bg-blue-5"],
-      [class*="text-white"][class*="bg-blue-6"],
-      [class*="text-white"][class*="bg-amber-5"] {
-        color: #092b25 !important;
-      }
-      .fulk-footer a {
-        text-decoration: none;
-      }
     </style>
   </head>
   <body
     class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-200 antialiased selection:bg-blue-200 dark:selection:bg-blue-900 w-full overflow-x-hidden"
   >
-    <!-- Header (FULK identity) -->
+    <!-- Header (Compact & Mobile Friendly) -->
     <header
-      class="sticky top-0 z-50 bg-white/90 dark:bg-[#092B25]/90 backdrop-blur-xl border-b border-slate-200 dark:border-[#C5A15B]/25 transition-colors"
+      class="bg-white dark:bg-slate-800 shadow-sm sticky top-0 z-50 border-b border-slate-200 dark:border-slate-700 transition-colors"
     >
       <div
         class="max-w-7xl mx-auto px-3 py-2 sm:px-6 lg:px-8 flex justify-between items-center gap-2"
       >
-        <div class="flex items-center gap-2 sm:gap-3 min-w-0">
-          <a
-            href="https://fulk-com.github.io/FINAL-EXAM-HUB/"
-            target="_blank"
-            rel="noopener"
-            aria-label="FULK | فُلك — FINAL EXAM HUB"
-            class="group inline-flex shrink-0 items-baseline gap-1.5 rounded-lg border border-[#C5A15B]/45 bg-[#073D32]/5 dark:bg-[#073D32]/85 px-2 py-1 sm:px-3 sm:py-1.5 transition-all duration-300 hover:border-[#C5A15B]"
+        <div class="flex-1 overflow-hidden">
+          <h1
+            class="text-base sm:text-xl md:text-2xl font-extrabold text-blue-800 dark:text-blue-400 truncate"
           >
-            <span
-              class="font-display text-[10px] sm:text-xs font-extrabold tracking-[0.2em] text-blue-700 dark:text-[#C5A15B] transition-colors group-hover:text-[#C5A15B] dark:group-hover:text-[#F4F0E6]"
-            >
-              FULK
-            </span>
-            <span aria-hidden="true" class="text-[#C5A15B]/50">|</span>
-            <span
-              dir="rtl"
-              lang="ar"
-              class="font-arabic text-[11px] sm:text-sm font-bold text-slate-800 dark:text-[#F4F0E6]"
-            >
-              فُلْك
-            </span>
-          </a>
-          <span
-            aria-hidden="true"
-            class="h-6 w-px shrink-0 bg-slate-200 dark:bg-[#C5A15B]/25"
-          ></span>
-          <div class="min-w-0">
-            <h1
-              class="text-sm sm:text-lg md:text-xl font-extrabold text-blue-800 dark:text-blue-400 truncate"
-            >
-              بنك رياضة وتأمين
-            </h1>
-            <p
-              class="hidden sm:block text-[10px] sm:text-xs text-slate-500 dark:text-slate-400 truncate"
-            >
-              البنك الجديد (6 صفحات) + الميد ترم · د/ شيماء جمال
-            </p>
-          </div>
+            بنك رياضة وتأمين
+          </h1>
+          <p
+            class="text-[10px] sm:text-xs text-slate-500 dark:text-slate-400 truncate"
+          >
+            البنك الجديد (6 صفحات) + الميد ترم · د/ شيماء جمال
+          </p>
         </div>
-        <div class="flex items-center gap-1 sm:gap-2 shrink-0">
+        <div class="flex items-center gap-1 sm:gap-3">
           <button
             onclick="toggleDarkMode()"
             id="theme-toggle"
-            class="p-1.5 sm:p-2 rounded-lg bg-slate-100 dark:bg-[#14493D] text-slate-700 dark:text-[#E9E2D2] hover:bg-slate-200 dark:hover:bg-[#1B4F42] border border-transparent dark:border-[#C5A15B]/25 transition"
+            class="p-1.5 sm:p-2 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-600 transition"
             title="تغيير المظهر"
           >
             🌙
           </button>
           <div
-            class="bg-blue-50 dark:bg-[#C5A15B]/12 text-blue-800 dark:text-[#E9E2D2] px-2 sm:px-3 py-1 sm:py-1.5 rounded-lg font-bold text-xs sm:text-sm border border-blue-200 dark:border-[#C5A15B]/30 whitespace-nowrap"
+            class="bg-blue-50 dark:bg-blue-900/40 text-blue-800 dark:text-blue-300 px-2 sm:px-4 py-1 sm:py-1.5 rounded-lg font-bold text-xs sm:text-sm border border-blue-200 dark:border-blue-800 whitespace-nowrap"
           >
             النتيجة:
             <span
               id="score-counter"
-              class="text-blue-600 dark:text-[#CFAE6C] text-sm sm:text-base"
+              class="text-blue-600 dark:text-blue-400 text-sm sm:text-base"
               >0</span
             >
           </div>
           <button
             onclick="resetProgress()"
-            class="p-1.5 sm:p-2 px-2 sm:px-3 rounded-lg bg-red-50 dark:bg-red-900/25 text-red-600 dark:text-red-300 border border-red-200 dark:border-red-800/70 hover:bg-red-100 dark:hover:bg-red-900/40 transition font-bold text-xs sm:text-sm flex items-center gap-1"
+            class="p-1.5 sm:p-2 px-2 sm:px-3 rounded-lg bg-red-50 dark:bg-red-900/30 text-red-600 dark:text-red-400 border border-red-200 dark:border-red-800 hover:bg-red-100 dark:hover:bg-red-900/50 transition font-bold text-xs sm:text-sm flex items-center gap-1"
           >
             <span>🔄</span> <span class="hidden sm:inline">تصفير</span>
           </button>
         </div>
       </div>
+    </header>
 
-      <!-- Navigation -->
-      <nav
-        class="overflow-x-auto border-t border-slate-200/80 dark:border-[#C5A15B]/15 bg-white/70 dark:bg-[#073D32]/70"
-      >
-        <div class="max-w-7xl mx-auto flex whitespace-nowrap px-1">
+    <!-- Navigation -->
+    <nav
+      class="bg-white/80 dark:bg-slate-800/80 backdrop-blur-md shadow-sm overflow-x-auto sticky top-[52px] sm:top-[60px] z-40 border-b border-slate-200 dark:border-slate-700 transition-colors"
+    >
+      <div class="max-w-7xl mx-auto flex whitespace-nowrap px-1">
         <button
           onclick="switchTab('mcq')"
           id="tab-mcq"
@@ -418,8 +259,7 @@
           📚 القوانين
         </button>
       </div>
-      </nav>
-    </header>
+    </nav>
 
     <!-- Main Content -->
     <main class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-6">
@@ -1858,40 +1698,6 @@
           </div>
         </div>
       </section>
-      <!-- Footer (FULK identity) -->
-      <footer
-        class="fulk-footer mt-12 border-t border-slate-200 dark:border-[#C5A15B]/20 pt-7 pb-3"
-      >
-        <div class="flex flex-col items-center gap-2.5 text-center">
-          <div class="flex items-center gap-2.5">
-            <span
-              aria-hidden="true"
-              class="h-px w-8 bg-gradient-to-r from-transparent to-[#C5A15B]/60 sm:w-12"
-            ></span>
-            <a
-              href="https://fulk-com.github.io/FINAL-EXAM-HUB/"
-              target="_blank"
-              rel="noopener"
-              class="inline-flex items-baseline gap-2 text-[11px] sm:text-xs font-extrabold tracking-[0.22em] text-blue-700 dark:text-[#C5A15B] hover:opacity-80 transition-opacity"
-            >
-              <span class="font-display">FULK</span>
-              <span aria-hidden="true" class="opacity-50">|</span>
-              <span dir="rtl" lang="ar" class="font-arabic tracking-normal"
-                >فُلْك</span
-              >
-            </a>
-            <span
-              aria-hidden="true"
-              class="h-px w-8 bg-gradient-to-l from-transparent to-[#C5A15B]/60 sm:w-12"
-            ></span>
-          </div>
-          <p
-            class="text-[10px] sm:text-[11px] font-bold tracking-[0.24em] text-slate-500 dark:text-[#9AAE9F]"
-          >
-            AN INITIATIVE BY FULK · FINAL EXAM HUB
-          </p>
-        </div>
-      </footer>
     </main>
 
     <!-- Scripts & Data -->
@@ -1901,15 +1707,16 @@
       const toggleBtn = document.getElementById("theme-toggle");
 
       function initTheme() {
-        // FULK identity: the emerald dark theme is the default look, and the
-        // toggle keeps a warm cream light theme available if it is preferred.
         const stored = localStorage.getItem("theme");
-        if (stored === "light") {
-          htmlEl.classList.remove("dark");
-          toggleBtn.innerText = "🌙";
-        } else {
+        if (
+          stored === "dark" ||
+          (!stored && window.matchMedia("(prefers-color-scheme: dark)").matches)
+        ) {
           htmlEl.classList.add("dark");
           toggleBtn.innerText = "☀️";
+        } else {
+          htmlEl.classList.remove("dark");
+          toggleBtn.innerText = "🌙";
         }
       }
       initTheme();
