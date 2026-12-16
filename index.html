@@ -231,6 +231,13 @@
           مقالي (20)
         </button>
         <button
+          onclick="switchTab('extra')"
+          id="tab-extra"
+          class="tab-btn flex-1 px-4 py-3 text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition font-bold text-sm sm:text-base outline-none border-b-3 border-transparent"
+        >
+          ➕ زيادة (2)
+        </button>
+        <button
           onclick="switchTab('review')"
           id="tab-review"
           class="tab-btn flex-1 px-4 py-3 text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition font-bold text-sm sm:text-base outline-none border-b-3 border-transparent"
@@ -276,6 +283,21 @@
         <div id="essay-container" class="space-y-6"></div>
       </section>
 
+
+      <section id="content-extra" class="tab-content hidden">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-medium leading-relaxed">
+            تمرينين زيادة من كلام الدكتور في محاضرة المراجعة (١٢/١٢) — <b>مش من بنك الأسئلة</b>، وسايبينهم لوحدهم هنا عشان ميتلخبطوش مع أسئلة البنك الرسمي.
+          </p>
+          <button
+            onclick="revealAllExtra()"
+            class="bg-amber-500 hover:bg-amber-600 text-white font-bold px-4 py-2 rounded-xl text-xs sm:text-sm shadow-sm transition"
+          >
+            إظهار كل الإجابات
+          </button>
+        </div>
+        <div id="extra-container" class="space-y-6"></div>
+      </section>
 
       <section id="content-review" class="tab-content hidden">
         <div class="mb-6 text-center">
@@ -3377,8 +3399,23 @@
       // ================= Rendering: lazy, per-card =================
       const LABELS = ["أ", "ب", "ج", "د"];
       const CHUNK = 6;
-      const mounted = { mcq: 0, tf: 0, essay: 0 };
-      const lists = { mcq: mcqData, tf: tfData, essay: essayData, review: [] };
+      const extraData = [
+ {
+  "q": "أمن شخص على بضاعة قيمتها 15000 جنيه لدى ثلاثة مؤمنين: أ بمبلغ 6000 ج، ب بمبلغ 4000 ج، ج بمبلغ 5000 ج، وجميع الوثائق تتضمن شرطي النسبية والمشاركة. وبفرض وقوع خسارة قدرها 10000 جنيه، احسب:<br>- قيمة التعويض.<br>- نصيب كل مؤمن في تحمل التعويض.",
+  "s": "مجموع مبالغ التأمين = 6000 + 4000 + 5000 = 15000 = قيمة البضاعة، إذن التأمين كافٍ والتعويض الكلي = الخسارة = <b>10000 جنيه</b>.<br>وبنطبق شرط المشاركة في توزيع الأنصبة:<br>نصيب المؤمن أ = 10000 × (6000 ÷ 15000) = <b>4000 جنيه</b><br>نصيب المؤمن ب = 10000 × (4000 ÷ 15000) = <b>2667 جنيه</b><br>نصيب المؤمن ج = 10000 × (5000 ÷ 15000) = <b>3333 جنيه</b><br><span style='font-size:.9em;opacity:.8'>(مجموع الأنصبة = 10000 جنيه = الخسارة)</span>",
+  "exp": "التأمين كافٍ لأن مجموع المبالغ = قيمة الشيء، فالتعويض = الخسارة كاملة، وشرط المشاركة بيوزّع التعويض على المؤمنين بنسبة مبلغ كل واحد لمجموع المبالغ.",
+  "hint": "الدكتور قالت في مراجعة ١٢/١٢ إن ده نفس تمرين المحاضرة وهو اللي جاي في الامتحان: «قيمة الأشياء ١٥٠٠٠ ومبالغ التأمين ما بين التلات شركات بتساوي ١٥٠٠٠» — التأمين كافي، فالتعويض = الخسارة وبعدها المشاركة."
+ },
+ {
+  "q": "أمن كرم على بضاعة له بمبلغ 16000 جنيه، فإذا تحققت خسارة مقدارها 12000 جنيه، مع العلم بأن قيمة البضاعة وقت وقوع الحادث 20000 جنيه (التأمين دون الكفاية)، احسب:<br>- قيمة التعويض.<br>- قيمة ما يتحمله المستأمن.",
+  "s": "التأمين دون الكفاية (مبلغ التأمين 16000 أقل من قيمة البضاعة 20000):<br>التعويض = الخسارة × (مبلغ التأمين ÷ قيمة الشيء) = 12000 × (16000 ÷ 20000) = <b>9600 جنيه</b><br>نصيب المستأمن (كرم) = الخسارة − التعويض = 12000 − 9600 = <b>2400 جنيه</b>",
+  "exp": "شرط النسبية: التعويض = الخسارة × (مبلغ التأمين ÷ قيمة الشيء)، فالمستأمن بيتحمل الفرق بنسبة نقص التأمين (٢٠٪ هنا).",
+  "hint": "الدكتور شددت في مراجعة ١٢/١٢ على تمرين التأمين دون الكفاية: «طبق شرط النسبية ض = خ × م/ق… وبعدها نوزعه» وقالت «مهم التمرين ده»."
+ }
+];
+
+      const mounted = { mcq: 0, tf: 0, essay: 0, extra: 0 };
+      const lists = { mcq: mcqData, tf: tfData, essay: essayData, extra: extraData, review: [] };
       let essayAllOpen = false;
       let observer = null;
 
@@ -3631,9 +3668,59 @@
         );
       }
 
+      // ---------- Extra (from the review talk, not the bank) ----------
+      let extraAllOpen = false;
+
+      function cardExtra(idx) {
+        var q = extraData[idx];
+        var qId = "extra_" + idx;
+        var state = answersState[qId];
+        var open = !!state || extraAllOpen;
+
+        var answer = "";
+        if (open) {
+          answer =
+            '<div class="p-4 sm:p-5 bg-slate-50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-700 rounded-xl mt-4">' +
+            '<h4 class="font-bold text-sm text-slate-500 dark:text-slate-400 mb-3 border-b border-slate-200 dark:border-slate-700 pb-2">الإجابة</h4>' +
+            '<div class="answer-box essay-text text-slate-800 dark:text-slate-200 text-sm sm:text-base leading-loose text-right" dir="rtl">' +
+            q.s +
+            "</div>" +
+            (q.exp
+              ? '<div class="mt-4 pt-3 border-t border-slate-200 dark:border-slate-700"><h4 class="font-bold text-sm text-slate-500 dark:text-slate-400 mb-2">الشرح</h4><div class="answer-box essay-text text-slate-700 dark:text-slate-300 text-sm sm:text-base leading-loose text-right" dir="rtl">' + q.exp + "</div></div>"
+              : "") +
+            "</div>";
+        }
+
+        return (
+          '<div id="card-' + qId + '" class="question-card bg-white dark:bg-slate-800 rounded-2xl shadow-sm p-5 sm:p-8 border-r-4 border-amber-500 border-y border-l border-slate-200 dark:border-slate-700 dark:border-r-amber-500">' +
+          '<div class="mb-3"><span class="inline-block text-[10px] sm:text-xs font-bold px-2 py-0.5 rounded bg-amber-50 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300 border border-amber-300 dark:border-amber-700">➕ زيادة — من كلام الدكتور في المراجعة، مش من البنك</span></div>' +
+          '<h3 class="text-sm sm:text-lg font-bold text-slate-800 dark:text-slate-200 leading-loose mb-4">' +
+          '<span class="text-amber-700 dark:text-amber-300 bg-amber-50 dark:bg-amber-900/30 px-2 py-1 rounded text-xs ml-2 border border-amber-200 dark:border-amber-800">تمرين ' + (idx + 1) + "</span> " +
+          '<span class="math-text">' + q.q + "</span></h3>" +
+          '<div class="mb-4 p-3 bg-yellow-50 dark:bg-yellow-900/20 text-yellow-900 dark:text-yellow-200 rounded-xl text-xs sm:text-sm border border-yellow-200 dark:border-yellow-700/50 leading-relaxed"><span class="ml-1">💡</span> <span class="math-text">' + (q.hint || "") + "</span></div>" +
+          (open
+            ? ""
+            : '<button onclick="showExtra(' + idx + ')" class="w-full bg-slate-50 dark:bg-slate-700/50 text-amber-600 dark:text-amber-400 font-bold py-3 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-700 transition border border-slate-200 dark:border-slate-600 text-sm sm:text-base">إظهار الإجابة</button>') +
+          answer +
+          "</div>"
+        );
+      }
+
+      function showExtra(idx) {
+        var qId = "extra_" + idx;
+        saveAnswer(qId, true, "viewed");
+        refreshCard("extra", idx);
+      }
+
+      function revealAllExtra() {
+        extraAllOpen = !extraAllOpen;
+        for (var i = 0; i < mounted.extra; i++) refreshCard("extra", i);
+      }
+
       function cardFor(tab, idx) {
         if (tab === "mcq") return cardMCQ(idx);
         if (tab === "tf") return cardTF(idx);
+        if (tab === "extra") return cardExtra(idx);
         return cardEssay(idx);
       }
 
@@ -3778,6 +3865,7 @@
         set("tab-mcq", mcqData.length);
         set("tab-tf", tfData.length);
         set("tab-essay", essayData.length);
+        set("tab-extra", extraData.length);
       }
 
       document.addEventListener("DOMContentLoaded", function () {
